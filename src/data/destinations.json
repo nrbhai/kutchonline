@@ -411,7 +411,7 @@
     "metaDesc": "Discover Bhuj, city in central Kutch. Complete guide with attractions, things to do, accommodation, and travel tips for visiting Bhuj.",
     "metaKeywords": "Bhuj, Bhuj city, Bhuj tourism, Bhuj attractions, Aina Mahal, Prag Mahal, Bhuj fort, capital of Kutch, Bhuj hotels, visit Bhuj, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Bhuj — The Cultural Heart of Kutch",
-    "heroImage": "/assets/images/bhuj/bhuj1.webp",
+    "heroImage": "/images/bhuj/bhuj-hero.webp",
     "leadText": "Bhuj is the cultural and logistical heart of Kutch, serving as the perfect base for exploring the region. Blending 500 years of royal history with modern resilience, this city is a living museum of palaces, bazaars, and narrow winding streets. From here, you can launch expeditions to the White Rann, the northern craft villages, and the southern beaches. A typical visit requires 2 days to fully appreciate its museums, palaces, and the nearby artisan hubs of Bhujodi and <a href=\"../crafts/ajrakh.html\">Ajrakhpur</a>.",
     "whoShouldVisit": [
       "<strong>History Buffs</strong>: Explore the Aina Mahal and Prag Mahal to see Kutch's royal legacy.",
@@ -452,12 +452,12 @@
         "desc": "(2-3 Hours) A world-class museum on Bhujia Hill dedicated to the 2001 earthquake victims. Best at sunset for the view."
       },
       {
-        "img": "/assets/images/bhuj/bhuj1.webp",
+        "img": "/images/bhuj/hamirsar2.webp",
         "title": "Hamirsar Lake",
         "desc": "(Evening) The heart of Bhuj. Walk around the lake at sunset and enjoy street food."
       },
       {
-        "img": "/assets/images/bhuj/bhuj1.webp",
+        "img": "",
         "title": "Ashapura Mataji Temple",
         "desc": "(1 Hour) A significant historic temple dedicated to the household deity (Kuldevi) of the Jadeja rulers of Kutch. majestic and spiritual."
       },
@@ -467,7 +467,7 @@
         "desc": "(45 Mins) Located on the Airport Ring Road. A grand non-sectarian temple concept founded by Param Pujya Dada Bhagwan, promoting unity."
       },
       {
-        "img": "/assets/images/bhuj/bhuj17.webp",
+        "img": "",
         "title": "Stepwell near Ramdhun",
         "desc": "(30 Mins) A historic stepwell (Vav) located near the Ramdhun temple. An excellent example of ancient water conservation architecture in Kutch."
       }
@@ -478,7 +478,7 @@
         "desc": "Many shops in Bhuj close between 2:00 PM and 4:00 PM for afternoon nap. Plan shopping for evenings."
       },
       {
-        "title": "Sundays",
+        "title": "Museum closures",
         "desc": "Aina Mahal is open, but the Kutch Museum is closed on Wednesdays."
       },
       {
@@ -506,34 +506,149 @@
     ],
     "whenToVisit": "<strong>November to February (Winter):</strong> Best season. Days are sunny (25°C) and nights cool (10°C). Perfect for Rann Utsav and sightseeing.<br><br><strong>March to June (Summer):</strong> Very hot (up to 42°C). Not recommended unless you can handle extreme dry heat.<br><br><strong>July to September (Monsoon):</strong> Green and scenic. Bhujia Hill looks beautiful, and Hamirsar Lake overflows (a lucky event!). Good for offbeat travel.",
     "itinerary": "<div class=\"day-column\">\r\n       <div class=\"itinerary-box\">\r\n        <span class=\"day-header\" data-i18n=\"destinations.bhuj.text_span_009\" style=\"color: var(--color-primary); font-weight: bold; margin-bottom: 0.5rem; display: block;\">Day\n                                1: Heritage Walk</span>\r\n        <div style=\"margin-bottom: 1rem;\">\r\n         <span class=\"time-label\" data-i18n=\"destinations.bhuj.text_span_010\" style=\"font-size: 0.85rem; font-weight: 600; color: #777;\">Morning</span>\r\n         <p data-i18n=\"bhuj.sections.itinerary.day1_am\">Start with Aina Mahal & Prag Mahal. Historic walk in Old Bhuj.</p>",
-    "mapIframe": "https://www.google.com/maps?output=embed&amp;saddr=Bhuj,%20Gujarat&amp;daddr=Bhuj,%20Kutch,%20Gujarat",
+    "mapIframe": "https://www.google.com/maps?q=Bhuj,+Gujarat&output=embed",
     "gallery": [
       {
-        "src": "/assets/images/bhuj/bhuj1.webp",
-        "alt": "Aina Mahal palace in Bhuj, historic mirror palace in Kutch"
+        "src": "/images/bhuj/bhuj-hero.webp",
+        "alt": "Prag Mahal and its clock tower"
       },
       {
-        "src": "/assets/images/bhuj/bhuj2.webp",
-        "alt": "Prag Mahal palace in Bhuj, Gothic architecture in Kutch Gujarat"
+        "src": "/images/bhuj/heritage.webp",
+        "alt": "Royal chhatris beside a lake in Bhuj"
       },
       {
-        "src": "/assets/images/bhuj/bhuj3.webp",
-        "alt": "Swaminarayan Temple in Kutch Gujarat"
+        "src": "/images/bhuj/history.webp",
+        "alt": "Sandstone cenotaphs at Chattardi"
       },
       {
-        "src": "/assets/images/bhuj/bhuj4.webp",
-        "alt": "Bhuj city, capital of Kutch district in Gujarat India"
+        "src": "/images/bhuj/kutch museum3.webp",
+        "alt": "Kutch Museum building"
       },
       {
-        "src": "/assets/images/bhuj/bhuj5.webp",
-        "alt": "Hamirsar Lake in Kutch Gujarat"
+        "src": "/images/bhuj/swaminarayan.webp",
+        "alt": "Swaminarayan Temple, Bhuj"
       },
       {
-        "src": "/assets/images/bhuj/bhuj8.webp",
-        "alt": "Bandhani tie-dye fabric with intricate dot patterns, traditional Kutch craft"
+        "src": "/images/bhuj/hamirsar2.webp",
+        "alt": "Hamirsar Lake"
+      },
+      {
+        "src": "/images/bhuj/bhuj16.webp",
+        "alt": "Sunset over Hamirsar Lake"
+      },
+      {
+        "src": "/images/bhuj/localbazar1.webp",
+        "alt": "Textile shops in an old Bhuj bazaar"
+      },
+      {
+        "src": "/images/bhuj/smrtivan.webp",
+        "alt": "Inside the Smritivan earthquake memorial"
+      },
+      {
+        "src": "/images/bhuj/trimandir.webp",
+        "alt": "Trimandir temple"
+      },
+      {
+        "src": "/images/bhuj/bhujodi.webp",
+        "alt": "Weaving and handicraft shop at Bhujodi"
+      },
+      {
+        "src": "/images/bhuj/bhuj25.webp",
+        "alt": "Bhujiyo Fort walls on Bhujia Hill"
       }
     ],
-    "nearby": []
+    "nearby": [
+      {
+        "title": "Bhujodi",
+        "desc": "8 km. Weavers' village and craft park",
+        "link": "/explore/bhujodi/",
+        "img": "/images/crafts/weaving/weaving-hero.webp"
+      },
+      {
+        "title": "Rudramata Dam",
+        "desc": "15 km. Quiet reservoir for a sunset drive",
+        "link": "/explore/rudramata-dam/",
+        "img": "/images/rudramata-dam/Rudra1.webp"
+      },
+      {
+        "title": "Dhordo and the White Rann",
+        "desc": "85 km. Salt desert and Rann Utsav",
+        "link": "/explore/dhordo/",
+        "img": "/images/dhordo-white-rann/dhordo-main.webp"
+      },
+      {
+        "title": "Kalo Dungar",
+        "desc": "95 km. Highest point in Kutch",
+        "link": "/explore/kalo-dungar/",
+        "img": "/images/kalo-dungar/overview.webp"
+      }
+    ],
+    "plan": [
+      {
+        "title": "Palaces and the old city",
+        "slots": [
+          {
+            "time": "Morning",
+            "text": "Aina Mahal and Prag Mahal, then a walk through the lanes of old Bhuj."
+          },
+          {
+            "time": "Afternoon",
+            "text": "Kutch Museum (closed Wednesdays). Many shops shut from 2 to 4 PM, so take a long lunch."
+          },
+          {
+            "time": "Evening",
+            "text": "Aarti at the Swaminarayan Temple (5 to 7 PM), then street food by Hamirsar Lake."
+          }
+        ]
+      },
+      {
+        "title": "Craft villages and Bhujia Hill",
+        "slots": [
+          {
+            "time": "Morning",
+            "text": "Bhujodi weavers' village (8 km) and Hiralaxmi Craft Park."
+          },
+          {
+            "time": "Afternoon",
+            "text": "Ajrakhpur (15 km) to watch Ajrakh block printing."
+          },
+          {
+            "time": "Evening",
+            "text": "Sunset at Smritivan on Bhujia Hill, then Shroff Bazaar for bandhani (open till 9 PM)."
+          }
+        ]
+      }
+    ],
+    "itemImages": {
+      "Kutchi Dabeli": {
+        "src": "/images/food/dabeli.webp",
+        "alt": "Kutchi dabeli with pomegranate and peanuts"
+      },
+      "Pakwan": {
+        "src": "/images/food/pakwan.webp",
+        "alt": "Crisp layered pakwan"
+      },
+      "Puri Sak": {
+        "src": "/images/food/purisak.webp",
+        "alt": "Puri with potato sak"
+      },
+      "Sweets": {
+        "src": "/images/food/mithai.webp",
+        "alt": "Tray of Kutchi sweets"
+      },
+      "Shroff Bazaar": {
+        "src": "/images/crafts/bandhani/bandhani3.webp",
+        "alt": "Bandhani fabrics, the speciality of Shroff Bazaar"
+      },
+      "Vaniyawad": {
+        "src": "/images/bhuj/localbazar1.webp",
+        "alt": "Textile shops in an old Bhuj bazaar lane"
+      },
+      "Handicraft Emporiums": {
+        "src": "/images/experiences/crafts.webp",
+        "alt": "Embroidered handicrafts on display"
+      }
+    }
   },
   {
     "slug": "bhujodi",

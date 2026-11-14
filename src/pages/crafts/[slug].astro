@@ -1,0 +1,16 @@
+---
+// One page per craft in the homepage Culture section.
+import CraftPage from "../../components/crafts/CraftPage.astro";
+import crafts from "../../data/crafts.json";
+
+export function getStaticPaths() {
+  return crafts.map((craft) => ({
+    params: { slug: craft.slug },
+    props: { craft, allCrafts: crafts }
+  }));
+}
+
+const { craft, allCrafts } = Astro.props;
+---
+
+<CraftPage craft={craft} allCrafts={allCrafts} />

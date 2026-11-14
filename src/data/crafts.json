@@ -1,0 +1,415 @@
+[
+  {
+    "slug": "ajrakh",
+    "name": "Ajrakh",
+    "cardTitle": "Ajrakh block printing",
+    "cardText": "A 4,500-year-old resist-printing tradition using natural indigo, madder and pomegranate dyes with carved wooden blocks.",
+    "tagline": "Sixteen stages of indigo, madder and river water",
+    "story": "Ajrakh is resist block-printing at its most demanding: cloth is washed, treated, printed and dyed up to sixteen times over weeks, building constellations of indigo and deep madder red. The Khatri printers of Ajrakhpur trace the craft through ten generations to Sindh, and every true ajrakh still needs a river's worth of patience.",
+    "process": [
+      {
+        "step": "Saaj",
+        "detail": "The cloth is washed and treated with camel dung, soda ash and castor oil to open its fibres."
+      },
+      {
+        "step": "Printing",
+        "detail": "Hand-carved wooden blocks stamp resist paste in precise repeats — the geometry must land within a millimetre."
+      },
+      {
+        "step": "Indigo vats",
+        "detail": "The cloth goes into fermented indigo, oxidising from green to midnight blue as it meets the air."
+      },
+      {
+        "step": "Madder boil",
+        "detail": "A final boil in alizarin and tamarisk brings up the deep reds and blacks, then the sun and river finish the job."
+      }
+    ],
+    "whereToBuy": [
+      "Ajrakhpur village workshops",
+      "Bhuj — Shroff Bazaar cooperatives",
+      "Khamir craft centre, Kukma"
+    ],
+    "related": [
+      "ajrakhpur",
+      "bhuj",
+      "nirona"
+    ],
+    "heroImage": "/images/crafts/ajrakh/ajrakh3.webp",
+    "heroAlt": "Red and indigo Ajrakh block-printed fabric",
+    "gallery": [
+      {
+        "src": "/images/crafts/ajrakh/ajrakh1.webp",
+        "alt": "Ajrakh cloth in indigo and madder"
+      },
+      {
+        "src": "/images/crafts/ajrakh/ajrakh3.webp",
+        "alt": "Red Ajrakh print with geometric motifs"
+      },
+      {
+        "src": "/images/crafts/ajrakh/ajrakh4.webp",
+        "alt": "Folded Ajrakh fabric"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "kutch-embroidery",
+    "name": "Kutch Embroidery",
+    "cardTitle": "Kutch embroidery",
+    "cardText": "Rabari, Ahir, Jat and Mutwa women each stitch their own visual language, from mirror work to counted suf.",
+    "tagline": "Sixteen communities, sixteen stitches, one shining grassland",
+    "story": "Embroidery in Kutch is a language with dialects: the tight architectural suf counted from the back of the cloth, the round mirrors of Rabari work, Ahir flowers, Jat cross-stitch dense as pixels, Mutwa stitches so fine they seem printed. Each pastoral community of Banni stitched its identity into dowries and dress — you could once read a woman's village from her yoke. Cooperatives like Shrujan and Qasab now carry the stitches to the world without flattening their differences.",
+    "process": [
+      {
+        "step": "Counting",
+        "detail": "Suf embroiderers count warp threads from the cloth's reverse — the motif exists first in the mind."
+      },
+      {
+        "step": "Stitching",
+        "detail": "Silk floss builds triangles, peacocks and flowering fields, community by community, stitch by stitch."
+      },
+      {
+        "step": "Mirrors",
+        "detail": "Shisha mirrors are lattice-locked into the cloth to flash light across a dark grassland."
+      },
+      {
+        "step": "Finishing",
+        "detail": "Borders and edging bind the piece — a full dowry bag can hold a year of evenings."
+      }
+    ],
+    "whereToBuy": [
+      "Shrujan LLDC museum shop, Ajrakhpur",
+      "Qasab cooperative, Bhuj",
+      "Banni village homes — Hodka, Dhordo"
+    ],
+    "related": [
+      "dhordo",
+      "bhuj",
+      "nirona"
+    ],
+    "heroImage": "/images/blog-images/craft-1.webp",
+    "heroAlt": "Woman doing traditional embroidery",
+    "gallery": [
+      {
+        "src": "/images/blog-images/craft-1.webp",
+        "alt": "Woman stitching a traditional embroidered piece"
+      },
+      {
+        "src": "/images/crafts/mirror/mirror1.webp",
+        "alt": "Mirror-work embroidery"
+      },
+      {
+        "src": "/images/experiences/crafts.webp",
+        "alt": "Embroidered textiles at a craft stall"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "rogan-art",
+    "name": "Rogan Art",
+    "cardTitle": "Rogan art",
+    "cardText": "Practised by a single family in Nirona, Rogan uses boiled castor-oil paint drawn onto cloth with a metal stylus that never touches the fabric.",
+    "tagline": "Painting with a thread of boiled castor oil",
+    "story": "Rogan is the rarest craft in India — practised by one extended family in Nirona. Castor oil is boiled for two days into a thick elastic gel, mixed with mineral colour, and then drawn out into a fine thread with a metal stylus that never touches the cloth. Folded while wet, the design mirrors itself perfectly. A rogan tree of life hangs in the White House; the family that made it still works from the same village room.",
+    "process": [
+      {
+        "step": "The rogan",
+        "detail": "Castor oil is boiled and cooled into a sticky, elastic paint that behaves like living thread."
+      },
+      {
+        "step": "Drawing",
+        "detail": "A stylus lifts a filament of colour and floats it onto the cloth freehand — no sketch, no stencil."
+      },
+      {
+        "step": "Mirroring",
+        "detail": "The cloth is folded so the wet design prints its own symmetrical half."
+      },
+      {
+        "step": "Detailing",
+        "detail": "Dots and fine lines are added; the piece cures until the oil sets permanently."
+      }
+    ],
+    "whereToBuy": [
+      "Nirona — Khatri family workshop",
+      "Khamir craft centre, Kukma"
+    ],
+    "related": [
+      "nirona",
+      "bhuj"
+    ],
+    "heroImage": "/images/crafts/rogan/rogan1.webp",
+    "heroAlt": "Rogan painting of a tree of life",
+    "gallery": [
+      {
+        "src": "/images/crafts/rogan/rogan1.webp",
+        "alt": "Rogan tree of life on red cloth"
+      },
+      {
+        "src": "/images/crafts/rogan/rogan2.webp",
+        "alt": "Detailed Rogan painting"
+      },
+      {
+        "src": "/images/crafts/rogan/rogan3.webp",
+        "alt": "Rogan art in progress"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "lippan-kaam",
+    "name": "Lippan Kaam",
+    "cardTitle": "Lippan kaam",
+    "cardText": "Mud-and-mirror relief work that turns the walls of the round bhunga homes of Banni into lanterns.",
+    "tagline": "Mud and mirror, turning walls into lanterns",
+    "story": "In the round bhunga houses of Banni, women raise relief patterns of clay and camel dung on the walls, pressing in fragments of mirror. By lamplight a finished wall scatters light like a constellation — insulation, architecture and art in one gesture. Lippan has moved from village interiors to galleries, but it still begins with mud worked by hand.",
+    "process": [
+      {
+        "step": "Base coat",
+        "detail": "Walls are plastered smooth with a clay and dung mix that keeps interiors cool through desert summers."
+      },
+      {
+        "step": "Relief work",
+        "detail": "Rolled ropes of clay are pinched into peacocks, camels and geometric borders directly on the wall."
+      },
+      {
+        "step": "Mirror setting",
+        "detail": "Mirror pieces — round, diamond, almond — are pressed into the wet clay at the pattern's heart."
+      },
+      {
+        "step": "Whitening",
+        "detail": "A final lime wash turns the relief bright white, ready to catch every flame and sunrise."
+      }
+    ],
+    "whereToBuy": [
+      "Banni villages — Hodka, Ludiya",
+      "Bhirandiyara village homes",
+      "Craft resorts around Dhordo"
+    ],
+    "related": [
+      "dhordo",
+      "nirona"
+    ],
+    "heroImage": "/images/dhordo-white-rann/dhordo6.webp",
+    "heroAlt": "Round bhunga with mud relief decoration",
+    "gallery": [
+      {
+        "src": "/images/dhordo-white-rann/dhordo6.webp",
+        "alt": "Bhunga home with decorated mud walls"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "bandhani",
+    "name": "Bandhani",
+    "cardTitle": "Bandhani tie-dye",
+    "cardText": "Bhuj's Khatri community has made Bandhani for over 500 years. One sari can hold 100,000 hand-tied knots.",
+    "tagline": "Ten thousand knots, one shake of the cloth",
+    "story": "Bandhani is tie-dye elevated to mathematics. Women pinch and bind thousands of points of fine cloth with thread — fingernails grown long for the purpose — before dyers plunge it into crimson, yellow and green. When the threads are pulled, the pattern blooms: dots in waves, elephants, dancing figures. A single wedding gharchola can carry twelve thousand knots.",
+    "process": [
+      {
+        "step": "Marking",
+        "detail": "The design is stamped in fugitive ink as a grid of dots across the folded cloth."
+      },
+      {
+        "step": "Tying",
+        "detail": "Each dot is lifted and bound with cotton thread — the tied point resists the dye."
+      },
+      {
+        "step": "Dyeing",
+        "detail": "The cloth moves through dye baths from lightest to darkest shade, dried between each."
+      },
+      {
+        "step": "Opening",
+        "detail": "The cloth is snapped open in one satisfying pull, revealing the constellation of undyed dots."
+      }
+    ],
+    "whereToBuy": [
+      "Bhuj — bandhani houses of Khatri families",
+      "Mandvi bazaar",
+      "Anjar old market"
+    ],
+    "related": [
+      "bhuj",
+      "mandvi"
+    ],
+    "heroImage": "/images/crafts/bandhani/bandhani3.webp",
+    "heroAlt": "Folded Bandhani tie-dye fabrics in blue and orange",
+    "gallery": [
+      {
+        "src": "/images/crafts/bandhani/bandhani1.webp",
+        "alt": "Red Bandhani with dotted patterns"
+      },
+      {
+        "src": "/images/crafts/bandhani/bandhani3.webp",
+        "alt": "Folded Bandhani fabrics"
+      },
+      {
+        "src": "/images/crafts/bandhani/bandhani2.webp",
+        "alt": "Purple Bandhani cloth"
+      },
+      {
+        "src": "/images/crafts/bandhani/bandhani5.webp",
+        "alt": "Bandhani dotted pattern close-up"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "khavda-pottery",
+    "name": "Khavda Pottery",
+    "cardTitle": "Khavda pottery",
+    "cardText": "Potters near the Rann shape red clay on the wheel, then paint it with white and black earth pigments before firing.",
+    "tagline": "Harappan shapes, thrown from the Rann's own clay",
+    "story": "The potters of Khavda dig their clay from a lake bed at the edge of the White Rann and throw forms that have not changed since Dholavira was a living city — the same terracotta, the same black and white slip-painted dots and lines. Men throw and fire; women paint. Hold a Khavda water pot next to a Harappan one in a museum and the five thousand years between them vanish.",
+    "process": [
+      {
+        "step": "Digging",
+        "detail": "Fine pale clay is collected from the Rann lake bed and slaked, kneaded and cleaned by hand."
+      },
+      {
+        "step": "Throwing",
+        "detail": "Pots rise on a hand-spun wheel — water vessels, curd pots, lamps — in Harappan-era profiles."
+      },
+      {
+        "step": "Painting",
+        "detail": "Women paint red ochre, black and white motifs in freehand rhythm before the pot is fully dry."
+      },
+      {
+        "step": "Firing",
+        "detail": "A dung-and-wood kiln fires the pots to a warm terracotta ring."
+      }
+    ],
+    "whereToBuy": [
+      "Khavda village workshops",
+      "Bhuj craft shops",
+      "Rann Utsav bazaar (winter)"
+    ],
+    "related": [
+      "dhordo",
+      "kalo-dungar"
+    ],
+    "heroImage": "/images/khavda-pottery/khavda2.webp",
+    "heroAlt": "Painted terracotta plates and pots from Khavda",
+    "gallery": [
+      {
+        "src": "/images/khavda-pottery/khavda1.webp",
+        "alt": "Khavda pots and plates"
+      },
+      {
+        "src": "/images/khavda-pottery/khavda2.webp",
+        "alt": "Painted Khavda terracotta"
+      },
+      {
+        "src": "/images/khavda-pottery/khavda3.webp",
+        "alt": "Potter shaping clay on the wheel"
+      },
+      {
+        "src": "/images/crafts/pottery/pottery1.webp",
+        "alt": "Terracotta pottery"
+      },
+      {
+        "src": "/images/crafts/pottery/pottery3.webp",
+        "alt": "Painted clay pots"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "bhujodi-weaving",
+    "name": "Bhujodi Weaving",
+    "cardTitle": "Bhujodi weaving",
+    "cardText": "Vankar weavers turn sheep and camel wool into shawls and rugs on pit looms, in patterns passed down for generations.",
+    "tagline": "Shawls that carry the desert's geometry in wool",
+    "story": "Bhujodi, twenty minutes from Bhuj, is a village of pit looms. The Vankar weavers turn local sheep and camel wool into shawls and stoles whose extra-weft motifs — temple spires, chaumukh diamonds, mirrored borders — were once woven to order for specific pastoral communities, each pattern a dialect. Today national-award-winning weavers work the same looms, and you can watch a shawl grow thread by thread.",
+    "process": [
+      {
+        "step": "Spinning",
+        "detail": "Local wool is hand-spun and plied, keeping the fibre's warmth and slight rustic slub."
+      },
+      {
+        "step": "Dyeing",
+        "detail": "Yarns are dyed in pomegranate, indigo, madder and lac — many weavers keep natural dye vats."
+      },
+      {
+        "step": "Warping",
+        "detail": "The warp is stretched and threaded on a pit loom sunk into the workshop floor."
+      },
+      {
+        "step": "Weaving",
+        "detail": "Extra-weft motifs are counted in by hand, row by row — a fine shawl takes weeks."
+      }
+    ],
+    "whereToBuy": [
+      "Bhujodi village — weaver homes",
+      "Bhuj emporiums",
+      "Shrujan & Khamir centres"
+    ],
+    "related": [
+      "bhujodi",
+      "bhuj",
+      "mandvi"
+    ],
+    "heroImage": "/images/crafts/weaving/weaving-hero.webp",
+    "heroAlt": "Wooden handloom with a half-woven shawl",
+    "gallery": [
+      {
+        "src": "/images/crafts/weaving/weaving-hero.webp",
+        "alt": "Pit loom with a shawl in progress"
+      },
+      {
+        "src": "/images/bhuj/bhujodi.webp",
+        "alt": "Weaving and handicraft shop at Bhujodi"
+      }
+    ],
+    "buyingTips": []
+  },
+  {
+    "slug": "leather-craft",
+    "name": "Leather Craft",
+    "cardTitle": "Leather craft",
+    "cardText": "The Mochi community has worked leather in Kutch for over 400 years: mojari shoes, bags and belts finished with embroidery and mirrors.",
+    "tagline": "Mojaris, bags and belts, stitched and mirrored by hand",
+    "story": "Leather craft in Kutch is a centuries-old tradition practised mainly by the Mochi community. For the pastoral communities they once made shoes, water bags, saddles and storage containers, valued in the desert for their durability. Over time the work took on the region's embroidery, mirror work and colour, and the hand-made Kutchi mojari became known far beyond Kutch.",
+    "process": [
+      {
+        "step": "Tanning",
+        "detail": "Hides are cleaned and softened with vegetable tanning from bark, roots and leaves, soaking for weeks."
+      },
+      {
+        "step": "Cutting",
+        "detail": "Pieces are cut to patterns passed down through generations of the same families."
+      },
+      {
+        "step": "Stitching",
+        "detail": "Uppers are stitched by hand and soles are built from layers of leather stitched together."
+      },
+      {
+        "step": "Embellishing",
+        "detail": "Thread embroidery, mirror work and beadwork are added to the finished piece."
+      }
+    ],
+    "whereToBuy": [
+      "Leather craft shops in Bhuj",
+      "Artisan workshops in the villages around Bhuj"
+    ],
+    "related": [
+      "bhuj"
+    ],
+    "heroImage": "/images/crafts/leather/leather-hero.webp",
+    "heroAlt": "Embroidered leather bags and slippers",
+    "gallery": [
+      {
+        "src": "/images/crafts/leather/leather-hero.webp",
+        "alt": "Embroidered leather bags and mojaris"
+      }
+    ],
+    "buyingTips": [
+      "Check the stitching: it should be tight and even.",
+      "Mirrors should sit firmly and embroidery should have no loose threads.",
+      "Ask whether the embroidery is done by hand or by machine.",
+      "New mojaris feel snug at first and stretch to fit within about a week."
+    ]
+  }
+]

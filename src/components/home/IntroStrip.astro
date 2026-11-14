@@ -1,35 +1,52 @@
 ---
 // IntroStrip.astro
+
+const highlights = [
+  {
+    img: "/images/dhordo-white-rann/white-rann.webp",
+    alt: "Salt flats of the Great Rann",
+    title: "The Great Rann",
+    text: "The world's largest salt desert, glowing white under the full moon."
+  },
+  {
+    img: "/images/chhari-dhand/Chhari-Dhand1.webp",
+    alt: "Darter bird at Chhari Dhandh",
+    title: "Wildlife",
+    text: "Flamingos, Great Indian Bustards and wild asses in their own habitat."
+  },
+  {
+    img: "/images/experiences/crafts.webp",
+    alt: "Embroidered textiles at a craft stall",
+    title: "Living crafts",
+    text: "Ajrakh printing, Rogan art and Bandhani, still made by hand."
+  },
+  {
+    img: "/images/places/72-jinalaya/main.webp",
+    alt: "Domes of the 72 Jinalaya temple complex",
+    title: "Sacred heritage",
+    text: "Ancient temples, Sufi dargahs, Harappan ruins and gurudwaras."
+  },
+  {
+    img: "/images/experiences/beach.webp",
+    alt: "Calm sea at dusk on the Kutch coast",
+    title: "Hidden shores",
+    text: "Untouched Arabian Sea beaches with no crowds, just silence."
+  }
+];
 ---
 
 <div class="intro-bar">
   <div class="home-container">
-    <div class="intro-grid">
-      <div class="intro-card scroll-reveal">
-        <div class="intro-card-icon">🏜️</div>
-        <h3 class="intro-card-title">The Great Rann</h3>
-        <p class="intro-card-text">World's largest salt desert, glowing white under the full moon.</p>
-      </div>
-      <div class="intro-card scroll-reveal">
-        <div class="intro-card-icon">🦩</div>
-        <h3 class="intro-card-title">Wildlife Wonders</h3>
-        <p class="intro-card-text">Flamingos, Great Indian Bustards, and wild asses in their habitat.</p>
-      </div>
-      <div class="intro-card scroll-reveal">
-        <div class="intro-card-icon">🎨</div>
-        <h3 class="intro-card-title">Living Crafts</h3>
-        <p class="intro-card-text">Ajrakh printing, Rogan art, Bandhani weaving — alive and thriving.</p>
-      </div>
-      <div class="intro-card scroll-reveal">
-        <div class="intro-card-icon">🛕</div>
-        <h3 class="intro-card-title">Sacred Heritage</h3>
-        <p class="intro-card-text">Ancient temples, Sufi dargahs, Harappan ruins, and Sikh gurudwaras.</p>
-      </div>
-      <div class="intro-card scroll-reveal">
-        <div class="intro-card-icon">🌊</div>
-        <h3 class="intro-card-title">Hidden Shores</h3>
-        <p class="intro-card-text">Untouched beaches on the Arabian Sea — no crowds, just silence.</p>
-      </div>
-    </div>
+    <ul class="intro-grid">
+      {highlights.map(item => (
+        <li class="intro-card">
+          <span class="intro-coin">
+            <img src={item.img} alt={item.alt} loading="lazy" decoding="async" width="160" height="160" />
+          </span>
+          <h3 class="intro-card-title">{item.title}</h3>
+          <p class="intro-card-text">{item.text}</p>
+        </li>
+      ))}
+    </ul>
   </div>
 </div>

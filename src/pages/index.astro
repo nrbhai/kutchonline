@@ -13,7 +13,8 @@ import MapSection from "../components/home/MapSection.astro";
 import PlannerForm from "../components/home/PlannerForm.astro";
 import Footer from "../components/home/Footer.astro";
 
-import "../styles/home.css";
+import "../styles/neu-base.css";
+import "../styles/home-neu.css";
 ---
 
 <Layout 
@@ -21,7 +22,11 @@ import "../styles/home.css";
   theme="kutch" 
   description="Discover 40+ hidden gems, offbeat places, and underrated destinations across Kutch. Your ultimate Kutch tourism guide for culture, heritage, and adventure."
 >
-  <div class="home-page">
+  <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/images/dhordo-white-rann/HERO-1400.webp" fetchpriority="high" />
+  </Fragment>
+  <div class="home-page neu-page neu-home">
     <Header />
     <Hero />
     <IntroStrip />

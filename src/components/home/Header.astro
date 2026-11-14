@@ -1,5 +1,7 @@
 ---
 // Header.astro
+// `base` prefixes the in-page section links, e.g. "/" on pages other than the homepage.
+const { base = "" } = Astro.props;
 ---
 
 <!-- SCROLL PROGRESS BAR -->
@@ -10,22 +12,21 @@
 <!-- NAVIGATION HEADER -->
 <header class="nav-header" id="navHeader">
   <div class="nav-container">
-    <a href="/" class="nav-brand">
-      <span class="nav-logo-text">KUTCH<span class="nav-logo-accent">ONLINE</span></span>
-      <span class="nav-logo-sub">Explorer</span>
+    <a href="/" class="nav-brand" aria-label="KutchOnline home">
+      <img class="nav-logo-img" src="/images/logo/kutchonline-logo.webp" alt="KutchOnline" width="858" height="120" />
     </a>
     
-    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">☰</button>
+    <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">☰</button>
     
     <ul class="nav-menu" id="navMenu">
-      <li><a href="#hidden" class="active">Hidden Gems</a></li>
-      <li><a href="#popular">Popular</a></li>
-      <li><a href="#culture">Culture</a></li>
-      <li><a href="#food">Food</a></li>
-      <li><a href="#festivals">Festivals</a></li>
-      <li><a href="#tips">Tips</a></li>
-      <li><a href="#map">Map</a></li>
-      <li><a href="#plan" class="nav-cta-btn">Plan Trip</a></li>
+      <li><a href={`${base}#hidden`} class:list={[{ active: !base }]}>Hidden Gems</a></li>
+      <li><a href={`${base}#popular`}>Popular</a></li>
+      <li><a href={`${base}#culture`}>Culture</a></li>
+      <li><a href={`${base}#food`}>Food</a></li>
+      <li><a href={`${base}#festivals`}>Festivals</a></li>
+      <li><a href={`${base}#tips`}>Tips</a></li>
+      <li><a href={`${base}#map`}>Map</a></li>
+      <li><a href={`${base}#plan`} class="nav-cta-btn">Plan Trip</a></li>
     </ul>
   </div>
 </header>

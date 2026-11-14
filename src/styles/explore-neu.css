@@ -1,0 +1,1091 @@
+/* ==========================================================================
+   KUTCH EXPLORER DESTINATION GUIDE
+   Builds on neu-base.css (tokens, header, hero, footer).
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Heading system: Rozha One section titles embossed into the salt, each
+   section in its own dark dye colour; Tiro Devanagari Hindi for subheads.
+   -------------------------------------------------------------------------- */
+.neu-explore {
+  --font-sub: 'Tiro Devanagari Hindi', Georgia, serif;
+  --font-subhead: 'Rasa', Georgia, serif;
+  --sub-orange: #A3410C;
+  --sub-green: #1C6B3C;
+  --sub-blue: #1E3A8A;
+  --tone: var(--ink);
+  --emboss: var(--emboss-lg);
+  --emboss-sm: var(--emboss-xs);
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1l2.6 5.4L20.5 4l-2.4 5.9L23 12l-4.9 2.1 2.4 5.9-5.9-2.4L12 23l-2.6-5.4L3.5 20l2.4-5.9L1 12l4.9-2.1L3.5 4l5.9 2.4zM12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6z'/%3E%3C/svg%3E");
+}
+
+/* Section colours (icons): indigo, brand purple, turmeric, teal, plum, forest */
+.tone-indigo { --tone: #1E3266; }
+.tone-brand { --tone: #5E17EB; }
+.tone-turmeric { --tone: #5C3B0E; }
+.tone-teal { --tone: #0E4A4A; }
+.tone-plum { --tone: #4A1E4F; }
+.tone-forest { --tone: #23452B; }
+.tone-ink { --tone: #1C2433; }
+
+/* Section icons (line icons drawn in the section colour) */
+.ico-landmark { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M4 22v-4h16v4'/%3E%3Cpath d='M12 2 21 7H3z'/%3E%3C/svg%3E"); }
+.ico-route { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='6' cy='19' r='3'/%3E%3Cpath d='M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15'/%3E%3Ccircle cx='18' cy='5' r='3'/%3E%3C/svg%3E"); }
+.ico-utensils { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20'/%3E%3Cpath d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7'/%3E%3C/svg%3E"); }
+.ico-bag { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'/%3E%3Cpath d='M3 6h18M16 10a4 4 0 0 1-8 0'/%3E%3C/svg%3E"); }
+.ico-camera { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z'/%3E%3Ccircle cx='12' cy='13' r='3.5'/%3E%3C/svg%3E"); }
+.ico-compass { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3z'/%3E%3C/svg%3E"); }
+.ico-sun { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4'/%3E%3C/svg%3E"); }
+.ico-signpost { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v3M12 13v8M18.5 13h-13L2 9.5 5.5 6h13L22 9.5z'/%3E%3C/svg%3E"); }
+.ico-users { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2'/%3E%3Ccircle cx='9' cy='7' r='4'/%3E%3Cpath d='M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8'/%3E%3C/svg%3E"); }
+.ico-bulb { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4'/%3E%3C/svg%3E"); }
+.ico-pin { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z'/%3E%3Ccircle cx='12' cy='10' r='3'/%3E%3C/svg%3E"); }
+.ico-info { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4M12 8h.01'/%3E%3C/svg%3E"); }
+.ico-steps { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 2 10 5-10 5L2 7z'/%3E%3Cpath d='m2 17 10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"); }
+
+.guide-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 3.6rem;
+  padding-left: 4.6rem;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  line-height: 1.05;
+  color: var(--brand);
+  text-shadow: var(--emboss);
+}
+
+/* Raised disc with an Ajrakh-style star in the section colour */
+.guide-title::before,
+.guide-title::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  border-radius: 50%;
+}
+
+.guide-title::before {
+  left: 0;
+  width: 3.4rem;
+  height: 3.4rem;
+  margin-top: -1.7rem;
+  background: var(--salt);
+  box-shadow: var(--raise-sm);
+}
+
+.guide-title::after {
+  left: 0.85rem;
+  width: 1.7rem;
+  height: 1.7rem;
+  margin-top: -0.85rem;
+  border-radius: 0;
+  background: var(--tone);
+  -webkit-mask: var(--icon, var(--star)) center / contain no-repeat;
+  mask: var(--icon, var(--star)) center / contain no-repeat;
+}
+
+.guide-deck {
+  padding-left: 4.6rem;
+  margin-bottom: 2rem;
+  max-width: 60ch;
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 1.2rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+}
+
+/* --------------------------------------------------------------------------
+   Wide page: the guide uses more of large screens than the homepage
+   -------------------------------------------------------------------------- */
+@media (min-width: 769px) {
+  .neu-explore .home-container,
+  .neu-explore .nav-container {
+    max-width: 1800px;
+  }
+
+  .neu-explore .home-container {
+    padding: 0 2.5rem;
+  }
+
+  .neu-explore .footer-sec::before {
+    max-width: none;
+    width: min(1720px, calc(100% - 5rem));
+  }
+}
+
+@media (min-width: 1025px) {
+  .neu-explore .hero-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 4.5rem;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Hero additions
+   -------------------------------------------------------------------------- */
+.crumbs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.35rem 0.5rem;
+  margin-bottom: 1.6rem;
+  border-radius: 999px;
+  box-shadow: var(--press-sm);
+  font-size: 0.92rem;
+}
+
+.crumbs a,
+.crumbs span {
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.crumbs a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.crumbs a:hover {
+  color: var(--brand);
+}
+
+.crumbs a::after {
+  content: '/';
+  margin-left: 0.8rem;
+  color: #8f99aa;
+}
+
+.crumbs span {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.dest-title {
+  font-size: clamp(3.6rem, 9vw, 7.5rem);
+  color: var(--brand);
+  text-shadow: var(--emboss-lg);
+  line-height: 1.1;
+  margin-bottom: 0.9rem;
+}
+
+.dest-tagline {
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+  line-height: 1.2;
+  color: var(--ink);
+  text-shadow: var(--emboss-sm);
+  margin-bottom: 1.5rem;
+}
+
+.dest-lead {
+  max-width: 46ch;
+  font-size: 1.12rem;
+}
+
+.dest-lead a,
+.guide-main p a,
+.aside-list a {
+  color: var(--indigo);
+  font-weight: 600;
+  text-underline-offset: 3px;
+}
+
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.why-go {
+  max-width: 46ch;
+  margin-bottom: 2rem;
+  padding: 1.1rem 1.3rem 1.2rem;
+  border-radius: 22px;
+  box-shadow: var(--press-sm);
+}
+
+.why-go-label {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-family: var(--font-subhead);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--sub-orange);
+  text-shadow: var(--emboss-sm);
+}
+
+.why-go p {
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.why-go-cta {
+  margin-top: 1rem;
+}
+
+.chip-link {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: var(--salt);
+  box-shadow: var(--raise-sm);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: box-shadow 0.25s var(--ease), color 0.25s var(--ease);
+}
+
+.chip-link:hover {
+  color: var(--brand);
+  box-shadow: 2px 2px 5px var(--lo), -2px -2px 5px var(--hi);
+}
+
+.chip-link:active {
+  box-shadow: var(--press-sm);
+}
+
+/* --------------------------------------------------------------------------
+   One full-width column: every section uses the whole page width
+   -------------------------------------------------------------------------- */
+.guide-main {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.neu-explore .guide-sec {
+  padding: 0;
+  margin-bottom: 4.5rem;
+}
+
+/* Places to see */
+.landmark-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.landmark-card {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  border-radius: 28px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+}
+
+.landmark-media {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.landmark-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.landmark-body {
+  padding: 1.1rem 0.7rem 0.6rem;
+}
+
+.landmark-card--text .landmark-body {
+  padding: 1.2rem 1rem 1rem;
+}
+
+.landmark-body h3,
+.step-card h3,
+.plan-day h3,
+.label-list h3,
+.nearby-card h3,
+.aside-list h3 {
+  font-family: var(--font-subhead);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  text-shadow: var(--emboss-sm);
+}
+
+/* Subheadings cycle through dark orange, green and dark blue */
+:is(.landmark-grid, .steps-grid, .plan-grid, .label-list, .aside-list, .nearby-grid) > :nth-child(3n + 1) h3 {
+  color: var(--sub-orange);
+}
+
+:is(.landmark-grid, .steps-grid, .plan-grid, .label-list, .aside-list, .nearby-grid) > :nth-child(3n + 2) h3 {
+  color: var(--sub-green);
+}
+
+:is(.landmark-grid, .steps-grid, .plan-grid, .label-list, .aside-list, .nearby-grid) > :nth-child(3n) h3 {
+  color: var(--sub-blue);
+}
+
+.landmark-body h3 {
+  font-size: 1.55rem;
+  line-height: 1.2;
+  margin-bottom: 0.35rem;
+}
+
+.landmark-body p {
+  color: var(--ink-2);
+  font-size: 0.98rem;
+}
+
+.time-chip {
+  display: inline-block;
+  margin-bottom: 0.6rem;
+  padding: 0.2rem 0.75rem;
+  border-radius: 999px;
+  box-shadow: var(--press-sm);
+  color: var(--tone);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Craft process: numbered stages */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.step-card {
+  padding: 1.6rem;
+  border-radius: 28px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+}
+
+.step-no {
+  display: grid;
+  place-items: center;
+  width: 3.2rem;
+  height: 3.2rem;
+  margin-bottom: 1.1rem;
+  border-radius: 50%;
+  box-shadow: var(--press-sm);
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--brand);
+  text-shadow: var(--emboss-sm);
+}
+
+.step-card h3 {
+  font-size: 1.45rem;
+  line-height: 1.2;
+  margin-bottom: 0.4rem;
+}
+
+.step-card p {
+  color: var(--ink-2);
+  font-size: 0.98rem;
+}
+
+/* Places to buy: as many columns as items, so the row always fills */
+.label-list.outlet-list {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.buying-tips {
+  margin-top: 2rem;
+}
+
+.buying-tips .aside-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2.5rem;
+}
+
+/* In two columns, the separator line belongs only to the second row onwards */
+.buying-tips .aside-list li + li {
+  padding-top: 0;
+  box-shadow: none;
+}
+
+.buying-tips .aside-list li:nth-child(n + 3) {
+  padding-top: 1rem;
+  box-shadow: inset 0 2px 2px -1px var(--lo), inset 0 3px 1px -1px var(--hi);
+}
+
+/* Day plan */
+.plan-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.plan-day {
+  padding: 1.6rem;
+  border-radius: 28px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+}
+
+.plan-day-no {
+  display: block;
+  color: var(--tone);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.plan-day h3 {
+  font-size: 1.6rem;
+  line-height: 1.2;
+  margin-bottom: 1.2rem;
+}
+
+/* Morning, afternoon and evening side by side */
+.plan-slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.plan-slots li {
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  box-shadow: var(--press-sm);
+}
+
+.plan-time {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--tone);
+  margin-bottom: 0.15rem;
+}
+
+.plan-slots p {
+  color: var(--ink-2);
+  font-size: 0.97rem;
+  line-height: 1.5;
+}
+
+.legacy-itinerary {
+  padding: 1.6rem;
+  border-radius: 28px;
+  box-shadow: var(--press);
+  color: var(--ink-2);
+}
+
+/* Eat and shop */
+.label-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+
+/* Four items: one row of four, or 2 x 2 on narrower screens */
+.label-list--four {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.label-card {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  border-radius: 24px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+}
+
+.label-media {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.label-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.label-body {
+  padding: 1rem 0.7rem 0.6rem;
+}
+
+/* No photo: an inset well, so it reads as a note rather than a missing image */
+.label-card--text {
+  padding: 0;
+  background: transparent;
+  box-shadow: var(--press-sm);
+}
+
+.label-card--text .label-body {
+  padding: 1.2rem 1.3rem;
+}
+
+.label-list h3 {
+  font-size: 1.38rem;
+  line-height: 1.2;
+  margin-bottom: 0.3rem;
+}
+
+.label-list p {
+  color: var(--ink-2);
+  font-size: 0.97rem;
+  line-height: 1.55;
+}
+
+/* --------------------------------------------------------------------------
+   Plan your visit: rows of equal-height panels; the last one fills its row
+   -------------------------------------------------------------------------- */
+.practical-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.practical-grid.last3-2 > :last-child { grid-column: span 2; }
+.practical-grid.last3-3 > :last-child { grid-column: 1 / -1; }
+
+.practical-grid .aside-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+/* The map grows to fill a stretched panel */
+.practical-grid .map-well {
+  flex: 1;
+  display: flex;
+}
+
+.practical-grid .map-well iframe {
+  flex: 1;
+  height: auto;
+  min-height: 280px;
+}
+
+.aside-panel {
+  padding: 1.6rem;
+  border-radius: 28px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+}
+
+.aside-panel h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.7rem;
+  line-height: 1.15;
+  color: var(--brand);
+  text-shadow: var(--emboss-md);
+  margin-bottom: 1.1rem;
+}
+
+.aside-panel h2::before {
+  content: '';
+  flex: none;
+  width: 1.45rem;
+  height: 1.45rem;
+  background: var(--tone);
+  -webkit-mask: var(--icon, var(--star)) center / contain no-repeat;
+  mask: var(--icon, var(--star)) center / contain no-repeat;
+}
+
+.aside-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.aside-list li + li {
+  padding-top: 1rem;
+  border-top: 2px solid transparent;
+  box-shadow: inset 0 2px 2px -1px var(--lo), inset 0 3px 1px -1px var(--hi);
+}
+
+.aside-list h3 {
+  font-size: 1.24rem;
+  line-height: 1.25;
+  margin-bottom: 0.2rem;
+}
+
+.aside-list p {
+  color: var(--ink-2);
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.map-well {
+  padding: 8px;
+  border-radius: 20px;
+  box-shadow: var(--press);
+}
+
+.map-well iframe {
+  display: block;
+  width: 100%;
+  height: 260px;
+  border: 0;
+  border-radius: 14px;
+}
+
+/* --------------------------------------------------------------------------
+   Gallery: a full-width mosaic below the guide
+   -------------------------------------------------------------------------- */
+.neu-explore .gallery-sec {
+  padding: 0 0 5.5rem;
+}
+
+.photo-mosaic {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-rows: clamp(150px, 11vw, 230px);
+  grid-auto-flow: dense;
+  gap: 1.4rem;
+}
+
+/* One to three photos: an even row of larger tiles */
+.photo-mosaic.photo-mosaic--few {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-auto-rows: clamp(220px, 20vw, 320px);
+}
+
+/* Large and wide tiles are chosen per page so the 6-column rows fill
+   without gaps; narrower screens use an even grid instead. */
+@media (min-width: 1281px) {
+  .tile-big {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .tile-wide {
+    grid-column: span 2;
+  }
+}
+
+.photo-tile {
+  position: relative;
+  display: block;
+  padding: 8px;
+  border: 0;
+  border-radius: 24px;
+  background: var(--salt);
+  box-shadow: var(--raise-sm);
+  cursor: zoom-in;
+  transition: box-shadow 0.25s var(--ease);
+}
+
+.photo-tile:hover {
+  box-shadow: 2px 2px 5px var(--lo), -2px -2px 5px var(--hi);
+}
+
+.photo-tile:active {
+  box-shadow: var(--press-sm);
+}
+
+.photo-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 17px;
+}
+
+.photo-caption {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 18px;
+  padding: 0.45rem 0.8rem;
+  border-radius: 12px;
+  background: rgba(228, 232, 238, 0.93);
+  box-shadow: 0 2px 8px rgba(28, 36, 51, 0.18);
+  color: var(--ink);
+  font: 500 0.9rem/1.3 var(--font-body);
+  text-align: left;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease);
+}
+
+.photo-tile:hover .photo-caption,
+.photo-tile:focus-visible .photo-caption,
+.tile-big .photo-caption {
+  opacity: 1;
+  transform: none;
+}
+
+.tile-big .photo-caption {
+  right: auto;
+  font-family: var(--font-sub);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+/* Viewer */
+.photo-viewer {
+  margin: auto;
+  width: min(1200px, 94vw);
+  max-width: none;
+  padding: 1rem 1rem 1.2rem;
+  border: 0;
+  border-radius: 28px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+  color: var(--ink);
+}
+
+.photo-viewer::backdrop {
+  background: rgba(28, 36, 51, 0.6);
+}
+
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+  padding-left: 0.4rem;
+}
+
+.viewer-count {
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  box-shadow: var(--press-sm);
+  color: var(--ink-2);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.viewer-close {
+  padding: 0.6rem 1.2rem;
+}
+
+.viewer-stage {
+  position: relative;
+}
+
+.viewer-stage img {
+  width: 100%;
+  max-height: 74vh;
+  object-fit: contain;
+  border-radius: 18px;
+  background: #d5dbe4;
+}
+
+.viewer-nav {
+  position: absolute;
+  top: 37vh;
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  margin-top: -25px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(228, 232, 238, 0.94);
+  box-shadow: 4px 4px 10px rgba(28, 36, 51, 0.25), -2px -2px 6px rgba(255, 255, 255, 0.5);
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.viewer-nav:hover {
+  color: var(--brand);
+}
+
+.viewer-nav:active {
+  box-shadow: var(--press-sm);
+}
+
+.viewer-prev {
+  left: 14px;
+}
+
+.viewer-next {
+  right: 14px;
+}
+
+.viewer-stage figcaption {
+  padding: 0.9rem 0.4rem 0;
+  text-align: center;
+  color: var(--ink-2);
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 1.15rem;
+}
+
+/* --------------------------------------------------------------------------
+   Nearby
+   -------------------------------------------------------------------------- */
+.neu-explore .nearby-sec {
+  padding: 1rem 0 5rem;
+}
+
+.nearby-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+/* Rows adapt to the number of cards so they always fill the width */
+.nearby-grid.nearby-grid--count-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.nearby-grid.nearby-grid--count-1,
+.nearby-grid.nearby-grid--count-2 {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+/* One or two cards: photo beside the text */
+:is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-card {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  column-gap: 1.6rem;
+  padding: 10px 1.6rem 10px 10px;
+}
+
+:is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-media {
+  grid-row: 1 / -1;
+  margin-bottom: 0;
+}
+
+:is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-card h3 {
+  grid-row: 2;
+  font-size: 1.7rem;
+  margin-bottom: 0.4rem;
+}
+
+:is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-card p {
+  grid-row: 3;
+  font-size: 1.02rem;
+  max-width: 60ch;
+}
+
+:is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-more {
+  grid-row: 4;
+  align-self: start;
+}
+
+.nearby-more {
+  display: inline-block;
+  margin-top: 0.7rem;
+  padding: 0 0.6rem;
+  color: var(--indigo);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.nearby-card {
+  display: block;
+  padding: 10px 10px 1.2rem;
+  border-radius: 26px;
+  background: var(--salt);
+  box-shadow: var(--raise);
+  color: inherit;
+  text-decoration: none;
+  transition: box-shadow 0.3s var(--ease);
+}
+
+a.nearby-card:hover {
+  box-shadow: var(--raise-sm);
+}
+
+a.nearby-card:active {
+  box-shadow: var(--press-sm);
+}
+
+.nearby-media {
+  margin-bottom: 0.9rem;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.nearby-media img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.nearby-card h3 {
+  padding: 0 0.6rem;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  margin-bottom: 0.2rem;
+}
+
+.nearby-card p {
+  padding: 0 0.6rem;
+  color: var(--ink-2);
+  font-size: 0.94rem;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive
+   -------------------------------------------------------------------------- */
+@media (max-width: 1400px) {
+  .landmark-grid,
+  .label-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .label-list--four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1280px) {
+
+  .photo-mosaic {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: clamp(140px, 15vw, 200px);
+  }
+}
+
+@media (max-width: 1024px) {
+  /* Bring the photo up between the tagline and the intro text */
+  .neu-explore .hero-grid {
+    gap: 0;
+  }
+
+  .neu-explore .hero-copy {
+    display: contents;
+  }
+
+  .neu-explore .crumbs {
+    justify-self: start;
+  }
+
+  .neu-explore .hero-frame {
+    order: 1;
+    margin: 0.5rem 0 3rem;
+  }
+
+  .neu-explore .dest-lead,
+  .neu-explore .jump-links {
+    order: 2;
+  }
+
+  .landmark-grid,
+  .steps-grid,
+  .label-list,
+  .label-list--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .plan-slots {
+    grid-template-columns: 1fr;
+  }
+
+  .practical-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .practical-grid.last3-2 > :last-child,
+  .practical-grid.last3-3 > :last-child {
+    grid-column: auto;
+  }
+
+  .practical-grid.last2-2 > :last-child {
+    grid-column: 1 / -1;
+  }
+
+  .nearby-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .landmark-grid,
+  .steps-grid,
+  .label-list,
+  .label-list--four {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-mosaic.photo-mosaic--few {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 220px;
+  }
+
+  .buying-tips .aside-list {
+    grid-template-columns: 1fr;
+  }
+
+  .buying-tips .aside-list li:nth-child(2) {
+    padding-top: 1rem;
+    box-shadow: inset 0 2px 2px -1px var(--lo), inset 0 3px 1px -1px var(--hi);
+  }
+
+  .practical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .practical-grid.last2-2 > :last-child {
+    grid-column: auto;
+  }
+
+  .photo-mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 140px;
+    gap: 0.9rem;
+  }
+
+  .photo-tile {
+    padding: 6px;
+    border-radius: 20px;
+  }
+
+  .photo-caption {
+    display: none;
+  }
+
+  .viewer-nav {
+    top: 30vh;
+    width: 42px;
+    height: 42px;
+    margin-top: -21px;
+  }
+
+  .neu-explore .guide-sec {
+    margin-bottom: 3.5rem;
+  }
+
+  .guide-title {
+    padding-left: 3.7rem;
+  }
+
+  .guide-title::before {
+    width: 2.8rem;
+    height: 2.8rem;
+    margin-top: -1.4rem;
+  }
+
+  .guide-title::after {
+    left: 0.7rem;
+    width: 1.4rem;
+    height: 1.4rem;
+    margin-top: -0.7rem;
+  }
+
+  .guide-deck {
+    padding-left: 0;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .nearby-grid,
+  .nearby-grid.nearby-grid--count-3 {
+    grid-template-columns: 1fr;
+  }
+
+  :is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-card {
+    display: block;
+    padding: 10px 10px 1.2rem;
+  }
+
+  :is(.nearby-grid--count-1, .nearby-grid--count-2) .nearby-media {
+    margin-bottom: 0.9rem;
+  }
+}

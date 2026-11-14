@@ -1,0 +1,400 @@
+---
+// DestinationNeu.astro
+// Neumorphic destination guide. Renders one place from src/lib/places.js:
+// a destinations.json entry, or a page built from a hidden gem.
+import Layout from "../../layouts/Layout.astro";
+import Header from "../home/Header.astro";
+import Footer from "../home/Footer.astro";
+import PhotoGallery from "./PhotoGallery.astro";
+import { resolveImg } from "../../lib/places.js";
+import PlaceCards from "./PlaceCards.astro";
+import "../../styles/neu-base.css";
+import "../../styles/explore-neu.css";
+
+const { dest, allDestinations } = Astro.props;
+
+const decodeEntities = (text = "") => text.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
+
+
+// Map old ../destinations/x.html links to /explore/x/; unwrap links to pages that don't exist here.
+function mapLink(href) {
+  if (/^https?:\/\//.test(href) || href.startsWith("/explore/")) return href;
+  const match = href.match(/destinations\/([^/.]+)(?:\.html)?/);
+  if (match && allDestinations.some(d => d.slug === match[1])) return `/explore/${match[1]}/`;
+  return null;
+}
+
+function cleanHtml(html = "") {
+  return html
+    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+    .replace(/\sstyle="[^"]*"/g, "")
+    .replace(/<a\s+href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/g, (_, href, text) => {
+      const mapped = mapLink(href);
+      return mapped ? `<a href="${mapped}">${text}</a>` : text;
+    });
+}
+
+// "<strong>Label</strong>: body" -> { label, body }
+function splitLabel(html = "") {
+  const cleaned = cleanHtml(html).trim();
+  const match = cleaned.match(/^<strong>([\s\S]*?)<\/strong>\s*[:\-–]?\s*([\s\S]*)$/);
+  if (!match) return { label: "", body: cleaned };
+  return { label: match[1].replace(/[:\s]+$/, ""), body: match[2] };
+}
+
+// Photos for food and shopping items: explicit per-destination map first,
+// then a few safe keywords matched against the item title.
+const keywordImages = [
+  [/dabeli/i, "/images/food/dabeli.webp", "Kutchi dabeli"],
+  [/pakwan/i, "/images/food/pakwan.webp", "Crisp layered pakwan"],
+  [/puri/i, "/images/food/purisak.webp", "Puri with sak"],
+  [/thali/i, "/images/blog-images/kutchi-cuisine/kutchi-thali.webp", "Kutchi thali"],
+  [/sweet|mithai/i, "/images/food/mithai.webp", "Kutchi sweets"],
+  [/bandhani/i, "/images/crafts/bandhani/bandhani3.webp", "Bandhani fabrics"],
+  [/ajrakh/i, "/images/crafts/ajrakh/ajrakh3.webp", "Ajrakh block-printed cloth"],
+  [/pottery|potter/i, "/images/crafts/pottery/pottery1.webp", "Hand-painted Kutch pottery"],
+  [/leather/i, "/images/crafts/leather/leather-hero.webp", "Embroidered leather goods"]
+];
+
+function withImage(item) {
+  const plain = item.label.replace(/<[^>]+>/g, "").trim();
+  const explicit = dest.itemImages?.[plain];
+  if (explicit) return { ...item, img: resolveImg(explicit.src), alt: explicit.alt };
+  const match = keywordImages.find(([pattern]) => pattern.test(plain));
+  return match ? { ...item, img: resolveImg(match[1]), alt: match[2] } : item;
+}
+
+// Data placeholders such as "Information unavailable" are skipped
+const isPlaceholder = (html = "") => /information (unavailable|coming soon)|coming soon\.{0,3}$/i.test(html.replace(/<[^>]+>/g, "").trim());
+const real = (html) => !isPlaceholder(html);
+
+const photosFirst = (a, b) => Number(!a.img) - Number(!b.img);
+
+const textLength = (html = "") => html.replace(/<!--[\s\S]*?-->/g, "").replace(/<[^>]+>/g, "").trim().length;
+
+const [rawName, ...taglineParts] = decodeEntities(dest.heroTitle).split(/\s+[—-]\s+/);
+const name = rawName.replace(/\s+/g, " ").trim();
+const taglineRaw = taglineParts.join(" — ").trim();
+const tagline = /Tourist Attraction|MyKutch/i.test(taglineRaw) ? "" : taglineRaw;
+
+const landmarks = (dest.landmarks || [])
+  .filter(l => real(l.desc))
+  .map(l => {
+    const duration = (l.desc || "").match(/^\((.+?)\)\s*/);
+    return {
+      title: l.title,
+      img: resolveImg(l.img),
+      duration: duration ? duration[1] : "",
+      desc: duration ? l.desc.slice(duration[0].length) : l.desc
+    };
+  })
+  .sort((a, b) => Number(!a.img) - Number(!b.img));
+
+const eats = (dest.eats || []).filter(real).map(splitLabel).map(withImage).sort(photosFirst);
+const shopping = (dest.shopping || []).filter(real).map(splitLabel).map(withImage).sort(photosFirst);
+const reach = (dest.howToReach || []).filter(real).map(splitLabel);
+const goodFor = (dest.whoShouldVisit || []).filter(real).map(splitLabel);
+const seasons = dest.whenToVisit
+  ? dest.whenToVisit.split(/(?:<br\s*\/?>\s*){2,}/).map(splitLabel).filter(s => s.body)
+  : [];
+const plan = dest.plan || [];
+const legacyItinerary = !plan.length && textLength(dest.itinerary) > 40 ? cleanHtml(dest.itinerary) : "";
+const gallery = (dest.gallery || []).map(g => ({ src: resolveImg(g.src), alt: g.alt })).filter(g => g.src);
+const mapSrc = dest.mapIframe ? decodeEntities(dest.mapIframe) : "";
+
+const nearby = (dest.nearby || []).map(n => {
+  const href = mapLink(n.link || "") || "";
+  const slug = href.match(/\/explore\/([^/]+)\//)?.[1];
+  const target = slug && allDestinations.find(d => d.slug === slug);
+  return { ...n, href, img: resolveImg(n.img || target?.heroImage) };
+});
+const nearbyTitle = dest.nearbyTitle || `Keep exploring near ${name}`;
+const nearbyDeck = dest.nearbyDeck || `Day trips and drives that start from ${name}.`;
+
+const heroImg = resolveImg(dest.heroImage) || landmarks.find(l => l.img)?.img || gallery[0]?.src || "";
+const heroAlt = dest.heroAlt || `${name}, Kutch`;
+const bestTime = seasons[0]?.label || "";
+const facts = dest.facts || [];
+const lead = cleanHtml(dest.leadText);
+
+
+const asideHasContent = facts.length || seasons.length || reach.length || goodFor.length || dest.tips?.length || mapSrc;
+const mainHasContent = landmarks.length || plan.length || legacyItinerary || eats.length || shopping.length;
+// Practical panels sit in rows of equal height; the last panel (usually the map)
+// widens to fill its row, so every row ends flush at 3 and at 2 columns.
+const panelCount = [facts.length, seasons.length, reach.length, goodFor.length, dest.tips?.length, mapSrc].filter(Boolean).length;
+const lastSpan3 = 3 - ((panelCount - 1) % 3);
+const lastSpan2 = 2 - ((panelCount - 1) % 2);
+
+const sections = [
+  landmarks.length && { id: "see", label: "Places to see" },
+  (plan.length || legacyItinerary) && { id: "plan", label: plan.length ? `${plan.length}-day plan` : "Itinerary" },
+  eats.length && { id: "eat", label: "Where to eat" },
+  shopping.length && { id: "shop", label: "Shopping" },
+  asideHasContent && { id: "practical", label: "Plan your visit" },
+  gallery.length > 1 && { id: "photos", label: "Photos" }
+].filter(Boolean);
+---
+
+<Layout
+  title={`${tagline ? `${name} — ${tagline}` : name} Travel Guide — Kutch Explorer`}
+  theme="kutch"
+  description={dest.metaDesc}
+>
+  <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
+    {heroImg && <link rel="preload" as="image" href={heroImg} fetchpriority="high" />}
+  </Fragment>
+
+  <div class="home-page neu-page neu-explore">
+    <Header base="/" />
+
+    <section class="hero-sec">
+      <div class="home-container hero-grid">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <a href="/#hidden">Places</a>
+            <span aria-current="page">{name}</span>
+          </nav>
+
+          <h1 class="hero-title dest-title">{name}</h1>
+          {tagline && <p class="dest-tagline">{tagline}</p>}
+          {lead && <p class="hero-lead dest-lead" set:html={lead} />}
+
+          {!lead && !mainHasContent && !asideHasContent && (
+            <div class="why-go">
+              <span class="why-go-label">Guide coming soon</span>
+              <p>We're still writing the full guide to {name}. Until then, browse the hidden places of Kutch.</p>
+              <a href="/#hidden" class="neu-btn neu-btn--primary why-go-cta">See the hidden places</a>
+            </div>
+          )}
+
+          {dest.whyVisit && (
+            <div class="why-go">
+              <span class="why-go-label">Why go</span>
+              <p>{dest.whyVisit}</p>
+            </div>
+          )}
+
+          {sections.length > 1 && (
+            <nav class="jump-links" aria-label="On this page">
+              {sections.map(s => <a href={`#${s.id}`} class="chip-link">{s.label}</a>)}
+            </nav>
+          )}
+        </div>
+
+        {heroImg && (
+          <figure class="hero-frame">
+            <div class="hero-well">
+              <img src={heroImg} alt={heroAlt} width="1400" height="1050" fetchpriority="high" decoding="async" />
+            </div>
+            {bestTime && (
+              <figcaption class="hero-note">
+                <strong>Best time to visit</strong>
+                <span>{bestTime}</span>
+              </figcaption>
+            )}
+          </figure>
+        )}
+      </div>
+    </section>
+
+    {(mainHasContent || asideHasContent) && (
+    <main class="home-container guide-main">
+        {landmarks.length > 0 && (
+          <section class="guide-sec tone-indigo ico-landmark" id="see">
+            <h2 class="guide-title">Places to see</h2>
+            <p class="guide-deck">{landmarks.length} stops in and around {name}, with how long to give each one.</p>
+            <div class="landmark-grid">
+              {landmarks.map(l => (
+                <article class:list={["landmark-card", { "landmark-card--text": !l.img }]}>
+                  {l.img && (
+                    <div class="landmark-media">
+                      <img src={l.img} alt={l.title} loading="lazy" decoding="async" width="640" height="440" />
+                    </div>
+                  )}
+                  <div class="landmark-body">
+                    {l.duration && <span class="time-chip">{l.duration}</span>}
+                    <h3>{l.title}</h3>
+                    <p>{l.desc}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {plan.length > 0 && (
+          <section class="guide-sec tone-brand ico-route" id="plan">
+            <h2 class="guide-title">A {plan.length}-day plan</h2>
+            <p class="guide-deck">Morning to evening, so you see the best of {name} without rushing.</p>
+            <div class="plan-grid">
+              {plan.map((day, i) => (
+                <article class="plan-day">
+                  <span class="plan-day-no">Day {i + 1}</span>
+                  <h3>{day.title}</h3>
+                  <ol class="plan-slots">
+                    {day.slots.map(slot => (
+                      <li>
+                        <span class="plan-time">{slot.time}</span>
+                        <p>{slot.text}</p>
+                      </li>
+                    ))}
+                  </ol>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {legacyItinerary && (
+          <section class="guide-sec tone-brand ico-route" id="plan">
+            <h2 class="guide-title">Itinerary</h2>
+            <div class="legacy-itinerary" set:html={legacyItinerary} />
+          </section>
+        )}
+
+        {eats.length > 0 && (
+          <section class="guide-sec tone-turmeric ico-utensils" id="eat">
+            <h2 class="guide-title">Where to eat</h2>
+            <p class="guide-deck">Local dishes and the places that make them best.</p>
+            <ul class:list={["label-list", { "label-list--four": eats.length === 4 }]}>
+              {eats.map(item => (
+                <li class:list={["label-card", { "label-card--text": !item.img }]}>
+                  {item.img && (
+                    <div class="label-media">
+                      <img src={item.img} alt={item.alt} loading="lazy" decoding="async" width="480" height="360" />
+                    </div>
+                  )}
+                  <div class="label-body">
+                    {item.label && <h3 set:html={item.label} />}
+                    <p set:html={item.body} />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {shopping.length > 0 && (
+          <section class="guide-sec tone-teal ico-bag" id="shop">
+            <h2 class="guide-title">Shopping</h2>
+            <p class="guide-deck">Bazaars, crafts and what to bring home.</p>
+            <ul class:list={["label-list", { "label-list--four": shopping.length === 4 }]}>
+              {shopping.map(item => (
+                <li class:list={["label-card", { "label-card--text": !item.img }]}>
+                  {item.img && (
+                    <div class="label-media">
+                      <img src={item.img} alt={item.alt} loading="lazy" decoding="async" width="480" height="360" />
+                    </div>
+                  )}
+                  <div class="label-body">
+                    {item.label && <h3 set:html={item.label} />}
+                    <p set:html={item.body} />
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+      {asideHasContent && (
+      <section class="guide-sec tone-ink ico-signpost" id="practical">
+        <h2 class="guide-title">Plan your visit</h2>
+        <p class="guide-deck">When to go, how to get there and what to know before you set out for {name}.</p>
+        <div class={`practical-grid last3-${lastSpan3} last2-${lastSpan2}`}>
+        {facts.length > 0 && (
+          <div class="aside-panel tone-forest ico-info">
+            <h2>At a glance</h2>
+            <ul class="aside-list">
+              {facts.map(f => (
+                <li>
+                  <h3>{f.label}</h3>
+                  <p>{f.value}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {seasons.length > 0 && (
+          <div class="aside-panel tone-turmeric ico-sun">
+            <h2>When to go</h2>
+            <ul class="aside-list">
+              {seasons.map(s => (
+                <li>
+                  {s.label && <h3 set:html={s.label} />}
+                  <p set:html={s.body} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {reach.length > 0 && (
+          <div class="aside-panel tone-indigo ico-signpost">
+            <h2>Getting there</h2>
+            <ul class="aside-list">
+              {reach.map(r => (
+                <li>
+                  {r.label && <h3 set:html={r.label} />}
+                  <p set:html={r.body} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {goodFor.length > 0 && (
+          <div class="aside-panel tone-plum ico-users">
+            <h2>Good for</h2>
+            <ul class="aside-list">
+              {goodFor.map(g => (
+                <li>
+                  {g.label && <h3 set:html={g.label} />}
+                  <p set:html={g.body} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {dest.tips && dest.tips.length > 0 && (
+          <div class="aside-panel tone-brand ico-bulb">
+            <h2>Local tips</h2>
+            <ul class="aside-list">
+              {dest.tips.map(tip => (
+                <li>
+                  <h3>{tip.title}</h3>
+                  <p>{tip.desc}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {mapSrc && (
+          <div class="aside-panel tone-teal ico-pin">
+            <h2>Map</h2>
+            <div class="map-well">
+              <iframe src={mapSrc} title={`Map of ${name}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        )}
+        </div>
+      </section>
+      )}
+    </main>
+    )}
+
+    <PhotoGallery photos={gallery} name={name} />
+
+    <PlaceCards title={nearbyTitle} deck={nearbyDeck} items={nearby} />
+
+    <Footer base="/" />
+  </div>
+</Layout>
+
+<script src="../../scripts/home.js"></script>
+

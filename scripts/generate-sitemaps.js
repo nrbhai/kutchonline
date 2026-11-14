@@ -10,18 +10,51 @@ const PUBLIC_DIR = path.join(__dirname, '../public');
 const today = new Date().toISOString().split('T')[0];
 
 // 1. Generate Sitemap for kutchonline.com
+// Built from the same data the pages are built from, so it can't drift.
+const { allPlaces } = await import('../src/lib/places.js');
+const crafts = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/crafts.json'), 'utf8'));
+const SITE = 'https://kutchonline.com';
+
+// lastmod = when the data behind a page last changed, not the build date
+const modified = (...files) => new Date(Math.max(...files.map((f) => fs.statSync(path.join(__dirname, '..', f)).mtimeMs)))
+  .toISOString().split('T')[0];
+const homeModified = modified('src/pages/index.astro', 'src/data/hidden-gems.js', 'src/data/crafts.json', 'src/data/destinations.json');
+const placesModified = modified('src/data/destinations.json', 'src/data/hidden-gems.js', 'src/components/explore/DestinationNeu.astro');
+const craftsModified = modified('src/data/crafts.json', 'src/components/crafts/CraftPage.astro');
+const mapModified = modified('src/pages/map.astro');
+
+// Pages with no guide text yet only show "Guide coming soon"; keep them out until they have content
+const stripTags = (html = '') => html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').trim();
+const hasContent = (place) =>
+  stripTags(place.leadText).length > 0 ||
+  ['landmarks', 'eats', 'shopping', 'howToReach', 'whoShouldVisit', 'tips', 'gallery'].some((key) => place[key]?.length) ||
+  Boolean(place.plan?.length);
+
+const places = allPlaces().filter((p) => p.slug !== 'destination-slug');
+const listed = places.filter(hasContent);
+const skipped = places.filter((p) => !hasContent(p)).map((p) => p.slug);
+
+const mainUrls = [
+  { loc: `${SITE}/`, lastmod: homeModified, changefreq: 'weekly', priority: '1.0' },
+  ...listed.map((p) => ({ loc: `${SITE}/explore/${p.slug}/`, lastmod: placesModified, changefreq: 'monthly', priority: p.landmarks?.length ? '0.8' : '0.7' })),
+  ...crafts.map((c) => ({ loc: `${SITE}/crafts/${c.slug}/`, lastmod: craftsModified, changefreq: 'monthly', priority: '0.7' })),
+  { loc: `${SITE}/map/`, lastmod: mapModified, changefreq: 'monthly', priority: '0.5' }
+];
+
 const mainSitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://kutchonline.com/</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-</urlset>`;
+${mainUrls.map((u) => `  <url>
+    <loc>${u.loc}</loc>
+    <lastmod>${u.lastmod}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`).join('\n')}
+</urlset>
+`;
 
 fs.writeFileSync(path.join(PUBLIC_DIR, 'sitemap.xml'), mainSitemap);
-console.log('Generated kutchonline.com sitemap in public/sitemap.xml');
+console.log(`Generated kutchonline.com sitemap with ${mainUrls.length} URLs in public/sitemap.xml`);
+if (skipped.length) console.log(`  Left out ${skipped.length} pages with no guide content yet: ${skipped.join(', ')}`);
 
 // 2. Generate a sitemap per city subdomain (<city>.kutchonline.com)
 const CITIES = {

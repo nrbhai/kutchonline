@@ -151,7 +151,8 @@ function initItineraryPlanner() {
     
     // Grab some form inputs
     const email = document.getElementById('plannerEmail').value;
-    const region = document.getElementById('plannerRegion').value;
+    const regionSelect = document.getElementById('plannerRegion');
+    const region = regionSelect.selectedOptions[0]?.text || regionSelect.value;
     const duration = document.getElementById('plannerDuration').value;
     
     // Simulate API/email submission and render response
@@ -161,11 +162,11 @@ function initItineraryPlanner() {
     const successTitle = successPanel.querySelector('h3');
     const successText = successPanel.querySelector('p');
     
-    if (successTitle) successTitle.textContent = "Khem Khem! Itinerary Configured!";
+    if (successTitle) successTitle.textContent = "Itinerary on its way";
     if (successText) {
-      successText.innerHTML = `Thank you! We've generated a custom <strong>${duration}</strong> itinerary focusing on the hidden sites of <strong>${region} Kutch</strong>. A detailed day-by-day plan has been sent to <strong>${email}</strong>.`;
+      successText.textContent = `We're preparing your itinerary (${duration}, ${region}). It will arrive at ${email}.`;
     }
-    
+
     successPanel.style.display = 'block';
     successPanel.classList.add('animate-fade-in');
   });
@@ -180,33 +181,21 @@ function initMobileMenu() {
   
   if (!toggleBtn || !menuList) return;
   
+  const setOpen = (open) => {
+    menuList.classList.toggle('is-open', open);
+    toggleBtn.setAttribute('aria-expanded', String(open));
+    toggleBtn.innerHTML = open ? '✕' : '☰';
+  };
+
   toggleBtn.addEventListener('click', () => {
-    if (menuList.style.display === 'flex') {
-      menuList.style.display = '';
-      toggleBtn.innerHTML = '☰';
-    } else {
-      menuList.style.display = 'flex';
-      menuList.style.flexDirection = 'column';
-      menuList.style.position = 'absolute';
-      menuList.style.top = '80px';
-      menuList.style.left = '0';
-      menuList.style.right = '0';
-      menuList.style.background = 'rgba(7, 9, 14, 0.98)';
-      menuList.style.borderBottom = '1px solid rgba(201, 147, 58, 0.2)';
-      menuList.style.padding = '2rem';
-      menuList.style.gap = '1.5rem';
-      toggleBtn.innerHTML = '✕';
-    }
+    setOpen(!menuList.classList.contains('is-open'));
   });
-  
+
   // Collapse menu on clicking link
   const links = menuList.querySelectorAll('a');
   links.forEach(l => {
     l.addEventListener('click', () => {
-      if (window.innerWidth <= 768) {
-        menuList.style.display = '';
-        toggleBtn.innerHTML = '☰';
-      }
+      if (window.innerWidth <= 768) setOpen(false);
     });
   });
 }

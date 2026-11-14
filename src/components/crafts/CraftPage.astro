@@ -1,0 +1,152 @@
+---
+// CraftPage.astro
+// Neumorphic guide to one Kutch craft, from src/data/crafts.json.
+import Layout from "../../layouts/Layout.astro";
+import Header from "../home/Header.astro";
+import Footer from "../home/Footer.astro";
+import PhotoGallery from "../explore/PhotoGallery.astro";
+import PlaceCards from "../explore/PlaceCards.astro";
+import { allPlaces, resolveImg, placeTitle } from "../../lib/places.js";
+import "../../styles/neu-base.css";
+import "../../styles/explore-neu.css";
+
+const { craft, allCrafts } = Astro.props;
+
+const places = allPlaces();
+const heroImg = resolveImg(craft.heroImage);
+const gallery = craft.gallery.map((g) => ({ src: resolveImg(g.src), alt: g.alt })).filter((g) => g.src);
+
+// "Bhuj — Shroff Bazaar cooperatives" -> place + detail
+const outlets = craft.whereToBuy.map((entry) => {
+  const [place, ...detail] = entry.split(/\s+—\s+/);
+  return { place: place.trim(), detail: detail.join(" — ").trim() };
+});
+
+const relatedPlaces = craft.related
+  .map((slug) => places.find((p) => p.slug === slug))
+  .filter(Boolean)
+  .map((p) => {
+    const { name, tagline } = placeTitle(p);
+    // Opening line of the place's guide, so wide cards have something to say
+    const lead = (p.leadText || "").replace(/<[^>]+>/g, "").replace(/\*\*/g, "").trim();
+    const firstSentence = lead.match(/^.{40,240}?[.!?](?=\s|$)/)?.[0] || "";
+    return { title: name, desc: firstSentence || tagline || "Destination guide", href: `/explore/${p.slug}/`, img: resolveImg(p.heroImage) };
+  });
+
+// The next four crafts after this one, wrapping around
+const index = allCrafts.findIndex((c) => c.slug === craft.slug);
+const moreCrafts = [...allCrafts.slice(index + 1), ...allCrafts.slice(0, index)]
+  .slice(0, 4)
+  .map((c) => ({ title: c.cardTitle, desc: c.tagline, href: `/crafts/${c.slug}/`, img: resolveImg(c.heroImage), alt: c.heroAlt }));
+
+const sections = [
+  { id: "process", label: "How it's made" },
+  { id: "buy", label: "Where to buy" },
+  gallery.length > 1 && { id: "photos", label: "Photos" }
+].filter(Boolean);
+
+const description = craft.story.split(/(?<=\.)\s/)[0];
+---
+
+<Layout title={`${craft.name} — ${craft.tagline} | Kutch Crafts — Kutch Explorer`} theme="kutch" description={description}>
+  <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
+    {heroImg && <link rel="preload" as="image" href={heroImg} fetchpriority="high" />}
+  </Fragment>
+
+  <div class="home-page neu-page neu-explore">
+    <Header base="/" />
+
+    <section class="hero-sec">
+      <div class="home-container hero-grid">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <a href="/#culture">Crafts</a>
+            <span aria-current="page">{craft.name}</span>
+          </nav>
+
+          <h1 class="hero-title dest-title">{craft.name}</h1>
+          <p class="dest-tagline">{craft.tagline}</p>
+          <p class="hero-lead dest-lead">{craft.story}</p>
+
+          <nav class="jump-links" aria-label="On this page">
+            {sections.map((s) => <a href={`#${s.id}`} class="chip-link">{s.label}</a>)}
+          </nav>
+        </div>
+
+        {heroImg && (
+          <figure class="hero-frame">
+            <div class="hero-well">
+              <img src={heroImg} alt={craft.heroAlt} width="1400" height="1050" fetchpriority="high" decoding="async" />
+            </div>
+            <figcaption class="hero-note">
+              <strong>Where to see it</strong>
+              <span>{outlets[0].place}</span>
+            </figcaption>
+          </figure>
+        )}
+      </div>
+    </section>
+
+    <main class="home-container guide-main">
+      <section class="guide-sec tone-indigo ico-steps" id="process">
+        <h2 class="guide-title">How it's made</h2>
+        <p class="guide-deck">The {craft.process.length} stages from raw material to finished piece.</p>
+        <ol class="steps-grid">
+          {craft.process.map((step, i) => (
+            <li class="step-card">
+              <span class="step-no" aria-hidden="true">{i + 1}</span>
+              <h3>{step.step}</h3>
+              <p>{step.detail}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <section class="guide-sec tone-teal ico-bag" id="buy">
+        <h2 class="guide-title">Where to see and buy it</h2>
+        <p class="guide-deck">Buy from the people who make it: the money goes to the artisan.</p>
+        <ul class="label-list outlet-list">
+          {outlets.map((o) => (
+            <li class="label-card label-card--text">
+              <div class="label-body">
+                <h3>{o.place}</h3>
+                {o.detail && <p>{o.detail}</p>}
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        {craft.buyingTips.length > 0 && (
+          <div class="aside-panel tone-brand ico-bulb buying-tips">
+            <h2>Buying tips</h2>
+            <ul class="aside-list">
+              {craft.buyingTips.map((tip) => <li><p>{tip}</p></li>)}
+            </ul>
+          </div>
+        )}
+      </section>
+    </main>
+
+    <PhotoGallery photos={gallery} name={craft.name} />
+
+    <PlaceCards
+      title="Where to see it in Kutch"
+      deck={`Guides to the places linked with ${craft.name}.`}
+      items={relatedPlaces}
+    />
+
+    <PlaceCards
+      title="More crafts of Kutch"
+      deck="Every community in Kutch has its own craft. Here are a few more."
+      items={moreCrafts}
+      tone="tone-brand"
+      icon="ico-steps"
+    />
+
+    <Footer base="/" />
+  </div>
+</Layout>
+
+<script src="../../scripts/home.js"></script>

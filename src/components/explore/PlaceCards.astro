@@ -1,0 +1,31 @@
+---
+// PlaceCards.astro
+// A titled row of photo cards linking to other pages ("Keep exploring", "More crafts").
+const { title, deck, items = [], tone = "tone-forest", icon = "ico-compass" } = Astro.props;
+---
+
+{items.length > 0 && (
+  <section class:list={["nearby-sec", tone, icon]}>
+    <div class="home-container">
+      <h2 class="guide-title">{title}</h2>
+      {deck && <p class="guide-deck">{deck}</p>}
+      <div class:list={["nearby-grid", `nearby-grid--count-${Math.min(items.length, 4)}`]}>
+        {items.map(n => {
+          const Tag = n.href ? "a" : "div";
+          return (
+            <Tag class="nearby-card" {...(n.href ? { href: n.href } : {})}>
+              {n.img && (
+                <div class="nearby-media">
+                  <img src={n.img} alt={n.alt || n.title} loading="lazy" decoding="async" width="480" height="320" />
+                </div>
+              )}
+              <h3>{n.title}</h3>
+              <p>{n.desc}</p>
+              {n.href && <span class="nearby-more">Read the guide</span>}
+            </Tag>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+)}

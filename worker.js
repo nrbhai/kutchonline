@@ -1,3 +1,5 @@
+import redirects from "./redirects.json";
+
 // City subdomains served from /<city>/ subdirectories of the same static build.
 const CITY_SUBDOMAINS = ["bhuj", "mundra"];
 
@@ -37,6 +39,10 @@ export default {
 
 			return env.ASSETS.fetch(url.toString());
 		}
+
+		// Permanent redirects for retired pages on the main site (see redirects.json)
+		const target = redirects[url.pathname];
+		if (target) return Response.redirect(new URL(target, url).toString(), 301);
 
 		return env.ASSETS.fetch(request);
 	},
