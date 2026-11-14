@@ -21,7 +21,7 @@ const { title, deck, items = [], tone = "tone-forest", icon = "ico-compass" } = 
               )}
               <h3>{n.title}</h3>
               <p>{n.desc}</p>
-              {n.href && <span class="nearby-more">Read the guide</span>}
+              {n.href && <span class="nearby-more">{n.more || "Read the guide"}</span>}
             </Tag>
           );
         })}

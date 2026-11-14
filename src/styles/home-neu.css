@@ -428,7 +428,6 @@ a.gem-card:active {
   display: grid;
   gap: 2rem;
   padding-left: 3.5rem;
-  max-width: 980px;
 }
 
 .fest-list::before {
@@ -596,6 +595,12 @@ a.gem-card:active {
 
 .kutch-map.leaflet-container {
   font-family: var(--font-body);
+}
+
+/* Leaflet 1.9 blends tiles with "plus-lighter", which shows as white seams
+   where tiles meet at fractional positions; normal blending removes them */
+.kutch-map img.leaflet-tile {
+  mix-blend-mode: normal;
 }
 
 /* Soften OSM's colours so the map sits on the salt surface */
@@ -918,6 +923,82 @@ a.gem-card:active {
 /* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
+/* Large screens (15.6" laptops and up): use the extra width */
+@media (min-width: 1400px) {
+  .region-view-block.active {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1600px) {
+  .tips-layout {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  }
+
+  .tips-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Laptops and up: festivals as a three-across card grid instead of a timeline */
+@media (min-width: 1100px) {
+  .fest-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding-left: 0;
+  }
+
+  .fest-list::before,
+  .fest-item::before {
+    display: none;
+  }
+
+  .fest-item {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 1.1rem;
+    padding: 12px 12px 1.5rem;
+  }
+
+  .fest-body {
+    padding: 0 0.7rem;
+  }
+
+  .fest-media img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* Tablets and small laptops: festivals as two-across cards */
+@media (max-width: 1099px) {
+  .fest-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-left: 0;
+  }
+
+  .fest-list::before,
+  .fest-item::before {
+    display: none;
+  }
+
+  .fest-item {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 1rem;
+    padding: 12px 12px 1.4rem;
+  }
+
+  .fest-body {
+    padding: 0 0.6rem;
+  }
+
+  .fest-media img {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Smaller screens
+   -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
   .intro-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -985,44 +1066,29 @@ a.gem-card:active {
     flex: none;
   }
 
+  /* Tablets keep two columns; phones (below 600px) go to one */
   .region-view-block.active,
   .pop-grid,
   .food-grid,
   .tips-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .pop-card:first-child {
-    grid-column: auto;
+    grid-column: 1 / -1;
   }
 
   .pop-card:first-child .pop-media img {
     min-height: 0;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
   }
 
-  .fest-list {
-    padding-left: 2.5rem;
+  .food-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
   }
 
-  .fest-list::before {
-    left: 0.4rem;
-  }
-
-  .fest-item {
-    grid-template-columns: 1fr;
-    gap: 1rem;
-    padding: 12px 12px 1.4rem;
-  }
-
-  .fest-item::before {
-    left: calc(-2.5rem + 0.4rem - 5px);
-    top: 2.5rem;
-  }
-
-  .fest-body {
-    padding: 0 0.6rem;
-  }
 
   /* Compact row of lengths; route names stay available to screen readers */
   .itin-tab {
@@ -1045,6 +1111,26 @@ a.gem-card:active {
 
   .itin-slots {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .region-view-block.active,
+  .pop-grid,
+  .food-grid,
+  .tips-grid,
+  .fest-list {
+    grid-template-columns: 1fr;
+  }
+
+  .pop-card:first-child {
+    grid-column: auto;
+  }
+
+  .food-card {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
   }
 }
 

@@ -99,32 +99,6 @@
 }
 
 /* --------------------------------------------------------------------------
-   Wide page: the guide uses more of large screens than the homepage
-   -------------------------------------------------------------------------- */
-@media (min-width: 769px) {
-  .neu-explore .home-container,
-  .neu-explore .nav-container {
-    max-width: 1800px;
-  }
-
-  .neu-explore .home-container {
-    padding: 0 2.5rem;
-  }
-
-  .neu-explore .footer-sec::before {
-    max-width: none;
-    width: min(1720px, calc(100% - 5rem));
-  }
-}
-
-@media (min-width: 1025px) {
-  .neu-explore .hero-grid {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: 4.5rem;
-  }
-}
-
-/* --------------------------------------------------------------------------
    Hero additions
    -------------------------------------------------------------------------- */
 .crumbs {
@@ -921,6 +895,71 @@ a.nearby-card:active {
 }
 
 /* --------------------------------------------------------------------------
+   About page
+   -------------------------------------------------------------------------- */
+/* "KutchOnline" is one long word, so the title is capped smaller than guide titles */
+.dest-title.about-title {
+  font-size: clamp(2.8rem, 5.4vw, 5.4rem);
+}
+
+.about-story {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin-top: 1.2rem;
+}
+
+.about-story p {
+  color: var(--ink-2);
+  font-size: 1.06rem;
+  line-height: 1.7;
+}
+
+/* Cards grow to fill each row, so five cards never leave a gap */
+.about-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.about-grid > * {
+  flex: 1 1 230px;
+}
+
+.about-team {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 1.2rem;
+}
+
+.about-contact-intro {
+  color: var(--ink-2);
+  font-size: 0.98rem;
+}
+
+.about-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.about-quote {
+  max-width: 62ch;
+  margin: 0 auto 3rem;
+  padding: 2rem 2.4rem;
+  border-radius: 28px;
+  box-shadow: var(--press);
+  font-family: var(--font-sub);
+  font-style: italic;
+  font-size: 1.45rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--ink);
+}
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 @media (max-width: 1400px) {
@@ -973,6 +1012,12 @@ a.nearby-card:active {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .about-story {
+    grid-template-columns: 1fr;
+    max-width: 72ch;
+    gap: 1rem;
+  }
+
   .plan-slots {
     grid-template-columns: 1fr;
   }
@@ -1000,7 +1045,18 @@ a.nearby-card:active {
   .steps-grid,
   .label-list,
   .label-list--four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about-story,
+  .about-team {
     grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .about-quote {
+    padding: 1.4rem 1.2rem;
+    font-size: 1.2rem;
   }
 
   .photo-mosaic.photo-mosaic--few {
@@ -1071,6 +1127,16 @@ a.nearby-card:active {
   .guide-deck {
     padding-left: 0;
     font-size: 1.1rem;
+  }
+}
+
+/* Phones: one column */
+@media (max-width: 600px) {
+  .landmark-grid,
+  .steps-grid,
+  .label-list,
+  .label-list--four {
+    grid-template-columns: 1fr;
   }
 }
 

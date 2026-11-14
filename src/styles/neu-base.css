@@ -26,6 +26,11 @@
   --press-sm: inset 3px 3px 6px var(--lo), inset -3px -3px 6px var(--hi);
   --press-deep: inset 14px 14px 26px var(--lo), inset -14px -14px 26px var(--hi);
 
+  /* Page width: content runs edge to edge up to --page-max, inside a gutter
+     that grows from 16px on phones to 40px on large screens */
+  --page-max: 1800px;
+  --gutter: clamp(1rem, 3vw, 2.5rem);
+
   /* Heading emboss, taken from the hero headline and scaled by heading size */
   --emboss-lg: -2px -2px 1px var(--hi), 3px 3px 6px var(--lo);
   --emboss-md: -1.5px -1.5px 1px var(--hi), 2px 2px 4px var(--lo);
@@ -89,9 +94,9 @@ html body {
 
 .home-container {
   width: 100%;
-  max-width: 1240px;
+  max-width: var(--page-max);
   margin: 0 auto;
-  padding: 0 2rem;
+  padding: 0 var(--gutter);
 }
 
 .neu-page section {
@@ -198,13 +203,14 @@ html body {
   position: sticky;
   top: 0;
   z-index: 1000;
-  padding: 1rem 2rem;
+  padding: 1rem var(--gutter);
   background: linear-gradient(var(--salt) 55%, rgba(228, 232, 238, 0));
 }
 
+/* Lines up with the content edges of .home-container */
 .nav-container {
   position: relative;
-  max-width: 1240px;
+  max-width: calc(var(--page-max) - 2 * var(--gutter));
   margin: 0 auto;
   padding: 0.6rem 0.75rem 0.6rem 1.6rem;
   display: flex;
@@ -261,6 +267,7 @@ html body {
 
 .nav-menu a {
   display: block;
+  white-space: nowrap;
   padding: 0.55rem 0.95rem;
   border-radius: 999px;
   color: var(--ink-2);
@@ -368,6 +375,8 @@ html body {
 .hero-well img {
   width: 100%;
   aspect-ratio: 5 / 4;
+  /* On wide screens the photo would fill the whole first view; crop it instead */
+  max-height: min(68vh, 640px);
   object-fit: cover;
   border-radius: 30px;
 }
@@ -435,7 +444,7 @@ html body {
 .footer-sec::before {
   content: '';
   display: block;
-  max-width: 1176px;
+  width: min(calc(var(--page-max) - 2 * var(--gutter)), calc(100% - 2 * var(--gutter)));
   height: 8px;
   margin: 0 auto 4rem;
   border-radius: 999px;
@@ -492,6 +501,13 @@ html body {
 /* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
+@media (min-width: 1025px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 4.5rem;
+  }
+}
+
 @media (max-width: 1100px) {
   .nav-menu a {
     padding: 0.5rem 0.6rem;
@@ -523,9 +539,10 @@ html body {
   }
 }
 
-@media (max-width: 900px) {
+/* Hamburger menu once the nine nav links no longer fit on one line */
+@media (max-width: 1080px) {
   .nav-header {
-    padding: 0.75rem 1rem;
+    padding: 0.75rem var(--gutter);
   }
 
   .nav-container {
@@ -566,10 +583,6 @@ html body {
 }
 
 @media (max-width: 768px) {
-  .home-container {
-    padding: 0 1rem;
-  }
-
   .neu-page section {
     padding: 4.5rem 0;
   }

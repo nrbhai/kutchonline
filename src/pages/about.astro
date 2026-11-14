@@ -1,0 +1,198 @@
+---
+// About KutchOnline: what the site covers, why it exists, and who runs it.
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/home/Header.astro";
+import Footer from "../components/home/Footer.astro";
+import PlaceCards from "../components/explore/PlaceCards.astro";
+import { gems } from "../data/hidden-gems.js";
+import crafts from "../data/crafts.json";
+import itineraries from "../data/itineraries.json";
+import "../styles/neu-base.css";
+import "../styles/explore-neu.css";
+
+const offerings = [
+  {
+    title: "Destination guides",
+    desc: `Bhuj, Mandvi, Dholavira, Lakhpat and ${gems.length} hidden places: what to see, where to eat and how to get there.`,
+    href: "/#hidden",
+    img: "/images/lakhpat/lakhpat.webp",
+    alt: "Fort walls of Lakhpat",
+    more: "Browse the places"
+  },
+  {
+    title: "Crafts of Kutch",
+    desc: `${crafts.length} living crafts, from Ajrakh to Rogan, with how each is made and where to buy from the makers.`,
+    href: "/#culture",
+    img: "/images/crafts/ajrakh/ajrakh3.webp",
+    alt: "Ajrakh block-printed fabric",
+    more: "See the crafts"
+  },
+  {
+    title: "Ready-made itineraries",
+    desc: `${itineraries.map((it) => it.length).join(", ")} routes from Bhuj, day by day, for travelling on your own.`,
+    href: "/#plan",
+    img: "/images/dhordo-white-rann/dhordo-main.webp",
+    alt: "Decorated camel on the White Rann",
+    more: "Pick an itinerary"
+  },
+  {
+    title: "Local business directories",
+    desc: "Shops, services and professionals in Bhuj and Mundra, listed in one place for residents and visitors.",
+    href: "https://bhuj.kutchonline.com/",
+    img: "/images/bhuj/localbazar1.webp",
+    alt: "Shops in an old Bhuj bazaar",
+    more: "Open the Bhuj directory"
+  }
+];
+
+const landscapes = [
+  {
+    title: "Desert and the Rann",
+    text: "The Great Rann is vast and luminous, yet only one part of Kutch. Its salt flats frame villages, grasslands and seasonal wetlands.",
+    img: "/images/dhordo-white-rann/white-rann.webp",
+    alt: "Salt flats of the Great Rann"
+  },
+  {
+    title: "Coast and sea",
+    text: "From Mandvi to Jakhau, the coast shapes food, trade and daily life: harbours, beaches and fishing communities on the Arabian Sea.",
+    img: "/images/jakhau/jakhau1.webp",
+    alt: "Fishing boats on the Kutch coast"
+  },
+  {
+    title: "Hills and landscapes",
+    text: "Kalo Dungar, rocky plateaus and dry riverbeds make a dramatic inland terrain that carries stories of migration and resilience.",
+    img: "/images/kalo-dungar/overview.webp",
+    alt: "View from Kalo Dungar"
+  },
+  {
+    title: "Wildlife and flamingos",
+    text: "Migratory birds turn the wetlands pink each winter, and sanctuaries shelter wild asses and the rare Great Indian Bustard.",
+    img: "/images/chhari-dhand/chhari.webp",
+    alt: "Flamingos in a Kutch wetland"
+  },
+  {
+    title: "Culture and hidden gems",
+    text: "Embroidery, leather, bandhani and pottery thrive in artisan villages, while temples, stepwells and quiet hamlets reveal a slower Kutch.",
+    img: "/images/experiences/crafts.webp",
+    alt: "Embroidered textiles at a craft stall"
+  }
+];
+---
+
+<Layout
+  title="About KutchOnline — A Guide to Kutch, Written from Within"
+  theme="kutch"
+  description="KutchOnline is a guide to Kutch written from within the region: destinations, hidden places, crafts, itineraries and local business directories for Bhuj and Mundra."
+>
+  <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/images/rann/rann-hero.webp" fetchpriority="high" />
+  </Fragment>
+
+  <div class="home-page neu-page neu-explore">
+    <Header base="/" current="about" />
+
+    <section class="hero-sec">
+      <div class="home-container hero-grid">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span aria-current="page">About Us</span>
+          </nav>
+
+          <h1 class="hero-title dest-title about-title">About KutchOnline</h1>
+          <p class="dest-tagline">Kutch, written from within</p>
+          <p class="hero-lead dest-lead">
+            KutchOnline is a guide to Kutch made by people who live here. We write about the places, the crafts and the people behind them, so that travellers can explore beyond the obvious, and we help the region's own businesses be found.
+          </p>
+        </div>
+
+        <figure class="hero-frame">
+          <div class="hero-well">
+            <img src="/images/rann/rann-hero.webp" alt="Road running through the salt desert of the Rann" width="1400" height="1050" fetchpriority="high" decoding="async" />
+          </div>
+          <figcaption class="hero-note">
+            <strong>Made in Kutch</strong>
+            <span>Bhuj, Gujarat</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <PlaceCards
+      title="What you'll find here"
+      deck="Everything on KutchOnline, in four parts."
+      items={offerings}
+      tone="tone-brand"
+      icon="ico-steps"
+    />
+
+    <main class="home-container guide-main">
+      <section class="guide-sec tone-indigo ico-landmark">
+        <h2 class="guide-title">Why KutchOnline exists</h2>
+        <div class="about-story">
+          <p>
+            Kutch is more than the Rann. The salt desert is one chapter of a much larger story: seashores and fishing harbours, rugged hills, quiet villages, craft traditions, and wetlands where flamingos arrive with the winter. Most of it never makes the brochures.
+          </p>
+          <p>
+            KutchOnline is written for people who want to understand the region with depth and respect: the places, the people behind them, and the everyday life in between. Every guide aims to show the real spirit of Kutch, its communities, landscapes, crafts and food.
+          </p>
+          <p>
+            We also want Kutch's own businesses to be easy to find. The Bhuj and Mundra directories bring local services, shops and professionals into one place. Small businesses can be listed free, and those who want their own page can have one made at a fair price.
+          </p>
+        </div>
+      </section>
+
+      <section class="guide-sec tone-forest ico-compass">
+        <h2 class="guide-title">More than the Rann</h2>
+        <p class="guide-deck">Five sides of Kutch that we write about.</p>
+        <div class="about-grid">
+          {landscapes.map((item) => (
+            <article class="landmark-card">
+              <div class="landmark-media">
+                <img src={item.img} alt={item.alt} loading="lazy" decoding="async" width="640" height="440" />
+              </div>
+              <div class="landmark-body">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="guide-sec tone-ink ico-users">
+        <h2 class="guide-title">Who we are</h2>
+        <div class="about-team">
+          <div class="aside-panel tone-brand ico-users">
+            <h2>The team</h2>
+            <ul class="aside-list">
+              <li>
+                <h3>Niraj Rachh</h3>
+                <p>Founder, and a local Kutchi. KutchOnline is built and run from Kutch.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="aside-panel tone-teal ico-pin">
+            <h2>Get in touch</h2>
+            <p class="about-contact-intro">Corrections, suggestions, or a place we should write about? We'd like to hear from you.</p>
+            <div class="about-actions">
+              <a class="neu-btn neu-btn--primary" href="https://wa.me/919825034580">WhatsApp us</a>
+              <a class="neu-btn" href="tel:+919825034580">Call +91 98250 34580</a>
+              <a class="neu-btn" href="mailto:info@kutchonline.com">info@kutchonline.com</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <blockquote class="about-quote">
+        Explore Kutch with curiosity and respect. Listen to its people, walk its landscapes slowly, and let the region reveal itself beyond the obvious.
+      </blockquote>
+    </main>
+
+    <Footer base="/" />
+  </div>
+</Layout>
+
+<script src="../scripts/home.js"></script>

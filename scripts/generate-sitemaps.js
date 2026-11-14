@@ -22,6 +22,7 @@ const homeModified = modified('src/pages/index.astro', 'src/data/hidden-gems.js'
 const placesModified = modified('src/data/destinations.json', 'src/data/hidden-gems.js', 'src/components/explore/DestinationNeu.astro');
 const craftsModified = modified('src/data/crafts.json', 'src/components/crafts/CraftPage.astro');
 const mapModified = modified('src/pages/map.astro');
+const aboutModified = modified('src/pages/about.astro');
 
 // Pages with no guide text yet only show "Guide coming soon"; keep them out until they have content
 const stripTags = (html = '') => html.replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').trim();
@@ -38,6 +39,7 @@ const mainUrls = [
   { loc: `${SITE}/`, lastmod: homeModified, changefreq: 'weekly', priority: '1.0' },
   ...listed.map((p) => ({ loc: `${SITE}/explore/${p.slug}/`, lastmod: placesModified, changefreq: 'monthly', priority: p.landmarks?.length ? '0.8' : '0.7' })),
   ...crafts.map((c) => ({ loc: `${SITE}/crafts/${c.slug}/`, lastmod: craftsModified, changefreq: 'monthly', priority: '0.7' })),
+  { loc: `${SITE}/about/`, lastmod: aboutModified, changefreq: 'yearly', priority: '0.5' },
   { loc: `${SITE}/map/`, lastmod: mapModified, changefreq: 'monthly', priority: '0.5' }
 ];
 
