@@ -2,7 +2,7 @@ import json
 import os
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-json_path = os.path.join(ROOT_DIR, "src", "data", "data.json")
+json_path = os.path.join(ROOT_DIR, "src", "data", "bhuj", "data.json")
 
 with open(json_path, 'r', encoding='utf-8') as f:
     json_data = json.load(f)

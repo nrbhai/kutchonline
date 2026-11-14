@@ -1,6 +1,6 @@
 ---
 import BhujLayout from "../../layouts/BhujLayout.astro";
-import data from "../../data/data.json";
+import data from "../../data/bhuj/data.json";
 
 // For the tickers, let's extract the verified and top rated providers just like in script.js
 const allProviders = [];
@@ -1035,6 +1035,12 @@ document.addEventListener('DOMContentLoaded', () => {
   color: #64748b;
   margin-top: 2px;
 }
+
+/* search results docked directly under the search bar */
+.hp-search-dock { width: 100%; margin-top: 18px; text-align: left; }
+body.search-docked .hp-stats,
+body.search-docked .hp-cta-btn,
+body.search-docked .hp-cats-section { display: none !important; }
 
 /* search mode — list view + light-blue-to-green gradient backdrop */
 .hp-cats-section.search-active-section {

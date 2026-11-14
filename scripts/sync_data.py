@@ -3,11 +3,20 @@ import csv
 import re
 import os
 import shutil
+import sys
+
+# Usage: python scripts/sync_data.py <city>   (bhuj | mundra)
+# Each city keeps its own CSV (data/<city>/data.csv) and JSON (src/data/<city>/data.json)
+# so the two directories never get merged.
+CITIES = ("bhuj", "mundra")
+if len(sys.argv) != 2 or sys.argv[1] not in CITIES:
+    sys.exit(f"Usage: python scripts/sync_data.py <{'|'.join(CITIES)}>")
+CITY = sys.argv[1]
 
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-csv_path = os.path.join(ROOT_DIR, "data.csv")
-json_path = os.path.join(ROOT_DIR, "src", "data", "data.json")
-backup_path = os.path.join(ROOT_DIR, "src", "data", "data.json.bak")
+csv_path = os.path.join(ROOT_DIR, "data", CITY, "data.csv")
+json_path = os.path.join(ROOT_DIR, "src", "data", CITY, "data.json")
+backup_path = os.path.join(ROOT_DIR, "src", "data", CITY, "data.json.bak")
 
 # 1. Back up existing data.json
 print(f"Creating backup of {json_path} to {backup_path}...")
@@ -124,6 +133,8 @@ with open(csv_path, 'r', encoding='utf-8-sig') as f:
 total_processed = 0
 total_mapped = 0
 unmapped_categories = set()
+created_categories = set()
+NEW_CATEGORY_ICONS = {"car wash": "🚿", "shipping": "🚢", "logistics": "🚚", "steel": "🔩", "internet": "🌐", "icecream": "🍦", "gym": "🏋️", "zumba": "💃", "shoes shop": "👟", "sports shop": "🏏", "preschool": "🧸", "cooking classes": "🍳", "car ac": "❄️", "borewell": "⛏️", "radiologist": "🩻", "container repairs": "📦", "crane & heavy equipment": "🏗️", "t-shirt print": "👕", "acting & drama": "🎭"}
 
 for idx, row in enumerate(csv_rows):
     csv_cat = row.get('Category', '').strip()
@@ -132,6 +143,17 @@ for idx, row in enumerate(csv_rows):
 
     target_cat = find_target_category(csv_cat)
     total_processed += 1
+
+    if target_cat is None and CITY != "bhuj":
+        # Non-Bhuj cities start from Bhuj's category list; add any new CSV category on the fly
+        new_id = re.sub(r'[^a-z0-9]+', '-', csv_cat.lower()).strip('-')
+        target_cat = next((c for c in json_data if c['id'] == new_id), None)
+        if target_cat is None:
+            target_cat = {"id": new_id, "name": to_proper_case(csv_cat), "icon": NEW_CATEGORY_ICONS.get(csv_cat.lower(), "📌"),
+                          "gu_name": to_proper_case(csv_cat), "providers": []}
+            json_data.append(target_cat)
+            json_cats_by_name.setdefault(csv_cat.lower(), []).append(target_cat)
+            created_categories.add(csv_cat)
 
     if target_cat is None:
         unmapped_categories.add(csv_cat)
@@ -173,6 +195,9 @@ for idx, row in enumerate(csv_rows):
 print(f"Processed {total_processed} rows.")
 print(f"Successfully mapped {total_mapped} listings to categories.")
 
+if created_categories:
+    print(f"Created {len(created_categories)} new categories: {', '.join(sorted(created_categories))}")
+
 if unmapped_categories:
     print(f"WARNING: The following {len(unmapped_categories)} categories could not be mapped:")
     for uc in sorted(unmapped_categories):
@@ -188,18 +213,31 @@ with open(json_path, 'w', encoding='utf-8') as f:
 
 print("Database update completed successfully!")
 
-# 5. Refresh the window.categories block in public/assets/js/data.js (drives the /bhuj/ homepage grid)
-data_js_path = os.path.join(ROOT_DIR, "public", "assets", "js", "data.js")
-with open(data_js_path, 'r', encoding='utf-8', newline='') as f:
-    data_js = f.read()
-nl = '\r\n' if '\r\n' in data_js else '\n'
-start = data_js.index('window.categories = [')
-end = data_js.index('];', start) + 2
+# 5. Refresh the client-side data.js
 categories_js = [
     {"id": c['id'], "name": c['name'], "icon": c['icon'], "gu_name": c['gu_name'], "count": len(c['providers'])}
     for c in json_data if c['providers']
 ]
-block = 'window.categories = ' + json.dumps(categories_js, indent=2, ensure_ascii=False).replace('\n', nl) + ';'
-with open(data_js_path, 'w', encoding='utf-8', newline='') as f:
-    f.write(data_js[:start] + block + data_js[end:])
+if CITY == "bhuj":
+    # Bhuj: only refresh the window.categories block in public/assets/js/data.js (drives the /bhuj/ homepage grid)
+    data_js_path = os.path.join(ROOT_DIR, "public", "assets", "js", "data.js")
+    with open(data_js_path, 'r', encoding='utf-8', newline='') as f:
+        data_js = f.read()
+    nl = '\r\n' if '\r\n' in data_js else '\n'
+    start = data_js.index('window.categories = [')
+    end = data_js.index('];', start) + 2
+    block = 'window.categories = ' + json.dumps(categories_js, indent=2, ensure_ascii=False).replace('\n', nl) + ';'
+    with open(data_js_path, 'w', encoding='utf-8', newline='') as f:
+        f.write(data_js[:start] + block + data_js[end:])
+else:
+    # Other cities: regenerate the whole file (categories + providers) in public/assets/<city>/js/data.js
+    data_js_path = os.path.join(ROOT_DIR, "public", "assets", CITY, "js", "data.js")
+    os.makedirs(os.path.dirname(data_js_path), exist_ok=True)
+    providers_js = [c for c in json_data if c['providers']]
+    with open(data_js_path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(f"// Auto-generated from data/{CITY}/data.csv by scripts/sync_data.py\n")
+        f.write('window.categories = ' + json.dumps(categories_js, indent=2, ensure_ascii=False) + ';\n\n')
+        f.write('window.providers = ' + json.dumps(providers_js, indent=2, ensure_ascii=False) + ';\n\n')
+        f.write("window.getAllCategories = function() { return window.categories; };\n")
+        f.write("window.getProviders = function(categoryId) {\n    return window.providers.find(cat => cat.id === categoryId);\n};\n")
 print(f"Refreshed {len(categories_js)} categories in {data_js_path}")

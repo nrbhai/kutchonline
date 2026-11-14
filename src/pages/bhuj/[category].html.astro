@@ -2,7 +2,7 @@
 import BhujLayout from "../../layouts/BhujLayout.astro";
 
 export async function getStaticPaths() {
-  const data = (await import("../../data/data.json")).default;
+  const data = (await import("../../data/bhuj/data.json")).default;
   const standardPaths = data.map((cat) => {
     return {
       params: { category: `${cat.id}-in-bhuj` },
@@ -230,6 +230,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   robots={providers.length ? undefined : "noindex, follow"}
 >
   <main class="cat-page">
+    <link rel="stylesheet" href="/assets/css/cat-hero-neu.css" />
 
     <!-- ── HERO ─────────────────────────────────────── -->
     <section class="cat-hero">

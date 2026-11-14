@@ -3,7 +3,8 @@ compatibility_date = "2025-10-08"
 main = "./worker.js"
 routes = [
   "kutchonline.com/*",
-  "bhuj.kutchonline.com/*"
+  "bhuj.kutchonline.com/*",
+  "mundra.kutchonline.com/*"
 ]
 
 [assets]

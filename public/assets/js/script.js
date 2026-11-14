@@ -228,6 +228,33 @@ function initHomePage() {
     // Search functionality
     if (searchInput) {
         let hasAutoScrolled = false;
+        let homeAnchor = null;
+
+        // While searching, dock the results directly under the search bar
+        // (instead of leaving them far below the hero); restore on clear.
+        const dockResults = (on) => {
+            const grid = document.getElementById('category-list');
+            const glass = document.querySelector('.hp-search-glass');
+            if (!grid || !glass) return;
+            let dock = document.getElementById('search-dock');
+            if (on) {
+                if (!dock) {
+                    dock = document.createElement('div');
+                    dock.id = 'search-dock';
+                    dock.className = 'hp-search-dock';
+                    glass.insertAdjacentElement('afterend', dock);
+                }
+                if (!homeAnchor) {
+                    homeAnchor = document.createComment('category-list-home');
+                    grid.parentNode.insertBefore(homeAnchor, grid);
+                }
+                if (grid.parentNode !== dock) dock.appendChild(grid);
+            } else if (homeAnchor && dock && grid.parentNode === dock) {
+                homeAnchor.parentNode.insertBefore(grid, homeAnchor.nextSibling);
+                dock.remove();
+            }
+            document.body.classList.toggle('search-docked', on);
+        };
 
         const updateClearButton = () => {
             if (!clearSearchBtn) return;
@@ -310,14 +337,15 @@ function initHomePage() {
                 if (catsSection) catsSection.classList.remove('search-active-section');
             }
 
-            // Smoothly bring results into view when typing
-            if (query.length > 1 && !hasAutoScrolled) {
-                const grid = document.getElementById('category-list');
-                if (grid) {
-                    const navbarH = 58 + 44; // topbar + marquee bar
-                    const extraOffset = 24;   // breathing room
-                    const top = grid.getBoundingClientRect().top + window.scrollY - navbarH - extraOffset;
-                    window.scrollTo({ top, behavior: 'smooth' });
+            // Show results right below the search bar and keep the bar in view
+            dockResults(query.length > 0);
+            if (query.length > 0 && !hasAutoScrolled) {
+                const glass = document.querySelector('.hp-search-glass');
+                if (glass) {
+                    const top = glass.getBoundingClientRect().top;
+                    if (top < 80 || top > window.innerHeight * 0.45) {
+                        window.scrollTo({ top: top + window.scrollY - 80, behavior: 'smooth' });
+                    }
                 }
                 hasAutoScrolled = true;
             }
