@@ -1,0 +1,96 @@
+---
+// Itineraries.astro
+// Ready-made 2, 3 and 5 day routes from Bhuj, switched with tabs.
+import itineraries from "../../data/itineraries.json";
+---
+
+<section class="itin-sec" id="plan">
+  <div class="home-container">
+    <div class="section-head">
+      <h2 class="section-title">Ready-made itineraries</h2>
+      <p class="section-desc">Three tried routes, all starting from Bhuj. Pick the one that fits your days and follow the links to each place's guide.</p>
+    </div>
+
+    <div class="itin-tabs" role="tablist" aria-label="Itinerary length">
+      {itineraries.map((it, i) => (
+        <button
+          type="button"
+          role="tab"
+          class="itin-tab"
+          id={`itin-tab-${it.id}`}
+          aria-controls={`itin-${it.id}`}
+          aria-selected={i === 0 ? "true" : "false"}
+          tabindex={i === 0 ? 0 : -1}
+        >
+          <span class="itin-tab-len">{it.length}</span>
+          <span class="itin-tab-title">{it.title}</span>
+        </button>
+      ))}
+    </div>
+
+    {itineraries.map((it, i) => (
+      <div class="itin-panel" role="tabpanel" id={`itin-${it.id}`} aria-labelledby={`itin-tab-${it.id}`} hidden={i !== 0}>
+        <div class="itin-summary">
+          <p>{it.summary}</p>
+          <ul class="chip-row">
+            {it.facts.map((fact) => <li class="chip">{fact}</li>)}
+          </ul>
+        </div>
+
+        <ol class="itin-days">
+          {it.days.map((day, d) => (
+            <li class="itin-day">
+              <div class="itin-day-head">
+                <span class="itin-coin">
+                  <img src={encodeURI(day.img)} alt={day.imgAlt} loading="lazy" decoding="async" width="160" height="160" />
+                </span>
+                <div>
+                  <span class="itin-day-no">Day {d + 1}</span>
+                  <h3>{day.title}</h3>
+                  <p class="itin-stay">Stay: {day.stay}</p>
+                </div>
+              </div>
+              <ul class="itin-slots">
+                {day.slots.map((slot) => (
+                  <li>
+                    <span class="itin-time">{slot.time}</span>
+                    <a class="itin-place" href={slot.href}>{slot.place}</a>
+                    <p>{slot.text}</p>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </div>
+    ))}
+
+    <p class="itin-note">Drive times are approximate. Check opening days and the White Rann permit before you travel.</p>
+  </div>
+</section>
+
+<script>
+  const tabs = [...document.querySelectorAll<HTMLButtonElement>(".itin-tab")];
+
+  function select(tab: HTMLButtonElement) {
+    tabs.forEach((t) => {
+      const selected = t === tab;
+      t.setAttribute("aria-selected", String(selected));
+      t.tabIndex = selected ? 0 : -1;
+      const panel = document.getElementById(t.getAttribute("aria-controls") || "");
+      if (panel) panel.hidden = !selected;
+    });
+  }
+
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => select(tab));
+    // Arrow keys move between tabs, as in a standard tab list
+    tab.addEventListener("keydown", (e) => {
+      const step = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+      if (!step) return;
+      const next = tabs[(i + step + tabs.length) % tabs.length];
+      next.focus();
+      select(next);
+    });
+  });
+</script>

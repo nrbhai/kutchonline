@@ -1,0 +1,139 @@
+[
+  {
+    "id": "2-days",
+    "length": "2 days",
+    "title": "Bhuj and the White Rann",
+    "summary": "A weekend that covers the essentials: the royal city of Bhuj and a sunset on the salt desert.",
+    "facts": ["Best Oct–Mar", "Base: Bhuj", "Car with driver"],
+    "days": [
+      {
+        "title": "Palaces and the old city",
+        "stay": "Bhuj",
+        "img": "/images/bhuj/pragmahal.webp",
+        "imgAlt": "Prag Mahal, Bhuj",
+        "slots": [
+          { "time": "Morning", "place": "Aina Mahal and Prag Mahal", "href": "/explore/bhuj/", "text": "The Palace of Mirrors and the clock tower next door, then a walk through the old lanes." },
+          { "time": "Afternoon", "place": "Bhujodi weavers", "href": "/crafts/bhujodi-weaving/", "text": "8 km from Bhuj. Watch shawls grow on pit looms and buy from the weavers." },
+          { "time": "Evening", "place": "Hamirsar Lake", "href": "/explore/bhuj/", "text": "Sunset walk round the lake, with dabeli and street food after dark." }
+        ]
+      },
+      {
+        "title": "Kalo Dungar and the White Rann",
+        "stay": "Dhordo tent stays, or back to Bhuj",
+        "img": "/images/dhordo-white-rann/dhordo-main.webp",
+        "imgAlt": "Decorated camel on the White Rann",
+        "slots": [
+          { "time": "Morning", "place": "Kalo Dungar", "href": "/explore/kalo-dungar/", "text": "Drive north to the highest point in Kutch for the widest view over the Rann." },
+          { "time": "Afternoon", "place": "Khavda potters", "href": "/crafts/khavda-pottery/", "text": "Painted terracotta made from the Rann's own clay, in the village below the hill." },
+          { "time": "Evening", "place": "White Rann at Dhordo", "href": "/explore/dhordo/", "text": "Sunset on the salt flats. Carry your White Rann entry permit." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "3-days",
+    "length": "3 days",
+    "title": "The Rann and the coast",
+    "summary": "Desert and sea in one trip: Bhuj, the White Rann, then the palace, shipyard and beach at Mandvi.",
+    "facts": ["Best Oct–Mar", "Base: Bhuj", "Car with driver"],
+    "days": [
+      {
+        "title": "Palaces and the old city",
+        "stay": "Bhuj",
+        "img": "/images/bhuj/pragmahal.webp",
+        "imgAlt": "Prag Mahal, Bhuj",
+        "slots": [
+          { "time": "Morning", "place": "Aina Mahal and Prag Mahal", "href": "/explore/bhuj/", "text": "The Palace of Mirrors and the clock tower next door, then a walk through the old lanes." },
+          { "time": "Afternoon", "place": "Kutch Museum", "href": "/explore/bhuj/", "text": "Gujarat's oldest museum, with the extinct Kutchi script. Closed on Wednesdays." },
+          { "time": "Evening", "place": "Hamirsar Lake", "href": "/explore/bhuj/", "text": "Sunset walk round the lake, with dabeli and street food after dark." }
+        ]
+      },
+      {
+        "title": "Kalo Dungar and the White Rann",
+        "stay": "Dhordo tent stays, or back to Bhuj",
+        "img": "/images/dhordo-white-rann/dhordo-main.webp",
+        "imgAlt": "Decorated camel on the White Rann",
+        "slots": [
+          { "time": "Morning", "place": "Kalo Dungar", "href": "/explore/kalo-dungar/", "text": "Drive north to the highest point in Kutch for the widest view over the Rann." },
+          { "time": "Afternoon", "place": "Khavda potters", "href": "/crafts/khavda-pottery/", "text": "Painted terracotta made from the Rann's own clay, in the village below the hill." },
+          { "time": "Evening", "place": "White Rann at Dhordo", "href": "/explore/dhordo/", "text": "Sunset on the salt flats. Carry your White Rann entry permit." }
+        ]
+      },
+      {
+        "title": "Mandvi by the sea",
+        "stay": "Mandvi, or back to Bhuj",
+        "img": "/images/mandvi/vijayvilas.webp",
+        "imgAlt": "Vijay Vilas Palace, Mandvi",
+        "slots": [
+          { "time": "Morning", "place": "Vijay Vilas Palace", "href": "/explore/vijay-vilas-palace/", "text": "The royal summer palace above the Arabian Sea, about an hour from Bhuj." },
+          { "time": "Afternoon", "place": "Dhow shipyard", "href": "/explore/mandvi-shipbuilding-yard/", "text": "Wooden ships still built by hand on the Rukmavati river, then the original Kutchi dabeli." },
+          { "time": "Evening", "place": "Mandvi beach", "href": "/explore/mandvi/", "text": "Sunset on the sand, with camel rides and snack stalls along the shore." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5-days",
+    "length": "5 days",
+    "title": "Kutch end to end",
+    "summary": "Palaces, craft villages, the salt desert, the far western edge of India and the coast.",
+    "facts": ["Best Oct–Mar", "Bhuj, Dhordo, west Kutch", "Long drive on day 4"],
+    "days": [
+      {
+        "title": "Palaces and the old city",
+        "stay": "Bhuj",
+        "img": "/images/bhuj/pragmahal.webp",
+        "imgAlt": "Prag Mahal, Bhuj",
+        "slots": [
+          { "time": "Morning", "place": "Aina Mahal and Prag Mahal", "href": "/explore/bhuj/", "text": "The Palace of Mirrors and the clock tower next door, then a walk through the old lanes." },
+          { "time": "Afternoon", "place": "Kutch Museum", "href": "/explore/bhuj/", "text": "Gujarat's oldest museum, with the extinct Kutchi script. Closed on Wednesdays." },
+          { "time": "Evening", "place": "Hamirsar Lake", "href": "/explore/bhuj/", "text": "Sunset walk round the lake, with dabeli and street food after dark." }
+        ]
+      },
+      {
+        "title": "Craft villages",
+        "stay": "Bhuj",
+        "img": "/images/crafts/weaving/weaving-hero.webp",
+        "imgAlt": "Handloom with a half-woven shawl",
+        "slots": [
+          { "time": "Morning", "place": "Bhujodi and Ajrakhpur", "href": "/crafts/bhujodi-weaving/", "text": "Pit-loom weavers at Bhujodi, then Ajrakh block printers a few kilometres on." },
+          { "time": "Afternoon", "place": "Nirona", "href": "/crafts/rogan-art/", "text": "Rogan painting and hand-tuned copper bells, made by the families who keep these crafts alive." },
+          { "time": "Evening", "place": "Shroff Bazaar", "href": "/explore/bhuj/", "text": "Back in Bhuj for bandhani and embroidery in the old bazaar, open till about 9 PM." }
+        ]
+      },
+      {
+        "title": "Kalo Dungar and the White Rann",
+        "stay": "Dhordo tent stays",
+        "img": "/images/dhordo-white-rann/dhordo-main.webp",
+        "imgAlt": "Decorated camel on the White Rann",
+        "slots": [
+          { "time": "Morning", "place": "Kalo Dungar", "href": "/explore/kalo-dungar/", "text": "Drive north to the highest point in Kutch for the widest view over the Rann." },
+          { "time": "Afternoon", "place": "Khavda potters", "href": "/crafts/khavda-pottery/", "text": "Painted terracotta made from the Rann's own clay, in the village below the hill." },
+          { "time": "Evening", "place": "White Rann at Dhordo", "href": "/explore/dhordo/", "text": "Sunset, and moonrise on full-moon nights, over the salt flats. Carry your entry permit." }
+        ]
+      },
+      {
+        "title": "To the western edge of India",
+        "stay": "Naliya, or a guesthouse near Narayan Sarovar",
+        "img": "/images/lakhpat/lakhpat.webp",
+        "imgAlt": "Fort walls of Lakhpat",
+        "slots": [
+          { "time": "Morning", "place": "Mata no Madh", "href": "/explore/matanamadh/", "text": "Start early for the long drive west, stopping at the temple of Ashapura Mata." },
+          { "time": "Afternoon", "place": "Lakhpat", "href": "/explore/lakhpat/", "text": "Walk the walls of the ghost port town and visit the gurudwara inside." },
+          { "time": "Evening", "place": "Koteshwar and Narayan Sarovar", "href": "/explore/narayansarovar/", "text": "Sunset at the Shiva temple on India's westernmost tip, by the sacred lake." }
+        ]
+      },
+      {
+        "title": "Down the coast to Mandvi",
+        "stay": "Mandvi, or back to Bhuj",
+        "img": "/images/mandvi/vijayvilas.webp",
+        "imgAlt": "Vijay Vilas Palace, Mandvi",
+        "slots": [
+          { "time": "Morning", "place": "Drive to Mandvi", "href": "/explore/mandvi/", "text": "South-east along the coast road through Naliya, about three hours." },
+          { "time": "Afternoon", "place": "Vijay Vilas Palace", "href": "/explore/vijay-vilas-palace/", "text": "The royal summer palace above the Arabian Sea, then the dhow shipyard in town." },
+          { "time": "Evening", "place": "Mandvi beach", "href": "/explore/mandvi/", "text": "End the trip with a sunset on the sand and a Mandvi dabeli." }
+        ]
+      }
+    ]
+  }
+]

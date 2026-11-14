@@ -8,7 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initRegionFilters();
   initScrollReveals();
   initActiveNavHighlighting();
-  initItineraryPlanner();
   initMobileMenu();
 });
 
@@ -135,41 +134,6 @@ function initActiveNavHighlighting() {
   }, activeObserverOptions);
   
   sections.forEach(sec => activeObserver.observe(sec));
-}
-
-/**
- * 6. Trip Itinerary Planner Form Submission Handling
- */
-function initItineraryPlanner() {
-  const form = document.getElementById('plannerForm');
-  const successPanel = document.getElementById('plannerSuccess');
-  
-  if (!form || !successPanel) return;
-  
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    
-    // Grab some form inputs
-    const email = document.getElementById('plannerEmail').value;
-    const regionSelect = document.getElementById('plannerRegion');
-    const region = regionSelect.selectedOptions[0]?.text || regionSelect.value;
-    const duration = document.getElementById('plannerDuration').value;
-    
-    // Simulate API/email submission and render response
-    form.style.display = 'none';
-    
-    // Populate dynamic response details
-    const successTitle = successPanel.querySelector('h3');
-    const successText = successPanel.querySelector('p');
-    
-    if (successTitle) successTitle.textContent = "Itinerary on its way";
-    if (successText) {
-      successText.textContent = `We're preparing your itinerary (${duration}, ${region}). It will arrive at ${email}.`;
-    }
-
-    successPanel.style.display = 'block';
-    successPanel.classList.add('animate-fade-in');
-  });
 }
 
 /**
