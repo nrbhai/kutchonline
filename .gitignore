@@ -205,3 +205,6 @@ dist
 *.bak
 *.backup.*
 *backup_original*
+
+### Playwright MCP (local browser-test screenshots and logs)
+.playwright-mcp/
