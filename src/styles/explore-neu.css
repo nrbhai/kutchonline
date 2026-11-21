@@ -28,6 +28,15 @@
 .tone-forest { --tone: #23452B; }
 .tone-ink { --tone: #1C2433; }
 
+/* Dark theme luminous tone overrides */
+[data-theme="dark"] .tone-indigo { --tone: #818CF8; }
+[data-theme="dark"] .tone-brand { --tone: #A78BFA; }
+[data-theme="dark"] .tone-turmeric { --tone: #FBBF24; }
+[data-theme="dark"] .tone-teal { --tone: #2DD4BF; }
+[data-theme="dark"] .tone-plum { --tone: #F472B6; }
+[data-theme="dark"] .tone-forest { --tone: #4ADE80; }
+[data-theme="dark"] .tone-ink { --tone: #F1F5F9; }
+
 /* Section icons (line icons drawn in the section colour) */
 .ico-landmark { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M4 22v-4h16v4'/%3E%3Cpath d='M12 2 21 7H3z'/%3E%3C/svg%3E"); }
 .ico-route { --icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='6' cy='19' r='3'/%3E%3Cpath d='M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15'/%3E%3Ccircle cx='18' cy='5' r='3'/%3E%3C/svg%3E"); }

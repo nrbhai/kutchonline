@@ -1,0 +1,820 @@
+---
+// FloatingBooking.astro
+// Floating booking widget with popup window for Cleartrip & Agoda travel & hotel bookings.
+const CLEATRIP_URL = "https://linksredirect.com/?cid=308596&subid=Kutchonline&source=linkkit&url=https%3A%2F%2Fwww.cleartrip.com%2F";
+const AGODA_URL = "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1970139&hl=en-us&city=671731";
+
+const quickDeals = [
+  {
+    title: "Agoda Hotels & Stays",
+    subtitle: "Bhuj & Kutch Best Rates",
+    badge: "Agoda Deals",
+    image: "/images/luxury-hotel.webp",
+    alt: "Luxury hotel room in Kutch",
+    cta: "Search Agoda",
+    url: AGODA_URL,
+    partnerClass: "partner-agoda"
+  },
+  {
+    title: "Flights to Bhuj (BHJ)",
+    subtitle: "Rudra Mata Airport transit",
+    badge: "Cleartrip Flights",
+    image: "/assets/images/bhuj-overview.webp",
+    alt: "Bhuj city overview and airport transit",
+    cta: "Find Flights",
+    url: CLEATRIP_URL,
+    partnerClass: "partner-cleartrip"
+  },
+  {
+    title: "White Rann Desert Camps",
+    subtitle: "Dhordo & Tent City Stays",
+    badge: "Rann Utsav",
+    image: "/images/desert-camp-tent.webp",
+    alt: "Luxury tent camp in White Rann",
+    cta: "Book Camps",
+    url: CLEATRIP_URL,
+    partnerClass: "partner-cleartrip"
+  },
+  {
+    title: "Heritage Havelis & Palaces",
+    subtitle: "Royal palaces & homestays",
+    badge: "Agoda Heritage",
+    image: "/images/heritage-palace.webp",
+    alt: "Historic palace in Kutch",
+    cta: "Explore Stays",
+    url: AGODA_URL,
+    partnerClass: "partner-agoda"
+  }
+];
+---
+
+<!-- FLOATING BOOKING COMPONENT -->
+<div class="floating-booking-wrapper" id="floatingBookingWrapper">
+  <!-- POPUP FLOATING WINDOW -->
+  <aside 
+    class="floating-booking-window" 
+    id="floatingBookingWindow" 
+    role="dialog" 
+    aria-modal="true" 
+    aria-labelledby="fbWindowTitle" 
+    aria-hidden="true"
+  >
+    <!-- Window Header -->
+    <div class="fb-window-header">
+      <div class="fb-brand-row">
+        <div class="fb-partner-tags">
+          <span class="fb-partner-pill agoda">Agoda</span>
+          <span class="fb-partner-pill cleartrip">Cleartrip</span>
+        </div>
+        <span class="fb-live-badge"><span class="fb-live-dot"></span> Live Deals</span>
+      </div>
+      <div class="fb-title-wrap">
+        <h3 class="fb-window-title" id="fbWindowTitle">Book Your Kutch Trip</h3>
+        <p class="fb-window-sub">Compare & book hotels, flights & desert stays</p>
+      </div>
+      <button 
+        type="button" 
+        class="fb-close-btn" 
+        id="fbCloseBtn" 
+        aria-label="Close booking window"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Window Body with Photo Cards -->
+    <div class="fb-window-body">
+      <!-- Fast Partner Switcher Bar -->
+      <div class="fb-portal-row">
+        <a href={AGODA_URL} target="_blank" rel="noopener noreferrer" class="fb-portal-chip agoda">
+          <span class="chip-dot"></span> Agoda Hotels Search ↗
+        </a>
+        <a href={CLEATRIP_URL} target="_blank" rel="noopener noreferrer" class="fb-portal-chip cleartrip">
+          <span class="chip-dot"></span> Cleartrip Deals ↗
+        </a>
+      </div>
+
+      <div class="fb-cards-list">
+        {quickDeals.map((deal) => (
+          <a 
+            href={deal.url} 
+            target="_blank" 
+            rel="noopener noreferrer" 
+            class={`fb-deal-card ${deal.partnerClass}`}
+            title={`Book ${deal.title} on ${deal.cta.replace("Search ", "").replace("Find ", "").replace("Book ", "").replace("Explore ", "")}`}
+          >
+            <div class="fb-deal-thumb">
+              <img src={deal.image} alt={deal.alt} width="84" height="68" loading="lazy" />
+              <span class="fb-card-badge">{deal.badge}</span>
+            </div>
+            <div class="fb-deal-info">
+              <h4 class="fb-deal-title">{deal.title}</h4>
+              <p class="fb-deal-sub">{deal.subtitle}</p>
+              <span class="fb-deal-cta">
+                {deal.cta} 
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="fb-trust-bar">
+        <span>✓ Best Price Guarantee</span>
+        <span>✓ Instant Confirmation</span>
+        <span>✓ 24/7 Support</span>
+      </div>
+    </div>
+
+    <!-- Window Footer -->
+    <div class="fb-window-footer">
+      <a href="/booking/" class="fb-full-page-btn">
+        <span>View Full Booking Guide & All Deals</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </a>
+      <a 
+        href="https://wa.me/919825034580?text=Hi%2C%20I%20need%20help%20with%20booking%20my%20Kutch%20trip" 
+        target="_blank" 
+        rel="noopener noreferrer" 
+        class="fb-whatsapp-link"
+      >
+        💬 WhatsApp Local Travel Help
+      </a>
+    </div>
+  </aside>
+
+  <!-- FLOATING TRIGGER PILL -->
+  <button 
+    type="button" 
+    class="floating-booking-trigger" 
+    id="floatingBookingTrigger" 
+    aria-expanded="false" 
+    aria-controls="floatingBookingWindow" 
+    aria-label="Open Kutch travel and hotel booking window"
+  >
+    <span class="fb-pulse-indicator">
+      <span class="fb-pulse-core"></span>
+      <span class="fb-pulse-ring"></span>
+    </span>
+    <span class="fb-trigger-icon" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1z" />
+      </svg>
+    </span>
+    <span class="fb-trigger-text">
+      <strong class="fb-trigger-headline">Book Travel</strong>
+      <span class="fb-trigger-sub">Agoda & Cleartrip Deals</span>
+    </span>
+    <span class="fb-trigger-chevron" id="fbTriggerChevron" aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 15l-6-6-6 6"/>
+      </svg>
+    </span>
+  </button>
+</div>
+
+<style>
+  /* Container positioning */
+  .floating-booking-wrapper {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 9999;
+    font-family: var(--font-body, system-ui, -apple-system, sans-serif);
+  }
+
+  /* Trigger Button */
+  .floating-booking-trigger {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.65rem 1.15rem;
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 999px;
+    background: #1C2433;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 10px 25px -4px rgba(28, 36, 51, 0.4), 0 4px 10px -2px rgba(28, 36, 51, 0.25);
+    transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+    user-select: none;
+    outline: none;
+  }
+
+  .floating-booking-trigger:hover {
+    transform: translateY(-2px);
+    background: #151b27;
+    box-shadow: 0 14px 30px -4px rgba(28, 36, 51, 0.5), 0 6px 12px -2px rgba(28, 36, 51, 0.3);
+  }
+
+  .floating-booking-trigger:focus-visible {
+    box-shadow: 0 0 0 3px rgba(94, 23, 235, 0.6);
+  }
+
+  /* Pulse live indicator */
+  .fb-pulse-indicator {
+    position: relative;
+    display: inline-flex;
+    width: 10px;
+    height: 10px;
+    margin-right: 0.1rem;
+  }
+
+  .fb-pulse-core {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #10b981;
+  }
+
+  .fb-pulse-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: #10b981;
+    animation: fbPulse 1.8s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+  }
+
+  @keyframes fbPulse {
+    0% { transform: scale(1); opacity: 0.85; }
+    70% { transform: scale(2.6); opacity: 0; }
+    100% { transform: scale(2.6); opacity: 0; }
+  }
+
+  /* Trigger Icon */
+  .fb-trigger-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #f59e0b;
+  }
+
+  /* Trigger Text */
+  .fb-trigger-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    line-height: 1.15;
+  }
+
+  .fb-trigger-headline {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+  }
+
+  .fb-trigger-sub {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    font-weight: 500;
+  }
+
+  .fb-trigger-chevron {
+    display: flex;
+    align-items: center;
+    color: #94a3b8;
+    margin-left: 0.2rem;
+    transition: transform 0.3s ease;
+  }
+
+  .floating-booking-wrapper.is-open .fb-trigger-chevron {
+    transform: rotate(180deg);
+  }
+
+  /* Popup Floating Window */
+  .floating-booking-window {
+    position: absolute;
+    bottom: calc(100% + 14px);
+    right: 0;
+    width: 385px;
+    max-width: calc(100vw - 32px);
+    max-height: min(600px, calc(100vh - 110px));
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 24px 50px -10px rgba(28, 36, 51, 0.32), 0 8px 20px -4px rgba(28, 36, 51, 0.15);
+    border: 1px solid rgba(226, 232, 240, 0.9);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(16px) scale(0.96);
+    transform-origin: bottom right;
+    transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    pointer-events: none;
+  }
+
+  .floating-booking-wrapper.is-open .floating-booking-window {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+  }
+
+  /* Header */
+  .fb-window-header {
+    background: linear-gradient(135deg, #1C2433 0%, #273652 100%);
+    color: #ffffff;
+    padding: 1.1rem 1.25rem 0.95rem;
+    position: relative;
+  }
+
+  .fb-brand-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.45rem;
+  }
+
+  .fb-partner-tags {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .fb-partner-pill {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 999px;
+  }
+
+  .fb-partner-pill.agoda {
+    background: rgba(14, 165, 233, 0.22);
+    color: #38bdf8;
+    border: 1px solid rgba(14, 165, 233, 0.4);
+  }
+
+  .fb-partner-pill.cleartrip {
+    background: rgba(245, 158, 11, 0.22);
+    color: #fbbf24;
+    border: 1px solid rgba(245, 158, 11, 0.35);
+  }
+
+  .fb-live-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.75rem;
+    color: #6ee7b7;
+    font-weight: 600;
+  }
+
+  .fb-live-dot {
+    width: 6px;
+    height: 6px;
+    background: #10b981;
+    border-radius: 50%;
+  }
+
+  .fb-title-wrap {
+    padding-right: 2rem;
+  }
+
+  .fb-window-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 0.15rem;
+    line-height: 1.2;
+  }
+
+  .fb-window-sub {
+    font-size: 0.8rem;
+    color: #cbd5e1;
+    margin: 0;
+    line-height: 1.35;
+  }
+
+  .fb-close-btn {
+    position: absolute;
+    top: 0.95rem;
+    right: 0.95rem;
+    background: rgba(255, 255, 255, 0.12);
+    border: none;
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .fb-close-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: scale(1.08);
+  }
+
+  /* Body */
+  .fb-window-body {
+    padding: 0.9rem 1rem;
+    overflow-y: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    background: #f8fafc;
+  }
+
+  /* Portal Switcher Chips */
+  .fb-portal-row {
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  .fb-portal-chip {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.3rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 8px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .fb-portal-chip.agoda {
+    background: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+  }
+
+  .fb-portal-chip.agoda:hover {
+    background: #0284c7;
+    color: #ffffff;
+  }
+
+  .fb-portal-chip.cleartrip {
+    background: #fef3c7;
+    color: #b45309;
+    border: 1px solid #fde68a;
+  }
+
+  .fb-portal-chip.cleartrip:hover {
+    background: #d97706;
+    color: #ffffff;
+  }
+
+  .chip-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .fb-cards-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+
+  /* Individual Deal Card */
+  .fb-deal-card {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 0.55rem;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.22s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+  }
+
+  .fb-deal-card:hover {
+    border-color: #5E17EB;
+    transform: translateX(3px);
+    box-shadow: 0 4px 12px rgba(94, 23, 235, 0.12);
+    background: #faf8ff;
+  }
+
+  .fb-deal-card.partner-agoda:hover {
+    border-color: #0284c7;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.15);
+  }
+
+  .fb-deal-thumb {
+    position: relative;
+    width: 80px;
+    height: 64px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #e2e8f0;
+  }
+
+  .fb-deal-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+  }
+
+  .fb-deal-card:hover .fb-deal-thumb img {
+    transform: scale(1.06);
+  }
+
+  .fb-card-badge {
+    position: absolute;
+    bottom: 3px;
+    left: 3px;
+    background: rgba(28, 36, 51, 0.88);
+    color: #fbbf24;
+    font-size: 0.62rem;
+    font-weight: 700;
+    padding: 1px 4px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .fb-deal-card.partner-agoda .fb-card-badge {
+    color: #38bdf8;
+  }
+
+  .fb-deal-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .fb-deal-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 0.1rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fb-deal-sub {
+    font-size: 0.75rem;
+    color: #64748b;
+    margin: 0 0 0.25rem;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .fb-deal-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: #5E17EB;
+    transition: gap 0.2s ease;
+  }
+
+  .fb-deal-card.partner-agoda .fb-deal-cta {
+    color: #0284c7;
+  }
+
+  .fb-deal-card:hover .fb-deal-cta {
+    gap: 0.4rem;
+  }
+
+  /* Trust Bar */
+  .fb-trust-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.45rem 0.65rem;
+    background: #edf2f7;
+    border-radius: 8px;
+    font-size: 0.68rem;
+    font-weight: 600;
+    color: #475569;
+  }
+
+  /* Footer */
+  .fb-window-footer {
+    padding: 0.85rem 1rem;
+    background: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+  }
+
+  .fb-full-page-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    background: #5E17EB;
+    color: #ffffff;
+    font-size: 0.86rem;
+    font-weight: 700;
+    padding: 0.6rem 0.8rem;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.2s ease, transform 0.2s ease;
+  }
+
+  .fb-full-page-btn:hover {
+    background: #4A0FC4;
+    transform: translateY(-1px);
+  }
+
+  .fb-whatsapp-link {
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #059669;
+    text-decoration: none;
+    padding: 0.2rem;
+    transition: color 0.2s ease;
+  }
+
+  .fb-whatsapp-link:hover {
+    color: #047857;
+    text-decoration: underline;
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 640px) {
+    .floating-booking-wrapper {
+      bottom: 14px;
+      right: 14px;
+    }
+
+    .floating-booking-trigger {
+      padding: 0.5rem 0.85rem;
+      gap: 0.5rem;
+    }
+
+    .fb-trigger-headline {
+      font-size: 0.88rem;
+    }
+
+    .fb-trigger-sub {
+      font-size: 0.68rem;
+    }
+
+    .floating-booking-window {
+      right: 0;
+      width: calc(100vw - 28px);
+      max-height: calc(100vh - 85px);
+      border-radius: 18px;
+    }
+
+    .fb-window-header {
+      padding: 0.95rem 1rem 0.85rem;
+    }
+
+    .fb-window-title {
+      font-size: 1.05rem;
+    }
+
+    .fb-window-body {
+      padding: 0.75rem 0.85rem;
+      gap: 0.65rem;
+    }
+  }
+
+  /* --------------------------------------------------------------------------
+     Dark theme overrides for floating booking widget
+     -------------------------------------------------------------------------- */
+  :global([data-theme="dark"]) .floating-booking-trigger {
+    background: #1e293b;
+    border-color: rgba(167, 139, 250, 0.45);
+    box-shadow: 0 10px 25px -4px rgba(0, 0, 0, 0.6), 0 4px 10px -2px rgba(0, 0, 0, 0.4);
+  }
+
+  :global([data-theme="dark"]) .floating-booking-trigger:hover {
+    background: #192231;
+    border-color: rgba(167, 139, 250, 0.7);
+  }
+
+  :global([data-theme="dark"]) .floating-booking-window {
+    background: #0f172a;
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 24px 50px -10px rgba(0, 0, 0, 0.7), 0 8px 20px -4px rgba(0, 0, 0, 0.4);
+  }
+
+  :global([data-theme="dark"]) .fb-window-body {
+    background: #090e17;
+  }
+
+  :global([data-theme="dark"]) .fb-deal-card {
+    background: #1e293b;
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  :global([data-theme="dark"]) .fb-deal-card:hover {
+    background: #253346;
+  }
+
+  :global([data-theme="dark"]) .fb-deal-title {
+    color: #f1f5f9;
+  }
+
+  :global([data-theme="dark"]) .fb-deal-loc {
+    color: #94a3b8;
+  }
+
+  :global([data-theme="dark"]) .fb-quick-action {
+    background: #1e293b;
+    border-color: rgba(255, 255, 255, 0.08);
+    color: #f1f5f9;
+  }
+
+  :global([data-theme="dark"]) .fb-quick-action:hover {
+    background: #28374d;
+    color: #a78bfa;
+  }
+
+  :global([data-theme="dark"]) .fb-footer-bar {
+    background: #0f172a;
+    border-top-color: rgba(255, 255, 255, 0.08);
+  }
+</style>
+
+<script>
+  function setupFloatingBooking() {
+    const wrapper = document.getElementById("floatingBookingWrapper");
+    const trigger = document.getElementById("floatingBookingTrigger");
+    const windowEl = document.getElementById("floatingBookingWindow");
+    const closeBtn = document.getElementById("fbCloseBtn");
+
+    if (!wrapper || !trigger || !windowEl || !closeBtn) return;
+
+    function openWindow() {
+      wrapper.classList.add("is-open");
+      trigger.setAttribute("aria-expanded", "true");
+      windowEl.setAttribute("aria-hidden", "false");
+    }
+
+    function closeWindow() {
+      wrapper.classList.remove("is-open");
+      trigger.setAttribute("aria-expanded", "false");
+      windowEl.setAttribute("aria-hidden", "true");
+    }
+
+    function toggleWindow() {
+      const isOpen = wrapper.classList.contains("is-open");
+      if (isOpen) {
+        closeWindow();
+      } else {
+        openWindow();
+      }
+    }
+
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      toggleWindow();
+    });
+
+    closeBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      closeWindow();
+    });
+
+    // Close when clicking outside window
+    document.addEventListener("click", (e) => {
+      if (wrapper.classList.contains("is-open")) {
+        const target = e.target;
+        if (target && !wrapper.contains(target)) {
+          closeWindow();
+        }
+      }
+    });
+
+    // Close on Escape key
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && wrapper.classList.contains("is-open")) {
+        closeWindow();
+      }
+    });
+  }
+
+  // Setup on initial load and view transitions
+  setupFloatingBooking();
+  document.addEventListener("astro:page-load", setupFloatingBooking);
+</script>

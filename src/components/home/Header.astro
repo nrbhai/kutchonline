@@ -14,21 +14,194 @@ const { base = "", current = "" } = Astro.props;
 <header class="nav-header" id="navHeader">
   <div class="nav-container">
     <a href="/" class="nav-brand" aria-label="KutchOnline home">
-      <img class="nav-logo-img" src="/images/logo/kutchonline-logo.webp" alt="KutchOnline" width="858" height="120" />
+      <img
+        class="nav-logo-img logo-light"
+        src="/images/logo/kutchonline-logo.webp"
+        alt="KutchOnline"
+        width="858"
+        height="120"
+      />
+      <img
+        class="nav-logo-img logo-dark"
+        src="/images/logo/kutchonline-logo-dark.webp"
+        alt="KutchOnline"
+        width="858"
+        height="120"
+      />
     </a>
-    
-    <button class="mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">☰</button>
-    
+
     <ul class="nav-menu" id="navMenu">
-      <li><a href={`${base}#map`}>Map</a></li>
-      <li><a href={`${base}#hidden`}>Hidden Gems</a></li>
-      <li><a href={`${base}#popular`}>Popular</a></li>
-      <li><a href={`${base}#culture`}>Culture</a></li>
-      <li><a href={`${base}#food`}>Food</a></li>
-      <li><a href={`${base}#festivals`}>Festivals</a></li>
-      <li><a href={`${base}#tips`}>Tips</a></li>
-      <li><a href="/about/" class:list={[{ active: current === "about" }]} aria-current={current === "about" ? "page" : undefined}>About Us</a></li>
-      <li><a href={`${base}#plan`} class="nav-cta-btn">Itineraries</a></li>
+      <li>
+        <a href={`${base}#map`}>Map</a>
+      </li>
+      <li>
+        <a href={`${base}#hidden`}>Hidden Gems</a>
+      </li>
+      <li>
+        <a href={`${base}#popular`}>Popular</a>
+      </li>
+      <li>
+        <a href={`${base}#culture`}>Culture</a>
+      </li>
+      <li>
+        <a href={`${base}#food`}>Food</a>
+      </li>
+      <li>
+        <a href={`${base}#festivals`}>Festivals</a>
+      </li>
+      <li>
+        <a href={`${base}#tips`}>Tips</a>
+      </li>
+      <li>
+        <a
+          href="/booking/"
+          class:list={[{ active: current === "booking" }]}
+          aria-current={current === "booking" ? "page" : undefined}
+        >
+          Bookings
+        </a>
+      </li>
+      <li>
+        <a
+          href="/about/"
+          class:list={[{ active: current === "about" }]}
+          aria-current={current === "about" ? "page" : undefined}
+        >
+          About Us
+        </a>
+      </li>
+      <li>
+        <a href={`${base}#plan`} class="nav-cta-btn">
+          Itineraries
+        </a>
+      </li>
     </ul>
+
+    <div class="nav-actions">
+      <!-- DARK THEME TOGGLE BUTTON -->
+      <button
+        class="theme-toggle-btn"
+        id="themeToggle"
+        type="button"
+        aria-label="Toggle dark and light theme"
+        title="Toggle dark/light mode"
+      >
+        <svg
+          class="theme-icon-sun"
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg
+          class="theme-icon-moon"
+          width="19"
+          height="19"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+
+      <!-- MOBILE / TABLET MENU TOGGLE -->
+      <button
+        class="mobile-toggle"
+        id="mobileToggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-controls="navMenu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </div>
   </div>
 </header>
+
+<script is:inline>
+  (function () {
+    // Theme toggle setup
+    function setupThemeToggle() {
+      var btn = document.getElementById("themeToggle");
+      if (!btn || btn.dataset.boundTheme) return;
+      btn.dataset.boundTheme = "true";
+
+      btn.addEventListener("click", function (e) {
+        e.preventDefault();
+        var current =
+          document.documentElement.getAttribute("data-theme") === "dark"
+            ? "dark"
+            : "light";
+        var next = current === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        try {
+          localStorage.setItem("kutch_theme", next);
+        } catch (err) {}
+      });
+    }
+
+    // Navigation menu setup for mobile & tablet
+    function setupNav() {
+      var toggleBtn = document.getElementById("mobileToggle");
+      var menuList = document.getElementById("navMenu");
+      if (!toggleBtn || !menuList || toggleBtn.dataset.boundNav) return;
+      toggleBtn.dataset.boundNav = "true";
+
+      function setOpen(open) {
+        menuList.classList.toggle("is-open", open);
+        toggleBtn.setAttribute("aria-expanded", String(open));
+        toggleBtn.innerHTML = open ? "✕" : "☰";
+      }
+
+      toggleBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var isOpen = menuList.classList.contains("is-open");
+        setOpen(!isOpen);
+      });
+
+      // Close menu when clicking any nav link
+      var links = menuList.querySelectorAll("a");
+      links.forEach(function (link) {
+        link.addEventListener("click", function () {
+          if (window.innerWidth <= 1160) {
+            setOpen(false);
+          }
+        });
+      });
+
+      // Close menu when clicking outside
+      document.addEventListener("click", function (e) {
+        if (!menuList.contains(e.target) && !toggleBtn.contains(e.target)) {
+          if (menuList.classList.contains("is-open")) {
+            setOpen(false);
+          }
+        }
+      });
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", function () {
+        setupThemeToggle();
+        setupNav();
+      });
+    } else {
+      setupThemeToggle();
+      setupNav();
+    }
+  })();
+</script>

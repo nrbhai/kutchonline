@@ -1,0 +1,1198 @@
+---
+// Booking.astro
+// Dedicated travel and hotel booking page for Kutch in partnership with Cleartrip & Agoda.
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/home/Header.astro";
+import Footer from "../components/home/Footer.astro";
+import "../styles/neu-base.css";
+import "../styles/explore-neu.css";
+
+const CLEATRIP_URL = "https://linksredirect.com/?cid=308596&subid=Kutchonline&source=linkkit&url=https%3A%2F%2Fwww.cleartrip.com%2F";
+const AGODA_URL = "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1970139&hl=en-us&city=671731";
+
+const bookingCategories = [
+  {
+    id: "hotels-bhuj",
+    badge: "Most Popular",
+    category: "Hotels & Havelis",
+    title: "Bhuj City Hotels & Heritage Stays",
+    location: "Bhuj City Center & Heritage Area",
+    rating: "4.8/5 (2,400+ reviews)",
+    image: "/images/luxury-hotel.webp",
+    alt: "Luxury hotel room and heritage haveli in Bhuj",
+    description: "Stay in the vibrant capital of Kutch with immediate access to historic Aina Mahal, Prag Mahal, vibrant handicrafts bazaars, and Bhuj Airport. Enjoy AC comfort, swimming pools, traditional Kutchi dining, and friendly concierge desks.",
+    highlights: ["Air-Conditioned Deluxe & Royal Rooms", "Free High-Speed WiFi & Breakfast", "Proximity to Bhuj Airport & Station", "Complimentary Airport Pickup on Select Stays"],
+    priceTag: "Deals from ₹1,499 / night",
+    primaryCta: { label: "Book on Agoda", url: AGODA_URL, isAgoda: true },
+    secondaryCta: { label: "Compare on Cleartrip", url: CLEATRIP_URL }
+  },
+  {
+    id: "rann-camps",
+    badge: "Rann Utsav Special",
+    category: "Desert Tents & Resorts",
+    title: "White Rann Luxury Desert Camps",
+    location: "Dhordo & Hodka (Gateway to White Rann)",
+    rating: "4.9/5 (3,150+ reviews)",
+    image: "/images/desert-camp-tent.webp",
+    alt: "Luxury desert camp tent set up in White Rann of Kutch",
+    description: "Witness the surreal white salt desert by sunset and moonrise. Experience Tent City Dhordo and authentic desert resorts featuring Swiss luxury tents, traditional mud bhungas, evening campfire folk music, and stargazing under crystal-clear skies.",
+    highlights: ["AC Swiss Tents & Decorated Bhungas", "All-Inclusive Kutchi Thali Meals", "Live Cultural Folk Music & Dance", "Easy White Rann Permit Assistance"],
+    priceTag: "Packages from ₹4,500 / night",
+    primaryCta: { label: "Book Camps on Cleartrip", url: CLEATRIP_URL, isAgoda: false },
+    secondaryCta: { label: "Check Stays on Agoda", url: AGODA_URL }
+  },
+  {
+    id: "flights-bhuj",
+    badge: "Direct & Fast",
+    category: "Air Travel",
+    title: "Flights to Bhuj Airport (BHJ)",
+    location: "Rudra Mata Airport, Bhuj",
+    rating: "Top Airline Connections",
+    image: "/assets/images/bhuj-overview.webp",
+    alt: "Bhuj city overview and flight connectivity",
+    description: "Save 6 to 8 hours of road travel by flying straight into Bhuj Rudra Mata Airport (BHJ). Daily direct flights connect from Mumbai (BOM) with seamless one-stop connections from Delhi, Bengaluru, Ahmedabad, Hyderabad, and Pune.",
+    highlights: ["Daily Direct Flights from Mumbai", "Fast Baggage Handling & Airport Cabs", "Instant Cleartrip E-Tickets & Web Check-in", "Exclusive Bank & Flight Discount Offers"],
+    priceTag: "Fares from ₹3,899",
+    primaryCta: { label: "Search Flights on Cleartrip", url: CLEATRIP_URL, isAgoda: false }
+  },
+  {
+    id: "mandvi-resorts",
+    badge: "Beachfront",
+    category: "Coastal Stays",
+    title: "Mandvi Beach Resorts & Sea Cottages",
+    location: "Mandvi Coast & Windmill Beach",
+    rating: "4.7/5 (1,850+ reviews)",
+    image: "/images/destinations/Mandvi.webp",
+    alt: "Scenic shoreline of Mandvi beach with windmills and cottages",
+    description: "Escape to the tranquil coast of the Arabian Sea. Mandvi features golden beaches, private seaside tents, heritage beach villas, and close proximity to the historic shipbuilding yards and Vijay Vilas Palace.",
+    highlights: ["Private Beach Access & Sea Views", "Water Sports & Camel Rides on Beach", "Fresh Coastal Dining & Seafood", "Near 1920s Vijay Vilas Palace"],
+    priceTag: "Stays from ₹2,200 / night",
+    primaryCta: { label: "Book Resorts on Agoda", url: AGODA_URL, isAgoda: true },
+    secondaryCta: { label: "View on Cleartrip", url: CLEATRIP_URL }
+  },
+  {
+    id: "heritage-palaces",
+    badge: "Royal Experience",
+    category: "Heritage Haveli",
+    title: "Royal Havelis & Ancestral Palaces",
+    location: "Bhuj, Tera & Devpur",
+    rating: "4.9/5 (920+ reviews)",
+    image: "/images/heritage-palace.webp",
+    alt: "Intricate sandstone architecture of royal haveli in Kutch",
+    description: "Live like Kutchi nobility inside centuries-old royal havelis and restored ancestral homes. Admire hand-carved jharokhas, courtyards lined with antique artifacts, and home-style royal Kutchi cuisine cooked from generational family recipes.",
+    highlights: ["Authentic Sandstone Architecture", "Courtyard Dinners with Royal Hosts", "Curated Heritage Village Walks", "Quiet, Relaxed & Immersive Atmosphere"],
+    priceTag: "Rooms from ₹3,500 / night",
+    primaryCta: { label: "Reserve on Agoda", url: AGODA_URL, isAgoda: true },
+    secondaryCta: { label: "Check Cleartrip Rates", url: CLEATRIP_URL }
+  },
+  {
+    id: "artisan-homestays",
+    badge: "Authentic Kutch",
+    category: "Village Homestays",
+    title: "Artisan Village Homestays & Bhungas",
+    location: "Bhujodi, Nirona & Ajrakhpur",
+    rating: "4.9/5 (1,100+ reviews)",
+    image: "/images/homestay-village.webp",
+    alt: "Traditional Kutchi circular mud bhunga in an artisan village",
+    description: "Immerse yourself directly in Kutch's famous craft heritage. Stay in traditional mud bhungas decorated with handcrafted Lippan mirror artwork, wake up to weavers and Rogan artists at work, and enjoy warm village hospitality.",
+    highlights: ["Authentic Hand-Sculpted Lippan Murals", "Direct Access to Master Artisans", "Organic Home-Cooked Vegetarian Meals", "Unfiltered Cultural Experience"],
+    priceTag: "Stays from ₹1,800 / night",
+    primaryCta: { label: "Book Stays on Agoda", url: AGODA_URL, isAgoda: true },
+    secondaryCta: { label: "Explore on Cleartrip", url: CLEATRIP_URL }
+  }
+];
+
+const platformBenefits = [
+  {
+    title: "Agoda Hotel Discounts",
+    desc: "Over 120+ verified properties in Bhuj and Kutch with member VIP rates, mobile-exclusive prices, and pay-at-hotel options.",
+    icon: "🏨"
+  },
+  {
+    title: "Cleartrip Flights & Packages",
+    desc: "Seamless flight booking directly into Bhuj Airport (BHJ) with instant ticket confirmation and flexible rescheduling.",
+    icon: "✈️"
+  },
+  {
+    title: "Best Price Guarantee",
+    desc: "Transparent rates in INR with zero unexpected markups, guaranteed best rates, and seasonal coupon discounts.",
+    icon: "🏷️"
+  },
+  {
+    title: "24/7 Verified Support",
+    desc: "Round-the-clock booking assistance and customer care for a worry-free travel experience across Kutch.",
+    icon: "🛡️"
+  }
+];
+
+const faqs = [
+  {
+    q: "When is the best time to book hotels and camps in Kutch?",
+    a: "The peak travel season in Kutch runs from October through March, with December and January being the most sought-after months due to the White Rann Utsav and full moon nights. We strongly advise booking 4 to 8 weeks in advance on Agoda or Cleartrip for Dhordo tent cities and Bhuj hotels to secure the best rates."
+  },
+  {
+    q: "How can I fly directly to Kutch?",
+    a: "Bhuj Rudra Mata Airport (BHJ) is the primary aviation hub of Kutch. Direct daily flights operate between Mumbai (BOM) and Bhuj. Connecting flights from Delhi, Bengaluru, and Ahmedabad connect smoothly via Mumbai or Kandla Airport (IXY). You can search and book flights via our Cleartrip partner link."
+  },
+  {
+    q: "Why should I compare Agoda and Cleartrip for Kutch?",
+    a: "Agoda offers an extensive global hotel network with deep discounts on hotels, resorts, and homestays across Bhuj and Mandvi, while Cleartrip excels in domestic flight deals, airport transit, and complete package itineraries. Comparing both ensures you get the highest savings and ideal cancellation terms."
+  },
+  {
+    q: "Do I need a permit to visit the White Rann of Kutch?",
+    a: "Yes, because of its proximity to the international border, all visitors (Indian and foreign nationals) must obtain a permit for Dhordo / White Rann. Permits can be obtained online via the official Gujarat Tourism portal or on the spot at the Bhirandiyara check-post."
+  }
+];
+---
+
+<Layout
+  title="Book Hotels, Flights & Desert Camps in Kutch — Agoda & Cleartrip Partners | KutchOnline"
+  theme="kutch"
+  description="Compare and book hotels in Bhuj, White Rann luxury desert camps, Mandvi beach resorts, and flights to Bhuj Airport with our trusted travel partners Agoda and Cleartrip."
+>
+  <Fragment slot="head">
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="image" href="/assets/images/hero-bookings.webp" fetchpriority="high" />
+  </Fragment>
+
+  <div class="home-page neu-page neu-explore booking-page-wrap">
+    <Header base="/" current="booking" />
+
+    <!-- HERO SECTION -->
+    <section class="hero-sec">
+      <div class="home-container hero-grid">
+        <div class="hero-copy">
+          <nav class="crumbs" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span aria-current="page">Travel Bookings</span>
+          </nav>
+
+          <div class="booking-partner-badge">
+            <span class="partner-logo-tag">Official Travel Partners</span>
+            <span class="partner-sep">•</span>
+            <span class="partner-name"><strong>Agoda</strong> & <strong>Cleartrip</strong></span>
+          </div>
+
+          <h1 class="hero-title dest-title">Book Your Kutch Journey</h1>
+          <p class="dest-tagline">Hotels, Flights, Desert Camps & Tour Deals</p>
+          <p class="hero-lead dest-lead">
+            Find the best accommodations and travel deals across Kutch. Through our official partnerships with <strong>Agoda</strong> and <strong>Cleartrip</strong>, compare handpicked hotels in Bhuj, luxury Swiss tents in the White Rann, seaside resorts in Mandvi, and direct flights into Bhuj Airport.
+          </p>
+
+          <div class="hero-booking-actions">
+            <a 
+              href={AGODA_URL} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="primary-booking-btn agoda-theme-btn"
+            >
+              <span>Search Hotels on Agoda</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a 
+              href={CLEATRIP_URL} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="primary-booking-btn cleartrip-theme-btn"
+            >
+              <span>Search Cleartrip Deals</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#booking-categories" class="secondary-booking-btn">
+              Browse Categories ↓
+            </a>
+          </div>
+        </div>
+
+        <figure class="hero-frame">
+          <div class="hero-well">
+            <img 
+              src="/assets/images/hero-bookings.webp" 
+              alt="Luxury stay and sunset in Kutch" 
+              width="1400" 
+              height="1050" 
+              fetchpriority="high" 
+              decoding="async" 
+            />
+          </div>
+          <figcaption class="hero-note">
+            <strong>Verified Partner Deals</strong>
+            <span>Agoda Hotels & Cleartrip Travel</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- QUICK CATEGORY JUMP BAR -->
+    <nav class="home-container cat-jump-nav" aria-label="Booking Categories Quick Navigation">
+      <div class="cat-jump-scroller">
+        <a href={AGODA_URL} target="_blank" rel="noopener noreferrer" class="cat-jump-pill agoda-pill">🏨 Agoda Hotels Portal ↗</a>
+        <a href="#hotels-bhuj" class="cat-jump-pill">🏨 Bhuj Hotels</a>
+        <a href="#rann-camps" class="cat-jump-pill">⛺ White Rann Camps</a>
+        <a href="#flights-bhuj" class="cat-jump-pill">✈️ Flights to Bhuj</a>
+        <a href="#mandvi-resorts" class="cat-jump-pill">🏖️ Mandvi Resorts</a>
+        <a href="#heritage-palaces" class="cat-jump-pill">🏰 Heritage Palaces</a>
+        <a href="#artisan-homestays" class="cat-jump-pill">🏡 Village Bhungas</a>
+      </div>
+    </nav>
+
+    <!-- AGODA SPOTLIGHT BANNER -->
+    <section class="home-container">
+      <div class="agoda-spotlight-card">
+        <div class="spotlight-media">
+          <img src="/images/bhuj/hotel-view.webp" alt="Hotel and resort view in Bhuj" width="600" height="380" loading="lazy" />
+          <span class="spotlight-pill">Featured Partner</span>
+        </div>
+        <div class="spotlight-content">
+          <div class="spotlight-brand">
+            <span class="agoda-logo-text">agoda</span>
+            <span class="badge-vip">Exclusive Partner Rates</span>
+          </div>
+          <h3>Find 120+ Verified Hotels & Resorts Across Kutch</h3>
+          <p>
+            Looking for authentic heritage stays, modern city hotels in Bhuj, or beachside retreats in Mandvi? Agoda provides real-time availability, guest reviews from travelers worldwide, free cancellation options, and lowest rate guarantees for your Kutch visit.
+          </p>
+          <div class="spotlight-features">
+            <span>✓ Pay at Hotel options</span>
+            <span>✓ Instant confirmation voucher</span>
+            <span>✓ Exclusive mobile & member rates</span>
+          </div>
+          <a href={AGODA_URL} target="_blank" rel="noopener noreferrer" class="spotlight-btn">
+            Search Kutch Hotels on Agoda →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN BOOKINGS SHOWCASE -->
+    <main class="home-container guide-main" id="booking-categories">
+      <section class="guide-sec tone-brand ico-landmark">
+        <h2 class="guide-title">Curated Stays & Travel Options</h2>
+        <p class="guide-deck">
+          Every stay and flight link connects directly to live availability and verified partner rates on Agoda and Cleartrip.
+        </p>
+
+        <div class="booking-cards-grid">
+          {bookingCategories.map((item) => (
+            <article class="booking-feature-card" id={item.id}>
+              <div class="booking-card-media">
+                <img 
+                  src={item.image} 
+                  alt={item.alt} 
+                  loading="lazy" 
+                  decoding="async" 
+                  width="640" 
+                  height="420" 
+                />
+                <span class="booking-card-badge">{item.badge}</span>
+                <span class="booking-card-cat">{item.category}</span>
+              </div>
+
+              <div class="booking-card-body">
+                <div class="booking-card-meta">
+                  <span class="booking-location">📍 {item.location}</span>
+                  <span class="booking-rating">★ {item.rating}</span>
+                </div>
+
+                <h3 class="booking-card-title">{item.title}</h3>
+                <p class="booking-card-desc">{item.description}</p>
+
+                <ul class="booking-highlights">
+                  {item.highlights.map((h) => (
+                    <li>
+                      <span class="check-icon">✓</span>
+                      <span>{h}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div class="booking-card-action">
+                  <div class="booking-price-wrap">
+                    <span class="price-label">Verified Partner Deal</span>
+                    <strong class="price-val">{item.priceTag}</strong>
+                  </div>
+
+                  <div class="card-btn-group">
+                    <a 
+                      href={item.primaryCta.url} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      class={`booking-card-btn ${item.primaryCta.isAgoda ? "btn-agoda" : "btn-cleartrip"}`}
+                    >
+                      <span>{item.primaryCta.label}</span>
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                      </svg>
+                    </a>
+
+                    {item.secondaryCta && (
+                      <a 
+                        href={item.secondaryCta.url} 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="booking-card-btn btn-secondary"
+                      >
+                        <span>{item.secondaryCta.label}</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <!-- WHY BOOK WITH CLEARTRIP & AGODA -->
+      <section class="guide-sec tone-indigo ico-sun">
+        <h2 class="guide-title">Why Book via Our Partners</h2>
+        <p class="guide-deck">Simple, trusted travel booking with regional expertise and worldwide reliability.</p>
+
+        <div class="cleartrip-perks-grid">
+          {platformBenefits.map((b) => (
+            <div class="perk-box">
+              <span class="perk-icon" aria-hidden="true">{b.icon}</span>
+              <h3 class="perk-title">{b.title}</h3>
+              <p class="perk-desc">{b.desc}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- BOOKING FAQ & TRAVEL TIPS -->
+      <section class="guide-sec tone-teal ico-bulb">
+        <h2 class="guide-title">Kutch Booking & Travel FAQ</h2>
+        <p class="guide-deck">Essential tips for timing, permits, and planning your stay.</p>
+
+        <div class="faq-list">
+          {faqs.map((f) => (
+            <div class="faq-item">
+              <h3 class="faq-question">Q: {f.q}</h3>
+              <p class="faq-answer">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- LOCAL HELP & DIRECT ASSISTANCE CALLOUT -->
+      <section class="booking-assistance-banner">
+        <div class="assist-inner">
+          <div class="assist-text">
+            <h3>Need Custom Itinerary or Local Driver Advice?</h3>
+            <p>Our KutchOnline team is based right here in Bhuj. Reach out on WhatsApp for local recommendations, road conditions, and custom tour planning.</p>
+          </div>
+          <div class="assist-buttons">
+            <a 
+              href="https://wa.me/919825034580?text=Hello%2C%20I%20am%20planning%20a%20trip%20to%20Kutch%20and%20need%20advice" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="assist-whatsapp-btn"
+            >
+              💬 WhatsApp Local Desk
+            </a>
+            <a 
+              href={AGODA_URL} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="assist-agoda-btn"
+            >
+              Open Agoda Hotels Portal →
+            </a>
+            <a 
+              href={CLEATRIP_URL} 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="assist-cleartrip-btn"
+            >
+              Open Cleartrip Portal →
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <Footer base="/" />
+  </div>
+
+  <script src="../scripts/home.js"></script>
+</Layout>
+
+<style>
+  /* Partner Badge */
+  .booking-partner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.35rem 0.85rem;
+    margin-bottom: 1rem;
+    background: #ffffff;
+    border-radius: 999px;
+    box-shadow: var(--raise-sm);
+    font-size: 0.82rem;
+    color: var(--ink);
+  }
+
+  .partner-logo-tag {
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    color: var(--brand);
+  }
+
+  .partner-sep {
+    color: #94a3b8;
+  }
+
+  .partner-name strong {
+    color: #d97706;
+  }
+
+  /* Hero Actions */
+  .hero-booking-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.85rem;
+    margin-top: 1.8rem;
+  }
+
+  .primary-booking-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.5rem;
+    border-radius: 999px;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.98rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+  }
+
+  .agoda-theme-btn {
+    background: #0284c7;
+    box-shadow: 0 10px 20px -5px rgba(2, 132, 199, 0.4);
+  }
+
+  .agoda-theme-btn:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 25px -5px rgba(2, 132, 199, 0.55);
+  }
+
+  .cleartrip-theme-btn {
+    background: var(--brand);
+    box-shadow: 0 10px 20px -5px rgba(94, 23, 235, 0.4);
+  }
+
+  .cleartrip-theme-btn:hover {
+    background: var(--brand-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 14px 25px -5px rgba(94, 23, 235, 0.55);
+  }
+
+  .secondary-booking-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.85rem 1.4rem;
+    border-radius: 999px;
+    background: var(--salt);
+    color: var(--ink);
+    font-weight: 600;
+    font-size: 0.98rem;
+    text-decoration: none;
+    box-shadow: var(--raise-sm);
+    transition: all 0.25s ease;
+  }
+
+  .secondary-booking-btn:hover {
+    box-shadow: var(--press-sm);
+    color: var(--brand);
+  }
+
+  /* Quick Category Navigation */
+  .cat-jump-nav {
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .cat-jump-scroller {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    overflow-x: auto;
+    padding: 0.65rem 0.4rem;
+    scrollbar-width: none;
+  }
+
+  .cat-jump-scroller::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cat-jump-pill {
+    white-space: nowrap;
+    padding: 0.55rem 1.1rem;
+    border-radius: 999px;
+    background: var(--salt);
+    color: var(--ink);
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: var(--raise-sm);
+    transition: all 0.2s ease;
+  }
+
+  .cat-jump-pill:hover {
+    box-shadow: var(--press-sm);
+    color: var(--brand);
+    transform: translateY(-1px);
+  }
+
+  .cat-jump-pill.agoda-pill {
+    background: #e0f2fe;
+    color: #0369a1;
+    font-weight: 700;
+    border: 1px solid #bae6fd;
+  }
+
+  .cat-jump-pill.agoda-pill:hover {
+    background: #0284c7;
+    color: #ffffff;
+  }
+
+  /* Agoda Spotlight Card */
+  .agoda-spotlight-card {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr;
+    gap: 2rem;
+    border-radius: 24px;
+    background: #ffffff;
+    box-shadow: var(--raise);
+    border: 1px solid rgba(186, 230, 253, 0.8);
+    overflow: hidden;
+    margin-bottom: 2.5rem;
+  }
+
+  .spotlight-media {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    background: #e2e8f0;
+  }
+
+  .spotlight-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .spotlight-pill {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: rgba(2, 132, 199, 0.9);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+  }
+
+  .spotlight-content {
+    padding: 2rem 2.2rem 2rem 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .spotlight-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .agoda-logo-text {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #0284c7;
+    letter-spacing: -0.02em;
+  }
+
+  .badge-vip {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: #f0fdf4;
+    color: #15803d;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid #bbf7d0;
+  }
+
+  .spotlight-content h3 {
+    font-family: var(--font-display);
+    font-size: 1.65rem;
+    color: var(--ink);
+    margin: 0 0 0.6rem;
+    line-height: 1.25;
+  }
+
+  .spotlight-content p {
+    font-size: 0.95rem;
+    color: var(--ink-2);
+    line-height: 1.55;
+    margin: 0 0 1rem;
+  }
+
+  .spotlight-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-bottom: 1.4rem;
+    font-size: 0.85rem;
+    color: #0369a1;
+    font-weight: 600;
+  }
+
+  .spotlight-btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.75rem 1.4rem;
+    border-radius: 999px;
+    background: #0284c7;
+    color: #ffffff;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 8px 18px -4px rgba(2, 132, 199, 0.4);
+    transition: all 0.22s ease;
+  }
+
+  .spotlight-btn:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 22px -4px rgba(2, 132, 199, 0.55);
+  }
+
+  /* Booking Feature Cards Grid */
+  .booking-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+    gap: 2.2rem;
+    margin-top: 2rem;
+  }
+
+  .booking-feature-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background: var(--salt);
+    box-shadow: var(--raise);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+  }
+
+  .booking-feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 12px 12px 24px var(--lo), -12px -12px 24px var(--hi);
+  }
+
+  .booking-card-media {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background: #cbd5e1;
+  }
+
+  .booking-card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+  }
+
+  .booking-feature-card:hover .booking-card-media img {
+    transform: scale(1.05);
+  }
+
+  .booking-card-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: rgba(28, 36, 51, 0.92);
+    color: #fbbf24;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.3rem 0.65rem;
+    border-radius: 999px;
+    backdrop-filter: blur(4px);
+  }
+
+  .booking-card-cat {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--brand);
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  .booking-card-body {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .booking-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.84rem;
+    color: var(--ink-2);
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+
+  .booking-rating {
+    color: #b45309;
+    font-weight: 700;
+  }
+
+  .booking-card-title {
+    font-family: var(--font-display);
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--ink);
+    margin: 0 0 0.6rem;
+    line-height: 1.25;
+  }
+
+  .booking-card-desc {
+    font-size: 0.94rem;
+    color: var(--ink-2);
+    line-height: 1.55;
+    margin-bottom: 1.1rem;
+    flex: 1;
+  }
+
+  .booking-highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 1.4rem;
+    padding-top: 0.8rem;
+    border-top: 1px dashed rgba(150, 163, 184, 0.4);
+  }
+
+  .booking-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--ink);
+  }
+
+  .check-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 17px;
+    height: 17px;
+    background: rgba(16, 185, 129, 0.15);
+    color: #059669;
+    border-radius: 50%;
+    font-size: 0.72rem;
+    font-weight: 800;
+  }
+
+  .booking-card-action {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(150, 163, 184, 0.3);
+    margin-top: auto;
+  }
+
+  .booking-price-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .price-label {
+    font-size: 0.72rem;
+    color: #64748b;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+
+  .price-val {
+    font-size: 1.05rem;
+    color: var(--brand);
+    font-weight: 800;
+  }
+
+  .card-btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .booking-card-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.62rem 1.15rem;
+    border-radius: 999px;
+    color: #ffffff;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .booking-card-btn.btn-agoda {
+    background: #0284c7;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
+  }
+
+  .booking-card-btn.btn-agoda:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(2, 132, 199, 0.4);
+  }
+
+  .booking-card-btn.btn-cleartrip {
+    background: var(--brand);
+    box-shadow: 0 4px 12px rgba(94, 23, 235, 0.25);
+  }
+
+  .booking-card-btn.btn-cleartrip:hover {
+    background: var(--brand-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(94, 23, 235, 0.4);
+  }
+
+  .booking-card-btn.btn-secondary {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(150, 163, 184, 0.5);
+    font-size: 0.82rem;
+    padding: 0.45rem 1rem;
+  }
+
+  .booking-card-btn.btn-secondary:hover {
+    background: var(--salt);
+    border-color: var(--brand);
+    color: var(--brand);
+  }
+
+  /* Perks Grid */
+  .cleartrip-perks-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+
+  .perk-box {
+    padding: 1.6rem;
+    border-radius: 18px;
+    background: var(--salt);
+    box-shadow: var(--raise-sm);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .perk-icon {
+    font-size: 2.2rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .perk-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .perk-desc {
+    font-size: 0.9rem;
+    color: var(--ink-2);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* FAQ List */
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 1.5rem;
+  }
+
+  .faq-item {
+    padding: 1.4rem 1.8rem;
+    border-radius: 16px;
+    background: var(--salt);
+    box-shadow: var(--raise-sm);
+  }
+
+  .faq-question {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0 0 0.5rem;
+    line-height: 1.35;
+  }
+
+  .faq-answer {
+    font-size: 0.94rem;
+    color: var(--ink-2);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* Local Assistance Banner */
+  .booking-assistance-banner {
+    margin: 3.5rem 0 2rem;
+    padding: 2.5rem 2rem;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #1C2433 0%, #2A3852 100%);
+    color: #ffffff;
+    box-shadow: 0 20px 40px -10px rgba(28, 36, 51, 0.4);
+  }
+
+  .assist-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .assist-text h3 {
+    font-family: var(--font-display);
+    font-size: 1.85rem;
+    color: #ffffff;
+    margin: 0 0 0.6rem;
+  }
+
+  .assist-text p {
+    font-size: 1rem;
+    color: #cbd5e1;
+    margin: 0;
+    line-height: 1.55;
+  }
+
+  .assist-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .assist-whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+    background: #059669;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .assist-whatsapp-btn:hover {
+    background: #047857;
+    transform: translateY(-2px);
+  }
+
+  .assist-agoda-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+    background: #0284c7;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .assist-agoda-btn:hover {
+    background: #0369a1;
+    transform: translateY(-2px);
+  }
+
+  .assist-cleartrip-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.8rem 1.5rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.2s ease;
+  }
+
+  .assist-cleartrip-btn:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+  }
+
+  /* --------------------------------------------------------------------------
+     Dark theme overrides for booking page
+     -------------------------------------------------------------------------- */
+  :global([data-theme="dark"]) .booking-partner-badge {
+    background: #1e293b;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--ink);
+  }
+
+  :global([data-theme="dark"]) .cat-jump-pill.agoda-pill {
+    background: rgba(14, 165, 233, 0.15);
+    color: #38bdf8;
+    border: 1px solid rgba(14, 165, 233, 0.3);
+  }
+
+  :global([data-theme="dark"]) .agoda-spotlight-card {
+    background: #131b2e;
+    border-color: rgba(14, 165, 233, 0.3);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
+  }
+
+  :global([data-theme="dark"]) .agoda-logo-text {
+    color: #38bdf8;
+  }
+
+  :global([data-theme="dark"]) .badge-vip {
+    background: rgba(34, 197, 94, 0.15);
+    color: #4ade80;
+    border-color: rgba(34, 197, 94, 0.3);
+  }
+
+  :global([data-theme="dark"]) .spotlight-features {
+    color: #38bdf8;
+  }
+
+  :global([data-theme="dark"]) .booking-feature-card {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+
+  :global([data-theme="dark"]) .booking-card-cat {
+    background: rgba(15, 23, 42, 0.94);
+    color: var(--brand-light);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  :global([data-theme="dark"]) .booking-card-btn.btn-secondary {
+    border-color: rgba(255, 255, 255, 0.15);
+    color: var(--ink);
+  }
+
+  :global([data-theme="dark"]) .booking-card-btn.btn-secondary:hover {
+    background: #1e293b;
+    color: var(--brand);
+    border-color: var(--brand);
+  }
+
+  :global([data-theme="dark"]) .price-label {
+    color: #94a3b8;
+  }
+
+  :global([data-theme="dark"]) .check-icon {
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+  }
+
+  /* --------------------------------------------------------------------------
+     Responsive refinements: 15.6", Tablet & Mobile
+     -------------------------------------------------------------------------- */
+  @media (max-width: 1024px) {
+    .booking-cards-grid {
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.6rem;
+    }
+  }
+
+  @media (max-width: 900px) {
+    .agoda-spotlight-card {
+      grid-template-columns: 1fr;
+    }
+
+    .spotlight-media {
+      min-height: 220px;
+      max-height: 280px;
+    }
+
+    .spotlight-content {
+      padding: 1.5rem 1.6rem 1.8rem;
+    }
+  }
+
+  @media (max-width: 680px) {
+    .booking-cards-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero-booking-actions {
+      flex-direction: column;
+      align-items: stretch;
+      width: 100%;
+    }
+
+    .primary-booking-btn,
+    .secondary-booking-btn {
+      width: 100%;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .assist-buttons {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .assist-whatsapp-btn,
+    .assist-agoda-btn,
+    .assist-cleartrip-btn {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

@@ -1145,3 +1145,44 @@ a.gem-card:active {
     padding: 6px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Dark theme overrides for homepage sections
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] .gem-tag {
+  background: rgba(15, 23, 42, 0.92);
+  color: var(--ink);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .kutch-map {
+  background: #0b0f19;
+}
+
+[data-theme="dark"] .kutch-map .leaflet-tile-pane {
+  filter: brightness(0.65) invert(1) contrast(3) hue-rotate(200deg) saturate(0.25) brightness(0.75);
+}
+
+[data-theme="dark"] .kutch-map .map-label {
+  color: #f1f5f9;
+  text-shadow: 0 0 2px #000, 0 0 3px #000, 0 0 4px rgba(0, 0, 0, 0.9);
+}
+
+[data-theme="dark"] .legend-bar-dot--major {
+  background: #f1f5f9;
+}
+
+[data-theme="dark"] .itin-step-dot {
+  background: var(--brand);
+}
+
+[data-theme="dark"] .region-tabs {
+  background: rgba(15, 23, 42, 0.6);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .region-tab-btn.active {
+  background: #1e293b;
+  border-color: rgba(255, 255, 255, 0.12);
+}

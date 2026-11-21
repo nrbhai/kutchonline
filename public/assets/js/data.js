@@ -12954,7 +12954,7 @@ window.providers = [
     "providers": [
       {
         "name": "Hari Tech Solutions",
-        "phone": "9825034580",
+        "phone": "9512234395",
         "area": "Bhuj",
         "tags": [
           "Web Designing"

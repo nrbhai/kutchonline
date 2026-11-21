@@ -10,6 +10,8 @@ const {
   description = "A digital home under construction. Connecting the global Kutchi community.", 
   theme = 'kutch' 
 } = Astro.props;
+
+import FloatingBooking from "../components/common/FloatingBooking.astro";
 ---
 <!doctype html>
 <html lang="en">
@@ -31,6 +33,23 @@ const {
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
 
     <title>{title}</title>
+    
+    <!-- IMMEDIATE THEME INITIALIZATION (Zero FOUC) -->
+    <script is:inline>
+      (function() {
+        try {
+          var saved = localStorage.getItem('kutch_theme');
+          var theme = saved;
+          if (!theme) {
+            theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+          }
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch(e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+
     <slot name="head" />
     
     <style is:global>
@@ -211,5 +230,8 @@ const {
     <div class="content-wrapper">
       <slot />
     </div>
+
+    <!-- Floating Booking Window -->
+    <FloatingBooking />
   </body>
 </html>

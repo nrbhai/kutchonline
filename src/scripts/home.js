@@ -159,7 +159,14 @@ function initMobileMenu() {
   const links = menuList.querySelectorAll('a');
   links.forEach(l => {
     l.addEventListener('click', () => {
-      if (window.innerWidth <= 768) setOpen(false);
+      if (window.innerWidth <= 1160) setOpen(false);
     });
+  });
+
+  // Collapse menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!menuList.contains(e.target) && !toggleBtn.contains(e.target)) {
+      if (menuList.classList.contains('is-open')) setOpen(false);
+    }
   });
 }

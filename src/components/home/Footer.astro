@@ -9,7 +9,8 @@ const { base = "" } = Astro.props;
     <div class="footer-top-grid scroll-reveal">
       <div class="footer-brand-column">
         <a href="/" class="nav-brand" aria-label="KutchOnline home">
-          <img class="nav-logo-img" src="/images/logo/kutchonline-logo.webp" alt="KutchOnline" width="858" height="120" />
+          <img class="nav-logo-img logo-light" src="/images/logo/kutchonline-logo.webp" alt="KutchOnline" width="858" height="120" />
+          <img class="nav-logo-img logo-dark" src="/images/logo/kutchonline-logo-dark.webp" alt="KutchOnline" width="858" height="120" />
         </a>
         <p>Your independent guide to the places, people, and experiences that make Kutch one of India's most extraordinary regions — beyond the tourist trail.</p>
       </div>
@@ -33,6 +34,7 @@ const { base = "" } = Astro.props;
           <li><a href={`${base}#food`}>Food of Kutch</a></li>
           <li><a href={`${base}#festivals`}>Festivals</a></li>
           <li><a href={`${base}#tips`}>Travel Tips</a></li>
+          <li><a href="/booking/">Bookings</a></li>
           <li><a href="/about/">About us</a></li>
         </ul>
       </div>
@@ -50,7 +52,10 @@ const { base = "" } = Astro.props;
     </div>
 
     <div class="footer-bottom-row scroll-reveal">
-      <p>© {new Date().getFullYear()} KutchOnline Explorer. Redesigned with ❤️ for Kutch by Niraj.</p>
+      <div class="footer-bottom-copy">
+        <p>© {new Date().getFullYear()} KutchOnline Explorer. Redesigned with ❤️ for Kutch by Niraj.</p>
+        <p class="footer-dev-credit">Website Developers: <a href="tel:9512234395" class="footer-dev-link">Hari Tech Solutions</a> · 📞 <a href="tel:9512234395" class="footer-dev-link">95122 34395</a> &nbsp;|&nbsp; 💬 <a href="https://wa.me/919512234395" target="_blank" rel="noopener noreferrer" class="footer-dev-link">WhatsApp</a></p>
+      </div>
       <span class="footer-bottom-meta">An offbeat travel guide to Kutch, Gujarat</span>
     </div>
   </div>
