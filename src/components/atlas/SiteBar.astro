@@ -1,0 +1,65 @@
+---
+// SiteBar.astro
+// Homepage header: logo, a short row of in-page links and the theme switch.
+// It is not sticky; the map panel is the thing that stays on screen.
+const links = [
+  { href: "#atlas", label: "All places" },
+  { href: "#crafts", label: "Crafts" },
+  { href: "#routes", label: "Routes" },
+  { href: "#tips", label: "Before you go" },
+  { href: "/booking/", label: "Bookings" },
+  { href: "/about/", label: "About" }
+];
+---
+
+<header class="sitebar">
+  <a href="/" class="sitebar-brand" aria-label="KutchOnline home">
+    <img class="logo-light" src="/images/logo/kutchonline-logo.webp" alt="" width="858" height="120" />
+    <img class="logo-dark" src="/images/logo/kutchonline-logo-dark.webp" alt="" width="858" height="120" />
+  </a>
+
+  <nav class="sitebar-nav" aria-label="Site">
+    <ul>
+      {links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}
+    </ul>
+  </nav>
+
+  <button class="theme-switch" id="themeToggle" type="button" aria-label="Switch between light and dark theme">
+    <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+    </svg>
+    <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+    </svg>
+  </button>
+</header>
+
+<script is:inline>
+  (function () {
+    // Share the bar's height so the sticky map and anchor jumps sit below it,
+    // and deepen its shadow once the page has scrolled
+    var bar = document.querySelector(".sitebar");
+    if (bar) {
+      var root = document.documentElement;
+      var measure = function () {
+        root.style.setProperty("--bar-h", bar.offsetHeight + "px");
+      };
+      measure();
+      if ("ResizeObserver" in window) new ResizeObserver(measure).observe(bar);
+      var onScroll = function () {
+        bar.classList.toggle("is-scrolled", window.scrollY > 8);
+      };
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+    }
+
+    var btn = document.getElementById("themeToggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("kutch_theme", next); } catch (e) {}
+    });
+  })();
+</script>

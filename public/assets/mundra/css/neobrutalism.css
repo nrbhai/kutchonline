@@ -32,15 +32,19 @@ html body, html body.has-topbar {
   background-image: radial-gradient(rgba(0, 0, 0, .12) 1.2px, transparent 1.2px) !important;
   background-size: 22px 22px !important;
   color: var(--nb-ink) !important;
-  font-family: 'Space Grotesk', 'Outfit', sans-serif;
+  font-family: var(--font-text);
 }
 
 html body h1, html body h2, html body h3, html body h4 {
-  font-family: 'Space Grotesk', sans-serif !important;
+  font-family: var(--font-heading) !important;
   font-weight: 800 !important;
   letter-spacing: -0.02em !important;
   color: var(--nb-ink) !important;
   text-shadow: none !important;
+}
+
+html body h3, html body h4 {
+  font-family: var(--font-subheading) !important;
 }
 html body ::selection { background: var(--nb-pink); color: var(--nb-ink); }
 

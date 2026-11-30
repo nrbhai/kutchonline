@@ -16,9 +16,13 @@ const { dest, allDestinations } = Astro.props;
 const decodeEntities = (text = "") => text.replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
 
 
-// Map old ../destinations/x.html links to /explore/x/; unwrap links to pages that don't exist here.
+// Map old ../destinations/x.html links to /explore/x/; unwrap links to pages that don't exist here
+// (including places switched off in src/data/disabled-places.js).
 function mapLink(href) {
-  if (/^https?:\/\//.test(href) || href.startsWith("/explore/")) return href;
+  if (/^https?:\/\//.test(href)) return href;
+  // Keep /explore/ links only while that page exists (places can be switched off)
+  const explore = href.match(/^\/explore\/([^/#?]+)/);
+  if (explore) return allDestinations.some(d => d.slug === explore[1]) ? href : null;
   const match = href.match(/destinations\/([^/.]+)(?:\.html)?/);
   if (match && allDestinations.some(d => d.slug === match[1])) return `/explore/${match[1]}/`;
   return null;
@@ -142,7 +146,6 @@ const sections = [
   description={dest.metaDesc}
 >
   <Fragment slot="head">
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
     {heroImg && <link rel="preload" as="image" href={heroImg} fetchpriority="high" />}
   </Fragment>
 
@@ -154,7 +157,7 @@ const sections = [
         <div class="hero-copy">
           <nav class="crumbs" aria-label="Breadcrumb">
             <a href="/">Home</a>
-            <a href="/#hidden">Places</a>
+            <a href="/#atlas">Places</a>
             <span aria-current="page">{name}</span>
           </nav>
 
@@ -166,7 +169,7 @@ const sections = [
             <div class="why-go">
               <span class="why-go-label">Guide coming soon</span>
               <p>We're still writing the full guide to {name}. Until then, browse the hidden places of Kutch.</p>
-              <a href="/#hidden" class="neu-btn neu-btn--primary why-go-cta">See the hidden places</a>
+              <a href="/#atlas" class="neu-btn neu-btn--primary why-go-cta">See the hidden places</a>
             </div>
           )}
 

@@ -68,8 +68,8 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- All site typefaces: /assets/css/fonts.css -->
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous">
 
@@ -158,7 +158,7 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
 
     /* Brand */
     .topbar-brand {
-        font-family: 'Space Grotesk', sans-serif !important;
+        font-family: var(--font-subheading) !important;
         font-weight: 800 !important;
         font-size: 1.25rem !important;
         letter-spacing: -0.04em !important;
@@ -192,7 +192,7 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
         gap: 6px !important;
         padding: 7px 13px !important;
         border-radius: 10px !important;
-        font-family: 'Space Grotesk', sans-serif !important;
+        font-family: var(--font-subheading) !important;
         font-size: 0.82rem !important;
         font-weight: 700 !important;
         color: rgba(255,255,255,0.6) !important;
@@ -219,7 +219,7 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
         padding: 8px 16px !important;
         background: #2563eb !important;
         color: #ffffff !important;
-        font-family: 'Space Grotesk', sans-serif !important;
+        font-family: var(--font-subheading) !important;
         font-size: 0.82rem !important;
         font-weight: 800 !important;
         border-radius: 10px !important;
@@ -297,7 +297,7 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
     }
 
     .bof-brand-link {
-        font-family: 'Space Grotesk', sans-serif;
+        font-family: var(--font-subheading);
         font-weight: 800;
         text-transform: lowercase;
         letter-spacing: -0.03em;
@@ -454,13 +454,13 @@ const canonicalUrl = `https://mundra.kutchonline.com/${canonicalPath}`;
         margin-top: 56px; padding: 30px 24px 22px; background: #ffffff;
         border-top: 1px solid rgba(233,30,140,0.18);
         box-shadow: 0 -12px 30px -18px rgba(233,30,140,0.25);
-        font-family: 'Outfit', sans-serif;
+        font-family: var(--font-text);
     }
     .ft-inner {
         max-width: 1120px; margin: 0 auto; display: flex; align-items: center;
         justify-content: space-between; gap: 18px 32px; flex-wrap: wrap;
     }
-    .ft-brand { font-family: 'Space Grotesk', sans-serif; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.03em; color: #6b1646; text-decoration: none; }
+    .ft-brand { font-family: var(--font-subheading); font-weight: 800; font-size: 1.15rem; letter-spacing: -0.03em; color: #6b1646; text-decoration: none; }
     .ft-brand span { color: #e91e8c; }
     .ft-links, .ft-contact { display: flex; gap: 6px 22px; flex-wrap: wrap; align-items: center; }
     .ft-links a, .ft-contact a { color: #7a3a5e; font-size: 0.9rem; font-weight: 600; text-decoration: none; transition: color .2s; }

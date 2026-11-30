@@ -1,0 +1,36 @@
+---
+// Routes.astro — the ready-made itineraries, all three side by side
+import itineraries from "../../data/itineraries.json";
+---
+
+<section class="band routes" id="routes" aria-labelledby="routes-title">
+  <header class="band-head">
+    <h2 class="band-title" id="routes-title">Three routes from Bhuj</h2>
+    <p class="band-note">Tried itineraries for two, three and five days. Every stop links to its guide. Drive times are approximate; check opening days and the White Rann permit before you go.</p>
+  </header>
+
+  <div class="route-grid">
+    {itineraries.map((it) => (
+      <article class="route">
+        <p class="route-len">{it.length}</p>
+        <h3 class="route-title">{it.title}</h3>
+        <p class="route-summary">{it.summary}</p>
+        <ol class="route-days">
+          {it.days.map((day, i) => (
+            <li class="route-day">
+              <p class="route-day-title"><span class="route-day-no">Day {i + 1}</span> {day.title}</p>
+              <p class="route-stops">
+                {day.slots.map((slot, s) => (
+                  <>
+                    <a href={slot.href}>{slot.place}</a>{s < day.slots.length - 1 ? ", " : ""}
+                  </>
+                ))}
+              </p>
+              <p class="route-stay">Night: {day.stay}</p>
+            </li>
+          ))}
+        </ol>
+      </article>
+    ))}
+  </div>
+</section>

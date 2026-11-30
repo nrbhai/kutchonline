@@ -30,7 +30,8 @@ import FloatingBooking from "../components/common/FloatingBooking.astro";
     <!-- Google Fonts: Outfit and Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cinzel:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+    <!-- All site typefaces: /assets/css/fonts.css -->
+    <link rel="stylesheet" href="/assets/css/fonts.css" />
 
     <title>{title}</title>
     
@@ -54,9 +55,7 @@ import FloatingBooking from "../components/common/FloatingBooking.astro";
     
     <style is:global>
       :root {
-        --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        --font-display: 'Outfit', var(--font-sans);
-        --font-serif: 'Cinzel', serif;
+        /* Typefaces are set in /assets/css/fonts.css */
 
         /* Kutch Theme Colors */
         --kutch-primary: #d97706;      /* Amber 600 */
@@ -86,7 +85,7 @@ import FloatingBooking from "../components/common/FloatingBooking.astro";
       }
 
       body {
-        font-family: var(--font-sans);
+        font-family: var(--font-text);
         background-color: var(--theme-bg, var(--kutch-bg));
         color: #f4f4f5;
         min-height: 100vh;

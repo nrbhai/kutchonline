@@ -609,7 +609,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
 .cat-hero-title-wrap { min-width: 0; }
 
 .cat-hero-h1 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-size: clamp(1.7rem, 5vw, 3.1rem);
   font-weight: 800;
   letter-spacing: -0.02em;
@@ -765,7 +765,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   outline: 1px dashed var(--kb-terracotta);
   outline-offset: 3px;
   color: var(--kb-terracotta);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-weight: 800;
   font-size: 0.72rem;
   text-transform: uppercase;
@@ -777,7 +777,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
 .cat-empty-icon { font-size: 3rem; margin-bottom: 16px; }
 
 .cat-empty-h {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.5rem;
   font-weight: 800;
   color: var(--kb-ink);
@@ -875,7 +875,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   right: -34px;
   background: var(--kb-ink);
   color: var(--kb-sand);
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.68rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -898,7 +898,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   height: 46px;
   border: 2.5px solid var(--kb-ink);
   border-radius: 8px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.2rem;
   font-weight: 800;
   display: flex;
@@ -923,7 +923,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
 }
 
 .pcard-name {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.08rem;
   font-weight: 800;
   color: var(--kb-ink);
@@ -1015,7 +1015,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1rem;
   font-weight: 800;
   color: var(--kb-ink);
@@ -1166,7 +1166,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
 }
 
 .promo-h {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.88rem;
   font-weight: 800;
   color: #fffbf1;
@@ -1205,7 +1205,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
   align-items: baseline;
   gap: 3px;
 }
-.promo-price strong { font-family: 'Space Grotesk', sans-serif; font-size: 1.2rem; font-weight: 800; color: #fffbf1; }
+.promo-price strong { font-family: var(--font-subheading); font-size: 1.2rem; font-weight: 800; color: #fffbf1; }
 .promo-price span { font-size: 0.7rem; color: rgba(255,251,241,0.6); }
 
 .promo-cta {
@@ -1239,7 +1239,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
 }
 
 .info-h {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.1rem;
   font-weight: 800;
   color: var(--kb-ink);
@@ -1745,7 +1745,7 @@ body.page-category .offer-tile {
 body.page-category .offer-tile:hover { transform: translateY(-4px); box-shadow: var(--paper-edge), 0 26px 30px -12px rgba(70,80,105,.38); }
 body.page-category .offer-tile:active { transform: none; }
 body.page-category .offer-tile span {
-  font-family: 'Space Grotesk', sans-serif; font-weight: 800; font-size: 1.35rem; letter-spacing: -.01em;
+  font-family: var(--font-subheading); font-weight: 800; font-size: 1.35rem; letter-spacing: -.01em;
   color: #e91e8c; -webkit-text-fill-color: #e91e8c;
 }
 body.page-category .offer-tile .offer-price { font-size: 1.9rem; }
@@ -1982,7 +1982,7 @@ body.page-category .offer-row:active {
   box-shadow: inset 6px 6px 12px rgba(233,30,140,.18), inset -5px -5px 10px #fff;
 }
 body.page-category .offer-row span {
-  font-family: 'Space Grotesk', sans-serif; font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em;
+  font-family: var(--font-subheading); font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em;
   color: #e91e8c; -webkit-text-fill-color: #e91e8c; text-shadow: 0 2px 0 rgba(255,255,255,.9);
 }
 body.page-category .offer-row .offer-price { font-size: 1.9rem; }

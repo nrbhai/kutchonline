@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import destinations from "../data/destinations.json" with { type: "json" };
 import { gems, gemImages, regions } from "../data/hidden-gems.js";
+import { disabledPlaces } from "../data/disabled-places.js";
 
 // Gem id -> destination slug, where a guide already exists for the same place
 const gemDestination = {
@@ -48,6 +49,15 @@ export const gemSlug = (gem) => gemDestination[gem.id] || slugify(stripParens(ge
 
 export const gemHref = (gem) => `/explore/${gemSlug(gem)}/`;
 
+// Hidden gems that are switched on (see src/data/disabled-places.js)
+export const enabledGems = gems.filter((g) => !disabledPlaces.has(gemSlug(g)));
+
+// True for a link to a switched-off place, in old or new URL form
+const linksToDisabled = (link = "") => {
+  const slug = link.match(/(?:\/explore\/|destinations\/)([^/.#?]+)/)?.[1];
+  return Boolean(slug && disabledPlaces.has(slug));
+};
+
 function folderGallery(folder, name) {
   const dir = path.join(process.cwd(), "public", "images", folder);
   if (!fs.existsSync(dir)) return [];
@@ -67,7 +77,7 @@ function regionNeighbours(gem) {
   const picks = [];
   for (const g of ordered) {
     const slug = gemSlug(g);
-    if (seen.has(slug)) continue;
+    if (seen.has(slug) || disabledPlaces.has(slug)) continue;
     seen.add(slug);
     picks.push({ title: stripParens(g.name), desc: g.category, link: gemHref(g), img: gemImages[g.id]?.[0] });
     if (picks.length === 4) break;
@@ -130,11 +140,15 @@ function enrichDestination(dest) {
   };
 }
 
+// Every place that gets a page, minus the ones switched off in
+// src/data/disabled-places.js. Other guides' "nearby" lists drop them too.
 export function allPlaces() {
   const destinationPages = destinations.map(enrichDestination);
   const taken = new Set(destinationPages.map((d) => d.slug));
   const gemPages = gems.filter((g) => !taken.has(gemSlug(g))).map(gemPlace);
-  return [...destinationPages, ...gemPages];
+  return [...destinationPages, ...gemPages]
+    .filter((p) => !disabledPlaces.has(p.slug))
+    .map((p) => (p.nearby?.some((n) => linksToDisabled(n.link)) ? { ...p, nearby: p.nearby.filter((n) => !linksToDisabled(n.link)) } : p));
 }
 
 const onDisk = (p) => fs.existsSync(path.join(process.cwd(), "public", p));

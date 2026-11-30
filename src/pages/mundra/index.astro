@@ -592,7 +592,7 @@ document.addEventListener('DOMContentLoaded', () => {
   border-right: 1px solid rgba(214,49,111,0.35);
   height: 100%;
   flex-shrink: 0;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.7rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -648,7 +648,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-marquee-link:hover { opacity: 0.75; }
 
 .hp-marquee-name {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.82rem;
   font-weight: 700;
   color: #e2e8f0;
@@ -658,7 +658,7 @@ document.addEventListener('DOMContentLoaded', () => {
   color: rgba(255,255,255,0.2);
 }
 .hp-marquee-cat {
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.75rem;
   font-weight: 600;
   color: #f0a8c7;
@@ -696,7 +696,7 @@ document.addEventListener('DOMContentLoaded', () => {
   background: rgba(214,49,111,0.15);
   border: 1px solid rgba(214,49,111,0.35);
   border-radius: 99px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.78rem;
   font-weight: 700;
   color: #f2b8d1;
@@ -712,11 +712,11 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 
 .hp-headline {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-weight: 800;
   font-size: clamp(2.4rem, 6.5vw, 4.5rem);
   line-height: 1.08;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.005em;
   margin: 0 0 20px;
 }
 .hp-hl-accent { color: #e0568f; }
@@ -724,7 +724,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-hl-dim    { color: rgba(255,255,255,0.45); }
 
 .hp-sub {
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: clamp(1rem, 2.5vw, 1.2rem);
   font-weight: 400;
   color: rgba(255,255,255,0.6);
@@ -775,7 +775,7 @@ document.addEventListener('DOMContentLoaded', () => {
   border: none;
   background: transparent;
   color: #ffffff;
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 1rem;
   font-weight: 500;
   padding: 10px 4px;
@@ -819,7 +819,7 @@ document.addEventListener('DOMContentLoaded', () => {
   background: rgba(255,255,255,0.07);
   border: 1px solid rgba(255,255,255,0.12);
   border-radius: 99px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.8rem;
   font-weight: 700;
   color: rgba(255,255,255,0.75);
@@ -850,7 +850,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-stat { flex: 1; text-align: center; }
 .hp-stat-n {
   display: block;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: clamp(1.4rem, 3.5vw, 2rem);
   font-weight: 800;
   color: #ffffff;
@@ -859,7 +859,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-stat-n sup { font-size: 0.55em; color: #f0a8c7; }
 .hp-stat-l {
   display: block;
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.7rem;
   font-weight: 600;
   color: rgba(255,255,255,0.4);
@@ -881,7 +881,7 @@ document.addEventListener('DOMContentLoaded', () => {
   padding: 15px 32px;
   background: linear-gradient(135deg, #d6316f, #8a1450);
   color: #ffffff;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.95rem;
   font-weight: 800;
   border-radius: 16px;
@@ -911,7 +911,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-section { padding: 72px 24px 40px; max-width: 1280px; margin: 0 auto; }
 .hp-section-head { text-align: center; margin-bottom: 48px; }
 .hp-section-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-weight: 800;
   font-size: clamp(1.6rem, 4vw, 2.4rem);
   color: #3d0c28;
@@ -919,7 +919,7 @@ document.addEventListener('DOMContentLoaded', () => {
   letter-spacing: -0.03em;
 }
 .hp-section-sub {
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 1rem;
   color: #e0568f;
   margin: 0;
@@ -952,7 +952,7 @@ document.addEventListener('DOMContentLoaded', () => {
   border: none;
   background: transparent;
   border-radius: 999px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.88rem;
   font-weight: 700;
   color: #64748b;
@@ -1020,7 +1020,7 @@ document.addEventListener('DOMContentLoaded', () => {
 .hp-cat-card:hover .hp-cat-icon { transform: scale(1.2) rotate(-4deg); }
 .hp-cat-en {
   display: block;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.9rem;
   font-weight: 800;
   color: #3d0c28;
@@ -1028,7 +1028,7 @@ document.addEventListener('DOMContentLoaded', () => {
 }
 .hp-cat-gu {
   display: block;
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.77rem;
   font-weight: 500;
   color: #64748b;
@@ -1110,14 +1110,14 @@ body.search-docked .hp-cats-section { display: none !important; }
   transform: rotate(8deg);
 }
 .hp-trust-card h3 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.1rem;
   font-weight: 700;
   color: #3d0c28;
   margin: 0 0 10px;
 }
 .hp-trust-card p {
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.9rem;
   color: #475569;
   line-height: 1.55;
@@ -1161,7 +1161,7 @@ body.search-docked .hp-cats-section { display: none !important; }
   cursor: pointer;
   text-align: left;
   gap: 16px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1rem;
   font-weight: 700;
   color: #3d0c28;
@@ -1193,7 +1193,7 @@ body.search-docked .hp-cats-section { display: none !important; }
 }
 .hp-faq-body p {
   padding: 0 24px 22px;
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.95rem;
   color: #475569;
   line-height: 1.65;
@@ -1210,7 +1210,7 @@ body.search-docked .hp-cats-section { display: none !important; }
   text-align: center;
 }
 .hp-seo-cloud-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 1.1rem;
   font-weight: 800;
   color: #a3204f;
@@ -1232,7 +1232,7 @@ body.search-docked .hp-cats-section { display: none !important; }
   background: #ffffff;
   border: 1px solid #f6c8dc;
   border-radius: 99px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-subheading);
   font-size: 0.8rem;
   font-weight: 600;
   color: #d6316f;
@@ -1258,14 +1258,14 @@ body.search-docked .hp-cats-section { display: none !important; }
   margin: 0 auto;
 }
 .hp-seo-text h2 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 700;
   color: #a3204f;
   margin: 0 0 12px;
 }
 .hp-seo-text p {
-  font-family: 'Outfit', sans-serif;
+  font-family: var(--font-text);
   font-size: 0.92rem;
   color: #475569;
   line-height: 1.7;

@@ -6,7 +6,7 @@
     line-height: 1;
     font-size: 2.8rem;
     font-weight: 800;
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: var(--font-subheading);
     text-transform: lowercase;
     letter-spacing: -0.03em;
 }
@@ -63,8 +63,7 @@
     --shadow-sm: 0 1px 3px 0 rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
     --shadow-md: 0 4px 12px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.05);
     --shadow-lg: 0 12px 24px -4px rgba(15, 23, 42, 0.12), 0 4px 8px -2px rgba(15, 23, 42, 0.08);
-    --font-main: 'Outfit', sans-serif;
-    --font-tech: 'Space Grotesk', sans-serif;
+    /* Typefaces are set in /assets/css/fonts.css */
 
         /*
             Layout system (desktop-first, full-width sections)
@@ -86,7 +85,7 @@
 }
 
 .provider-name {
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 1.15rem;
     font-weight: 600;
     color: #111827; /* Gray 900 */
@@ -100,7 +99,7 @@
 }
 
 body {
-    font-family: var(--font-main);
+    font-family: var(--font-text);
     background: var(--bg-color);
     color: var(--text-color);
     line-height: 1.5;
@@ -222,7 +221,7 @@ a {
 }
 
 .nav-link {
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-text);
     font-size: 0.875rem;
     font-weight: 600;
     color: #374151;
@@ -425,7 +424,7 @@ header:not(.topbar) {
 
 
 h1 {
-    font-family: var(--font-main);
+    font-family: var(--font-heading);
     font-size: 2.5rem;
     font-weight: 700;
     line-height: 1.2;
@@ -438,7 +437,7 @@ h1.brand-title {
     line-height: 1;
     font-size: 2.8rem;
     font-weight: 800;
-    font-family: var(--font-tech);
+    font-family: var(--font-heading);
     text-transform: lowercase;
     letter-spacing: -0.03em;
 }
@@ -462,7 +461,7 @@ h1 a {
     width: 100%;
     padding: 16px 20px;
     font-size: 1rem;
-    font-family: var(--font-main);
+    font-family: var(--font-text);
     border: 1px solid transparent;
     border-radius: var(--radius-lg) !important;
     background: var(--card-bg);
@@ -543,7 +542,7 @@ h1 a {
     padding: 12px 24px;
     background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
     color: white;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 0.95rem;
     font-weight: 600;
     border-radius: 12px;
@@ -663,7 +662,7 @@ h1 a {
 
 .cat-name-en {
     font-weight: 600;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 0.8rem;
     color: #1e293b;
     white-space: nowrap;
@@ -765,7 +764,7 @@ h1 a {
 }
 
 .provider-name {
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 1.15rem;
     font-weight: 600;
     color: var(--text-color);
@@ -809,7 +808,7 @@ h1 a {
     color: #0f172a;
     font-size: 1.1rem;
     font-weight: 700;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     letter-spacing: 0.05em;
     text-decoration: none;
     display: inline-block;
@@ -938,7 +937,7 @@ h1 a {
     font-weight: 700;
     color: #ffffff;
     display: inline-block;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     letter-spacing: 0.5px;
     text-transform: uppercase;
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
@@ -1560,7 +1559,7 @@ li.provider-card .provider-header {
 }
 
 .price {
-    font-family: 'Outfit', sans-serif;
+    font-family: var(--font-subheading);
     font-size: 2.5rem;
     font-weight: 700;
     color: #1e293b;
@@ -1866,7 +1865,7 @@ li.provider-card .provider-header {
     background: none;
     border: none;
     text-align: left;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 1rem;
     font-weight: 600;
     color: #1e293b;
@@ -2125,7 +2124,7 @@ body:not(.has-topbar) .container > footer {
     display: inline-flex;
     align-items: baseline;
     gap: 2px;
-    font-family: var(--font-tech);
+    font-family: var(--font-subheading);
     font-weight: 800;
     text-transform: lowercase;
     letter-spacing: -0.03em;
@@ -2164,7 +2163,7 @@ body:not(.has-topbar) .container > footer {
 }
 
 .topbar .nav-link {
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-text);
     font-weight: 600;
     letter-spacing: 0;
     font-size: 0.875rem;
@@ -2183,7 +2182,7 @@ body:not(.has-topbar) .container > footer {
     background: #2563eb;
     color: #ffffff;
     font-weight: 700;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 0.875rem;
     box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
     white-space: nowrap;
@@ -2246,7 +2245,7 @@ body:not(.has-topbar) .container > footer {
 
 .home-hero-headline-gu {
     margin-top: 6px;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-heading);
     font-size: 1rem;
     font-weight: 500;
     color: #6b7280;
@@ -2325,7 +2324,7 @@ body:not(.has-topbar) .container > footer {
     background: #ffffff;
     box-shadow: 0 2px 12px rgba(37, 99, 235, 0.08);
     font-size: 1rem;
-    font-family: var(--font-main);
+    font-family: var(--font-text);
     outline: none;
     transition: box-shadow 0.2s ease, border-color 0.2s ease;
     color: #111827;
@@ -2398,7 +2397,7 @@ body:not(.has-topbar) .container > footer {
     min-height: 28px;
     border-radius: 999px;
     font-size: 0.78rem;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-weight: 600;
     color: #1d4ed8;
     cursor: pointer;
@@ -2419,7 +2418,7 @@ body:not(.has-topbar) .container > footer {
 }
 
 .home-search-help-gu {
-    font-family: 'Mukta', sans-serif;
+    font-family: var(--font-text);
 }
 
 .home-hero-aside {
@@ -3101,7 +3100,7 @@ body.page-home .site-footer-inner {
 
 .site-footer-logo {
     font-size: 1.7rem;
-    font-family: var(--font-tech);
+    font-family: var(--font-subheading);
     font-weight: 800;
     text-transform: lowercase;
     letter-spacing: -0.03em;
@@ -3699,7 +3698,7 @@ body.page-home .site-footer-inner {
     box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
     transition: all 0.2s ease;
     text-align: center;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
 }
 
 .hero-cta-button:hover {
@@ -3722,7 +3721,7 @@ body.page-home .site-footer-inner {
     font-size: 0.95rem;
     font-weight: 500;
     opacity: 0.95;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
 }
 
 @media (max-width: 600px) {
@@ -4174,7 +4173,7 @@ body.search-active .home-hero-side {
 }
 
 .category-title {
-    font-family: var(--font-main);
+    font-family: var(--font-heading);
     font-size: clamp(1.35rem, 4vw, 1.75rem);
     font-weight: 800;
     color: #111827;
@@ -4213,7 +4212,7 @@ body.search-active .home-hero-side {
     width: 100%;
     padding: 13px 16px 13px 42px;
     font-size: 1rem;
-    font-family: var(--font-main);
+    font-family: var(--font-text);
     border: 2px solid #e5e7eb;
     border-radius: 12px !important;
     background: #f8fafc;
@@ -4325,7 +4324,7 @@ body.search-active .home-hero-side {
     border-radius: 999px;
     font-size: 0.72rem;
     font-weight: 700;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     letter-spacing: 0.04em;
     text-transform: uppercase;
 }
@@ -4363,7 +4362,7 @@ body.search-active .home-hero-side {
 }
 
 .provider-name {
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-size: 1.05rem;
     font-weight: 700;
     color: #111827;
@@ -4457,7 +4456,7 @@ body.search-active .home-hero-side {
     min-height: 44px;
     border-radius: 10px;
     font-size: 0.875rem;
-    font-family: var(--font-main);
+    font-family: var(--font-subheading);
     font-weight: 700;
     text-align: center;
     text-decoration: none;
@@ -4917,7 +4916,7 @@ body.search-active .home-hero-side {
     margin-top: -2px;
     font-size: 0.905rem;
     color: rgba(255, 255, 255, 0.95);
-    font-family: 'Noto Sans Gujarati', 'Mukta', var(--font-main);
+    font-family: var(--font-text);
 }
 
 .verify-offer-inline .offer-row {
@@ -5017,7 +5016,7 @@ body.search-active .home-hero-side {
     margin-top: -2px;
     font-size: 0.885rem;
     color: rgba(255, 255, 255, 0.95);
-    font-family: 'Noto Sans Gujarati', 'Mukta', var(--font-main);
+    font-family: var(--font-text);
 }
 
 .webpage-offer-after .offer-row {

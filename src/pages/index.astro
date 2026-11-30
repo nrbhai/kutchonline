@@ -1,45 +1,30 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import Header from "../components/home/Header.astro";
-import Hero from "../components/home/Hero.astro";
-import IntroStrip from "../components/home/IntroStrip.astro";
-import HiddenGems from "../components/home/HiddenGems.astro";
-import Popular from "../components/home/Popular.astro";
-import Culture from "../components/home/Culture.astro";
-import Food from "../components/home/Food.astro";
-import Festivals from "../components/home/Festivals.astro";
-import Tips from "../components/home/Tips.astro";
-import MapSection from "../components/home/MapSection.astro";
-import Itineraries from "../components/home/Itineraries.astro";
-import Footer from "../components/home/Footer.astro";
+import SiteBar from "../components/atlas/SiteBar.astro";
+import Atlas from "../components/atlas/Atlas.astro";
+import Crafts from "../components/atlas/Crafts.astro";
+import Routes from "../components/atlas/Routes.astro";
+import Tips from "../components/atlas/Tips.astro";
+import SiteFooter from "../components/atlas/SiteFooter.astro";
 
-import "../styles/neu-base.css";
-import "../styles/home-neu.css";
+import "../styles/atlas.css";
 ---
 
-<Layout 
-  title="Hidden Kutch Explorer — Offbeat Kutch Travel Guide" 
-  theme="kutch" 
-  description="Discover 40+ hidden gems, offbeat places, and underrated destinations across Kutch. Your ultimate Kutch tourism guide for culture, heritage, and adventure."
+<Layout
+  title="Kutch, place by place — every destination in one guide"
+  theme="kutch"
+  description="Every place in Kutch on one page, from the White Rann and Dholavira to Lakhpat, Mandvi and the craft villages around Bhuj, with a map that follows you as you scroll."
 >
-  <Fragment slot="head">
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&display=swap" rel="stylesheet" />
-    <link rel="preload" as="image" href="/images/dhordo-white-rann/HERO-1400.webp" fetchpriority="high" />
-  </Fragment>
-  <div class="home-page neu-page neu-home">
-    <Header />
-    <Hero />
-    <IntroStrip />
-    <MapSection />
-    <HiddenGems />
-    <Popular />
-    <Culture />
-    <Food />
-    <Festivals />
-    <Tips />
-    <Itineraries />
-    <Footer />
+  <div class="atlas-page">
+    <SiteBar />
+    <main>
+      <Atlas />
+      <Crafts />
+      <Routes />
+      <Tips />
+    </main>
+    <SiteFooter />
   </div>
 </Layout>
 
-<script src="../scripts/home.js"></script>
+<script src="../scripts/atlas.js"></script>

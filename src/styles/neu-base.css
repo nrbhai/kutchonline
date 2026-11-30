@@ -18,8 +18,7 @@
   --indigo: #27407A;
   --card-bg: #ffffff;
 
-  --font-display: 'Rozha One', Georgia, serif;
-  --font-body: 'Hind Vadodara', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* Typefaces are set in /assets/css/fonts.css */
 
   --raise: 9px 9px 18px var(--lo), -9px -9px 18px var(--hi);
   --raise-sm: 5px 5px 10px var(--lo), -5px -5px 10px var(--hi);
@@ -81,7 +80,7 @@
 html body {
   background: var(--salt);
   color: var(--ink);
-  font-family: var(--font-body);
+  font-family: var(--font-text);
 }
 
 .bg-glow-container,
@@ -155,7 +154,7 @@ html body {
 
 .section-title {
   text-shadow: var(--emboss-lg);
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-weight: 400;
   font-size: clamp(2.1rem, 4.2vw, 3.1rem);
   line-height: 1.05;
@@ -183,7 +182,7 @@ html body {
   background: var(--salt);
   box-shadow: var(--raise-sm);
   color: var(--ink);
-  font: 600 1rem/1 var(--font-body);
+  font: 600 1rem/1 var(--font-text);
   text-decoration: none;
   cursor: pointer;
   transition: box-shadow 0.25s var(--ease), color 0.25s var(--ease);
@@ -313,7 +312,7 @@ html body {
 }
 
 .nav-logo-text {
-  font-family: var(--font-display);
+  font-family: var(--font-subheading);
   font-size: 1.45rem;
   letter-spacing: 0.01em;
 }
@@ -465,7 +464,7 @@ html body {
 }
 
 .hero-title {
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-weight: 400;
   font-size: clamp(3rem, 6vw, 5.4rem);
   line-height: 0.95;

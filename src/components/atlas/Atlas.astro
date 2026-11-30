@@ -1,0 +1,182 @@
+---
+// Atlas.astro
+// The homepage's core: every place on the site in one scroll, grouped by area,
+// beside a sticky map of Kutch that zooms to the area you're reading and
+// marks the place in view. Behaviour lives in src/scripts/atlas.js.
+import { atlasAreas, frame } from "../../lib/atlas.js";
+import { outline, project, MAP_W, MAP_H } from "../../data/kutch-outline.js";
+
+const areas = atlasAreas();
+const total = areas.reduce((n, a) => n + a.places.length, 0);
+const pinned = areas.flatMap((a) => a.places.filter((p) => p.x !== null).map((p) => ({ ...p, pin: a.pin })));
+// Opening view: every pin in frame
+const overview = frame(pinned, 90, 1.6);
+
+// Orientation labels drawn on the map (OpenStreetMap positions)
+const towns = [
+  ["Bhuj", 23.2472, 69.6683, "below"],
+  ["Mandvi", 22.8314, 69.3508, "below"],
+  ["Gandhidham", 23.0719, 70.1317, "right"],
+  ["Lakhpat", 23.827, 68.7777, "above"],
+  ["Naliya", 23.2582, 68.8278, "below"],
+  ["Rapar", 23.5723, 70.6444, "right"],
+  ["Dholavira", 23.875, 70.218, "above"]
+].map(([name, lat, lng, side]) => {
+  const [x, y] = project(lat, lng);
+  return { name, side, x: x.toFixed(1), y: y.toFixed(1) };
+});
+
+const waters = [
+  ["Great Rann", 24.2, 69.95],
+  ["Little Rann", 23.55, 71.25],
+  ["Arabian Sea", 22.95, 68.45],
+  ["Gulf of Kutch", 22.74, 69.95]
+].map(([name, lat, lng]) => {
+  const [x, y] = project(lat, lng);
+  return { name, x: x.toFixed(1), y: y.toFixed(1) };
+});
+
+const byName = (list) => [...list].sort((a, b) => a.name.localeCompare(b.name));
+---
+
+<div class="atlas" id="atlas" style={`--W:${MAP_W};--H:${MAP_H}`}>
+  <div class="atlas-text">
+    <header class="atlas-intro">
+      <p class="atlas-gu" lang="gu" aria-hidden="true">કચ્છ</p>
+      <h1 class="atlas-title">Kutch, place by place</h1>
+      <p class="atlas-lead">
+        {total} places across the salt desert, the border villages, the craft towns and the coast.
+        Scroll to travel through them with the map, or jump to one from the list below.
+      </p>
+    </header>
+
+    <nav class="atlas-index" aria-label="Every place on this page">
+      {areas.map((area) => (
+        <div class="idx-area" style={`--area-ink:${area.ink};--area-pin:${area.pin}`}>
+          <a class="idx-area-name" href={`#area-${area.id}`}>
+            {area.name}
+            <span class="idx-count">{area.places.length}</span>
+          </a>
+          <ul class="idx-list">
+            {byName(area.places).map((p) => (
+              <li><a href={`#p-${p.slug}`}>{p.name}</a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </nav>
+
+    {areas.map((area) => (
+      <section
+        class="chapter"
+        id={`area-${area.id}`}
+        data-area={area.id}
+        data-name={area.name}
+        data-z={area.view.z}
+        data-tx={area.view.tx}
+        data-ty={area.view.ty}
+        style={`--area-ink:${area.ink};--area-pin:${area.pin}`}
+        aria-labelledby={`area-${area.id}-title`}
+      >
+        <header class="chapter-head">
+          <h2 class="chapter-title" id={`area-${area.id}-title`}>{area.name}</h2>
+          <p class="chapter-note">{area.note}</p>
+          <p class="chapter-count">{area.places.length} places</p>
+        </header>
+
+        <figure class="chapter-photo">
+          <img src={area.photo} alt={area.photoAlt} loading="lazy" decoding="async" width="1400" height="788" />
+        </figure>
+
+        <ul class="entries">
+          {area.full.map((p) => (
+            <li class="entry" id={`p-${p.slug}`} data-slug={p.slug} data-name={p.name} data-distance={p.distance}>
+              <div class="entry-photo">
+                <img src={p.img} alt={p.alt} loading="lazy" decoding="async" width="480" height="360" />
+              </div>
+              <div class="entry-body">
+                <h3 class="entry-name"><a href={p.href}>{p.name}</a></h3>
+                {(p.kind || p.distance) && (
+                  <p class="entry-meta">
+                    {p.kind && <span>{p.kind}</span>}
+                    {p.distance && <span>{p.distance}</span>}
+                  </p>
+                )}
+                <p class="entry-text">{p.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
+
+        {area.brief.length > 0 && (
+          <div class="also">
+            <h3 class="also-title">Also in this area</h3>
+            <p class="also-note">Shorter guides, still being written.</p>
+            <ul class="also-list">
+              {area.brief.map((p) => (
+                <li class="also-item" id={`p-${p.slug}`} data-slug={p.slug} data-name={p.name} data-distance={p.distance}>
+                  <a href={p.href}>{p.name}</a>
+                  {p.distance && <span>{p.distance}</span>}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </section>
+    ))}
+  </div>
+
+  <aside class="atlas-map" aria-label="Map of Kutch">
+    <div class="map-caption">
+      <p class="map-area" id="mapArea">All of Kutch</p>
+      <p class="map-place" id="mapPlace">{pinned.length} places on the map</p>
+    </div>
+
+    <ul class="map-legend">
+      {areas.map((area) => (
+        <li>
+          <a href={`#area-${area.id}`} data-area={area.id} style={`--c:${area.pin}`}>{area.name}</a>
+        </li>
+      ))}
+    </ul>
+
+    <div class="map-frame">
+      <div
+        class="map-stage"
+        id="mapStage"
+        data-z={overview.z}
+        data-tx={overview.tx}
+        data-ty={overview.ty}
+        style={`--z:${overview.z};--tx:${overview.tx};--ty:${overview.ty}`}
+      >
+        <svg class="map-svg" viewBox={`0 0 ${MAP_W} ${MAP_H}`} aria-hidden="true" focusable="false">
+          <g class="map-zoom">
+            <path class="map-land" d={outline} />
+          </g>
+        </svg>
+
+        {waters.map((w) => (
+          <span class="map-water" style={`--x:${w.x};--y:${w.y}`} aria-hidden="true">{w.name}</span>
+        ))}
+        {towns.map((t) => (
+          <span class="map-town" data-side={t.side} style={`--x:${t.x};--y:${t.y}`} aria-hidden="true">{t.name}</span>
+        ))}
+        {pinned.map((p) => (
+          <a
+            class="pin"
+            href={`#p-${p.slug}`}
+            style={`--x:${p.x};--y:${p.y};--c:${p.pin}`}
+            data-slug={p.slug}
+            data-area={p.area}
+            data-name={p.name}
+            tabindex="-1"
+            aria-hidden="true"
+          ></a>
+        ))}
+        <span class="map-label" id="mapLabel" aria-hidden="true" hidden></span>
+      </div>
+    </div>
+
+    <p class="map-credit">Pins show places with a known position. Map data © OpenStreetMap contributors.</p>
+  </aside>
+</div>

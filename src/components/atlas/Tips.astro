@@ -1,0 +1,28 @@
+---
+// Tips.astro — practical advice before travelling
+const tips = [
+  { title: "Go between October and March", text: "The Rann is dry and reachable, flamingos are here, and the days are mild. Avoid April to June, when it passes 45°C." },
+  { title: "Book permits early", text: "India Bridge, Dholavira and Flamingo City need permits. Apply at least a week before you go." },
+  { title: "Hire a local guide", text: "Many hidden places have no signs or mobile signal. Ask your homestay for a guide who knows the tracks." },
+  { title: "Stay in a homestay", text: "Sleep in a bhunga or an old haveli. Staying with a family is the best way to eat real Kutchi food." },
+  { title: "Carry cash", text: "Villages and remote sites rarely have ATMs or signal. Withdraw in Bhuj and download offline maps first." },
+  { title: "Respect sacred spaces", text: "Dress modestly, remove footwear, cover your head at gurudwaras, and ask before taking photos." },
+  { title: "Buy crafts at the source", text: "Visit Ajrakhpur, Bhujodi and Nirona directly. Prices are fairer and the money goes to the artisan." },
+  { title: "Try the monsoon", text: "July to September turns the Banni grasslands green. Roads are empty and rooms cost less." }
+];
+---
+
+<section class="band tips" id="tips" aria-labelledby="tips-title">
+  <header class="band-head">
+    <h2 class="band-title" id="tips-title">Before you go</h2>
+    <p class="band-note">Practical advice for a smooth, respectful trip through the villages of Kutch.</p>
+  </header>
+  <dl class="tip-list">
+    {tips.map((t) => (
+      <div class="tip">
+        <dt>{t.title}</dt>
+        <dd>{t.text}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

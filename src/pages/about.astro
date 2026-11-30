@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro";
 import Header from "../components/home/Header.astro";
 import Footer from "../components/home/Footer.astro";
 import PlaceCards from "../components/explore/PlaceCards.astro";
-import { gems } from "../data/hidden-gems.js";
+import { enabledGems } from "../lib/places.js";
 import crafts from "../data/crafts.json";
 import itineraries from "../data/itineraries.json";
 import "../styles/neu-base.css";
@@ -13,8 +13,8 @@ import "../styles/explore-neu.css";
 const offerings = [
   {
     title: "Destination guides",
-    desc: `Bhuj, Mandvi, Dholavira, Lakhpat and ${gems.length} hidden places: what to see, where to eat and how to get there.`,
-    href: "/#hidden",
+    desc: `Bhuj, Mandvi, Dholavira, Lakhpat and ${enabledGems.length} hidden places: what to see, where to eat and how to get there.`,
+    href: "/#atlas",
     img: "/images/lakhpat/lakhpat.webp",
     alt: "Fort walls of Lakhpat",
     more: "Browse the places"
@@ -22,7 +22,7 @@ const offerings = [
   {
     title: "Crafts of Kutch",
     desc: `${crafts.length} living crafts, from Ajrakh to Rogan, with how each is made and where to buy from the makers.`,
-    href: "/#culture",
+    href: "/#crafts",
     img: "/images/crafts/ajrakh/ajrakh3.webp",
     alt: "Ajrakh block-printed fabric",
     more: "See the crafts"
@@ -30,7 +30,7 @@ const offerings = [
   {
     title: "Ready-made itineraries",
     desc: `${itineraries.map((it) => it.length).join(", ")} routes from Bhuj, day by day, for travelling on your own.`,
-    href: "/#plan",
+    href: "/#routes",
     img: "/images/dhordo-white-rann/dhordo-main.webp",
     alt: "Decorated camel on the White Rann",
     more: "Pick an itinerary"
@@ -85,7 +85,6 @@ const landscapes = [
   description="KutchOnline is a guide to Kutch written from within the region: destinations, hidden places, crafts, itineraries and local business directories for Bhuj and Mundra."
 >
   <Fragment slot="head">
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Rasa:wght@600;700&display=swap" rel="stylesheet" />
     <link rel="preload" as="image" href="/images/rann/rann-hero.webp" fetchpriority="high" />
   </Fragment>
 

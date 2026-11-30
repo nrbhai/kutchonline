@@ -1,0 +1,20 @@
+---
+// Crafts.astro — the eight craft guides, each a link to its page
+import crafts from "../../data/crafts.json";
+---
+
+<section class="band crafts" id="crafts" aria-labelledby="crafts-title">
+  <header class="band-head">
+    <h2 class="band-title" id="crafts-title">Crafts, and the villages that make them</h2>
+    <p class="band-note">Most of these are still made by hand a short drive from Bhuj. Each guide says where to watch the work and buy from the maker.</p>
+  </header>
+  <ul class="craft-grid">
+    {crafts.map((c) => (
+      <li class="craft">
+        <img src={c.heroImage} alt={c.heroAlt} loading="lazy" decoding="async" width="480" height="480" />
+        <h3 class="craft-name"><a href={`/crafts/${c.slug}/`}>{c.cardTitle}</a></h3>
+        <p class="craft-text">{c.cardText}</p>
+      </li>
+    ))}
+  </ul>
+</section>

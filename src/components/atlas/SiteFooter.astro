@@ -1,0 +1,43 @@
+---
+// SiteFooter.astro — homepage footer
+import { areas } from "../../lib/atlas.js";
+---
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-about">
+      <a href="/" class="sitebar-brand" aria-label="KutchOnline home">
+        <img class="logo-light" src="/images/logo/kutchonline-logo.webp" alt="" width="858" height="120" loading="lazy" />
+        <img class="logo-dark" src="/images/logo/kutchonline-logo-dark.webp" alt="" width="858" height="120" loading="lazy" />
+      </a>
+      <p>An independent guide to the places, people and crafts of Kutch, beyond the tourist trail.</p>
+    </div>
+
+    <div>
+      <h2 class="footer-head">Areas</h2>
+      <ul class="footer-links">
+        {areas.map((a) => <li><a href={`#area-${a.id}`}>{a.name}</a></li>)}
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="footer-head">Plan a trip</h2>
+      <ul class="footer-links">
+        <li><a href="#routes">Three routes from Bhuj</a></li>
+        <li><a href="#tips">Before you go</a></li>
+        <li><a href="#crafts">Craft villages</a></li>
+        <li><a href="/booking/">Bookings</a></li>
+        <li><a href="/about/">About us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-base">
+    <p>© {new Date().getFullYear()} KutchOnline Explorer. Redesigned with ❤️ for Kutch by Niraj.</p>
+    <p>
+      Website developers: <a href="tel:9512234395">Hari Tech Solutions</a>, phone <a href="tel:9512234395">95122 34395</a>,
+      <a href="https://wa.me/919512234395" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </p>
+    <p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></p>
+  </div>
+</footer>
