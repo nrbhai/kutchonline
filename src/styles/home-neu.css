@@ -3,7 +3,7 @@
    Builds on neu-base.css (tokens, header, hero, footer).
    ========================================================================== */
 
-/* Card and item headings share the hero headline's emboss, scaled down */
+/* Card and item headings: clean typography */
 .intro-card-title,
 .gem-title,
 .pop-title,
@@ -12,11 +12,11 @@
 .fest-title,
 .tip-title,
 .itin-day h3 {
-  text-shadow: var(--emboss-xs);
+  text-shadow: none;
 }
 
 .pop-card:first-child .pop-title {
-  text-shadow: var(--emboss-md);
+  text-shadow: none;
 }
 
 /* --------------------------------------------------------------------------
@@ -794,7 +794,7 @@ a.gem-card:active {
 
 .itin-tab[aria-selected="true"] .itin-tab-len {
   color: var(--brand);
-  text-shadow: var(--emboss-md);
+  text-shadow: none;
 }
 
 .itin-tab-title {

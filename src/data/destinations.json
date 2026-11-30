@@ -117,7 +117,7 @@
     "metaDesc": "Overview content unavailable.",
     "metaKeywords": "Adipur, Adipur Kutch, visit Adipur, things to do Adipur, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Adipur — City of Memories",
-    "heroImage": "/assets/images/adipur/adipur1.webp",
+    "heroImage": "/images/adipur/adipur2.webp",
     "leadText": "Overview content unavailable.",
     "whoShouldVisit": [
       "Information unavailable"
@@ -138,20 +138,12 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=adipur%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/adipur/adipur1.webp",
-        "alt": "Landmark of Adipur in Kutch Gujarat"
+        "src": "/images/adipur/adipur2.webp",
+        "alt": "Adipur city view and Sindhi cultural center"
       },
       {
-        "src": "/assets/images/adipur/adipur2.webp",
-        "alt": "Town View in Kutch Gujarat"
-      },
-      {
-        "src": "/assets/images/adipur/adipur3.webp",
-        "alt": "Educational Institute in Kutch Gujarat"
-      },
-      {
-        "src": "/assets/images/adipur/adipur4.webp",
-        "alt": "Historical Site in Kutch Gujarat"
+        "src": "/images/adipur/adipur4.webp",
+        "alt": "Township of Adipur Gandhidham"
       }
     ],
     "nearby": [
@@ -317,20 +309,16 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=asar%20mata%20beach%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/mandvi/mandvi1.webp",
-        "alt": "Asar Mata Temple in Kutch Gujarat"
+        "src": "/images/mandvi/beach1.webp",
+        "alt": "Secluded beach near Asar Mata"
       },
       {
-        "src": "/assets/images/mandvi/mandvi2.webp",
-        "alt": "Secluded Beach in Kutch Gujarat"
+        "src": "/images/mandvi/beach3.webp",
+        "alt": "Coastal view and peaceful shores"
       },
       {
-        "src": "/assets/images/mandvi/mandvi1.webp",
-        "alt": "Coastal Landscape in Kutch Gujarat"
-      },
-      {
-        "src": "/assets/images/mandvi/mandvi2.webp",
-        "alt": "Pristine Shores in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi1.webp",
+        "alt": "Arabian sea coastal waters"
       }
     ],
     "nearby": []
@@ -341,7 +329,7 @@
     "metaDesc": "Bhadreshwar, anciently known as Bhadravati, is a site of immense historical and\n                    spiritual significance. Home to the Vasai Jain Tirth, one of the oldest Jain temples in India, its\n                    origins are believed to date back to 516 BCE. The temple complex, a masterpiece of Sekhari\n                    architecture, has withstood the test of time and nature, having been renovated numerous times—most\n                    notably by the philanthropist Jagdusha in the 13th century and completely rebuilt after the\n                    devastating 2001 earthquake. It stands today as a shining beacon of resilience and faith in white\n                    marble.",
     "metaKeywords": "Bhadreshwar, Bhadreshwar Kutch, visit Bhadreshwar, things to do Bhadreshwar, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Bhadreshwar Jain Temple — Explore the Unseen",
-    "heroImage": "/assets/images/bhadreshwar/bhadreshwar1.webp",
+    "heroImage": "/images/bhadreshwar/bhadreshwar1.webp",
     "leadText": "Bhadreshwar, anciently known as Bhadravati, is a site of immense historical and\n                    spiritual significance. Home to the Vasai Jain Tirth, one of the oldest Jain temples in India, its\n                    origins are believed to date back to 516 BCE. The temple complex, a masterpiece of Sekhari\n                    architecture, has withstood the test of time and nature, having been renovated numerous times—most\n                    notably by the philanthropist Jagdusha in the 13th century and completely rebuilt after the\n                    devastating 2001 earthquake. It stands today as a shining beacon of resilience and faith in white\n                    marble.",
     "whoShouldVisit": [
       "<strong>Spiritual Seekers:</strong> A major pilgrimage site for Jains, offering deep\n                            serenity.",
@@ -389,12 +377,12 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=bhadreshwar%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/bhadreshwar/bhadreshwar1.png",
-        "alt": "Main Temple Structure in Kutch Gujarat"
+        "src": "/images/bhadreshwar/bhadreshwar1.webp",
+        "alt": "Bhadreshwar Vasai Jain Temple marble carvings"
       },
       {
-        "src": "/assets/images/bhadreshwar/bhadreshwar2.webp",
-        "alt": "Temple Architecture Details in Kutch Gujarat"
+        "src": "/images/bhadreshwar/bhadreshwar2.webp",
+        "alt": "Ancient temple pillars and architecture at Bhadreshwar"
       }
     ],
     "nearby": [
@@ -411,7 +399,7 @@
     "metaDesc": "Discover Bhuj, city in central Kutch. Complete guide with attractions, things to do, accommodation, and travel tips for visiting Bhuj.",
     "metaKeywords": "Bhuj, Bhuj city, Bhuj tourism, Bhuj attractions, Aina Mahal, Prag Mahal, Bhuj fort, capital of Kutch, Bhuj hotels, visit Bhuj, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Bhuj — The Cultural Heart of Kutch",
-    "heroImage": "/images/bhuj/bhuj-hero.webp",
+    "heroImage": "/images/bhuj/bhuj-aerial.webp",
     "leadText": "Bhuj is the cultural and logistical heart of Kutch, serving as the perfect base for exploring the region. Blending 500 years of royal history with modern resilience, this city is a living museum of palaces, bazaars, and narrow winding streets. From here, you can launch expeditions to the White Rann, the northern craft villages, and the southern beaches. A typical visit requires 2 days to fully appreciate its museums, palaces, and the nearby artisan hubs of Bhujodi and <a href=\"../crafts/ajrakh.html\">Ajrakhpur</a>.",
     "whoShouldVisit": [
       "<strong>History Buffs</strong>: Explore the Aina Mahal and Prag Mahal to see Kutch's royal legacy.",
@@ -509,52 +497,24 @@
     "mapIframe": "https://www.google.com/maps?q=Bhuj,+Gujarat&output=embed",
     "gallery": [
       {
-        "src": "/images/bhuj/bhuj-hero.webp",
-        "alt": "Prag Mahal and its clock tower"
+        "src": "/images/bhuj/bhuj-aerial.webp",
+        "alt": "Aerial view of Bhuj city"
       },
       {
-        "src": "/images/bhuj/heritage.webp",
-        "alt": "Royal chhatris beside a lake in Bhuj"
+        "src": "/images/bhuj/pragmahal.webp",
+        "alt": "Prag Mahal Palace in Bhuj"
       },
       {
-        "src": "/images/bhuj/history.webp",
-        "alt": "Sandstone cenotaphs at Chattardi"
+        "src": "/images/bhuj/bhuj0.webp",
+        "alt": "Historic streets and bazaars of Bhuj"
       },
       {
-        "src": "/images/bhuj/kutch museum3.webp",
-        "alt": "Kutch Museum building"
+        "src": "/images/bhuj/bhuj1.webp",
+        "alt": "Hamirsar Lake in Bhuj"
       },
       {
-        "src": "/images/bhuj/swaminarayan.webp",
-        "alt": "Swaminarayan Temple, Bhuj"
-      },
-      {
-        "src": "/images/bhuj/hamirsar2.webp",
-        "alt": "Hamirsar Lake"
-      },
-      {
-        "src": "/images/bhuj/bhuj16.webp",
-        "alt": "Sunset over Hamirsar Lake"
-      },
-      {
-        "src": "/images/bhuj/localbazar1.webp",
-        "alt": "Textile shops in an old Bhuj bazaar"
-      },
-      {
-        "src": "/images/bhuj/smrtivan.webp",
-        "alt": "Inside the Smritivan earthquake memorial"
-      },
-      {
-        "src": "/images/bhuj/trimandir.webp",
-        "alt": "Trimandir temple"
-      },
-      {
-        "src": "/images/bhuj/bhujodi.webp",
-        "alt": "Weaving and handicraft shop at Bhujodi"
-      },
-      {
-        "src": "/images/bhuj/bhuj25.webp",
-        "alt": "Bhujiyo Fort walls on Bhujia Hill"
+        "src": "/images/bhuj/bhuj3.webp",
+        "alt": "Bhuj heritage architecture"
       }
     ],
     "nearby": [
@@ -656,7 +616,7 @@
     "metaDesc": "Just 8 kilometers from the city of Bhuj lies Bhujodi, a living testament to Kutch's rich textile heritage. Home to the skilled Vankar (weaver) community, this 500-year-old village is the epicenter of textile art in the region. Here, the hum of looms fills the air as artisans weave magic into shawls, stoles, and woolen blankets using traditional techniques passed down through generations. A visit to Bhujodi is not just about shopping; it's an immersive experience into the heart of Kutchi culture, where every thread tells a story of craftsmanship and tradition.",
     "metaKeywords": "Bhujodi, Bhujodi Kutch, visit Bhujodi, things to do Bhujodi, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Bhujodi - The Weavers' Village",
-    "heroImage": "/assets/images/bhuj/bhujodi.webp",
+    "heroImage": "/images/bhuj/bhujodi.webp",
     "leadText": "Just 8 kilometers from the city of Bhuj lies Bhujodi, a living testament to Kutch's rich textile heritage. Home to the skilled Vankar (weaver) community, this 500-year-old village is the epicenter of textile art in the region. Here, the hum of looms fills the air as artisans weave magic into shawls, stoles, and woolen blankets using traditional techniques passed down through generations. A visit to Bhujodi is not just about shopping; it's an immersive experience into the heart of Kutchi culture, where every thread tells a story of craftsmanship and tradition.",
     "whoShouldVisit": [],
     "howToReach": [],
@@ -684,7 +644,16 @@
     "whenToVisit": "The best time to visit Bhujodi is during the winter months, from October to March, when the weather is pleasant for walking around the village. This coincides with the Rann Utsav season, making it a perfect addition to your Kutch itinerary.",
     "itinerary": "",
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=bhujodi%2C%20Kutch%2C%20Gujarat",
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/bhuj/bhujodi.webp",
+        "alt": "Bhujodi artisan craft village"
+      },
+      {
+        "src": "/images/crafts/weaving/weaving-hero.webp",
+        "alt": "Traditional Kutchi weaving on handlooms in Bhujodi"
+      }
+    ],
     "nearby": []
   },
   {
@@ -733,7 +702,7 @@
     "metaDesc": "",
     "metaKeywords": "Chhari Dhandh   Nakhatrana, Chhari Dhandh   Nakhatrana Kutch, visit Chhari Dhandh   Nakhatrana, things to do Chhari Dhandh   Nakhatrana, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Chhari Dhandh   Nakhatrana - Tourist Attraction | Kutch Kutch | MyKutch.org",
-    "heroImage": "/assets/images/hero.webp",
+    "heroImage": "/images/chhari-dhand/Chhari-Dhand1.webp",
     "leadText": "",
     "whoShouldVisit": [],
     "howToReach": [],
@@ -744,35 +713,32 @@
     "whenToVisit": "",
     "itinerary": "",
     "mapIframe": "",
-    "gallery": [],
-    "nearby": []
-  },
-  {
-    "slug": "destination-slug",
-    "metaTitle": "Destination Title — Subtitle | Kutch Travel",
-    "metaDesc": "Explore this beautiful destination in Kutch.",
-    "metaKeywords": "Kutch destinations, Kutch tourist places, places to visit in Kutch, Kutch attractions, Kutch sightseeing, Kutch travel destinations, Gujarat tourism, Kutch tour packages",
-    "heroTitle": "Destination",
-    "heroImage": "/assets/images/destination-slug/main.webp",
-    "leadText": "Explore this beautiful destination in Kutch.",
-    "whoShouldVisit": [
-      "Information coming soon..."
+    "gallery": [
+      {
+        "src": "/images/chhari-dhand/Chhari-Dhand1.webp",
+        "alt": "Chhari Dhand wetland reserve"
+      },
+      {
+        "src": "/images/chhari-dhand/chhari.webp",
+        "alt": "Migratory birds at Chhari Dhand"
+      },
+      {
+        "src": "/images/chhari-dhand/chhari1.webp",
+        "alt": "Chhari Dhand bird sanctuary waters"
+      },
+      {
+        "src": "/images/chhari-dhand/chhari2.webp",
+        "alt": "Common cranes and flamingos at Chhari Dhand"
+      },
+      {
+        "src": "/images/chhari-dhand/chhari3.webp",
+        "alt": "Scenic grasslands of Chhari Dhand"
+      },
+      {
+        "src": "/images/chhari-dhand/charri5.webp",
+        "alt": "Sunset over Chhari Dhand wetland"
+      }
     ],
-    "howToReach": [
-      "Check local transport options."
-    ],
-    "landmarks": [],
-    "tips": [],
-    "shopping": [
-      "Local markets available."
-    ],
-    "eats": [
-      "Local food options available."
-    ],
-    "whenToVisit": "Best time to visit is winter (Oct-Feb).",
-    "itinerary": "<!-- Itinerary coming soon -->",
-    "mapIframe": "",
-    "gallery": [],
     "nearby": []
   },
   {
@@ -987,7 +953,7 @@
     "metaDesc": "",
     "metaKeywords": "Dhosa Mahadev, Dhosa Mahadev Kutch, visit Dhosa Mahadev, things to do Dhosa Mahadev, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Dhosa Mahadev - Tourist Attraction | Kutch Kutch | MyKutch.org",
-    "heroImage": "/assets/images/hero.webp",
+    "heroImage": "/images/gallery/dhosard1.webp",
     "leadText": "",
     "whoShouldVisit": [],
     "howToReach": [],
@@ -998,7 +964,16 @@
     "whenToVisit": "",
     "itinerary": "",
     "mapIframe": "",
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/gallery/dhosard1.webp",
+        "alt": "Dhosa Mahadev temple road"
+      },
+      {
+        "src": "/images/gallery/dhosard2.webp",
+        "alt": "Scenic nature around Dhosa Mahadev"
+      }
+    ],
     "nearby": []
   },
   {
@@ -1304,7 +1279,7 @@
     "metaDesc": "The Haji Pir Dargah is a revered shrine on the edge of the India-Pakistan border, dedicated to the\n                    soldier-saint Ali Akbar. Known as 'Zinda Pir' (Living Saint), he is worshipped by both Hindus and\n                    Muslims, standing as a powerful symbol of communal harmony in Kutch. Legend says he died while\n                    saving cows from bandits, making him a martyr for a noble cause. The drive here takes you through\n                    the stark, beautiful landscapes of the Banni grasslands.",
     "metaKeywords": "Haji Pir, Haji Pir Kutch, visit Haji Pir, things to do Haji Pir, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Haji Pir Dargah — Explore the Unseen",
-    "heroImage": "/assets/images/haji-pir/hajipir1.webp",
+    "heroImage": "/images/haji-pir/hajipir1.webp",
     "leadText": "The Haji Pir Dargah is a revered shrine on the edge of the India-Pakistan border, dedicated to the\n                    soldier-saint Ali Akbar. Known as 'Zinda Pir' (Living Saint), he is worshipped by both Hindus and\n                    Muslims, standing as a powerful symbol of communal harmony in Kutch. Legend says he died while\n                    saving cows from bandits, making him a martyr for a noble cause. The drive here takes you through\n                    the stark, beautiful landscapes of the Banni grasslands.",
     "whoShouldVisit": [
       "<strong>Spiritual Seekers</strong>: A place of deep faith and peace.",
@@ -1318,22 +1293,22 @@
     ],
     "landmarks": [
       {
-        "img": "/assets/images/haji-pir/haji-pir1.webp",
+        "img": "/images/haji-pir/hajipir1.webp",
         "title": "Offer Chadar",
         "desc": "It is customary to offer a 'Chadar' (holy cloth) at the shrine."
       },
       {
-        "img": "/assets/images/haji-pir/haji-pir1.webp",
+        "img": "/images/haji-pir/hajipir1.webp",
         "title": "Tie a Thread",
         "desc": "Devotees tie red or orange threads on the Jaali (lattice) windows\n                                to make a wish (Mannat)."
       },
       {
-        "img": "/assets/images/haji-pir/haji-pir1.webp",
+        "img": "/images/haji-pir/hajipir1.webp",
         "title": "Explore the Desert",
         "desc": "The surrounding area is vast and silent, offering a meditative\n                                atmosphere."
       },
       {
-        "img": "/assets/images/haji-pir/haji-pir1.webp",
+        "img": "/images/haji-pir/hajipir1.webp",
         "title": "Annual Fair (Urs)",
         "desc": "If visiting in April, witness the massive fair where people walk\n                                on fire (Karad)."
       }
@@ -1355,12 +1330,16 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=haji%20pir%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/haji-pir/hajipir1.webp",
-        "alt": "Entrance to Haji Pir Dargah in Kutch Gujarat"
+        "src": "/images/haji-pir/hajipir1.webp",
+        "alt": "Haji Pir Dargah shrine in Kutch"
       },
       {
-        "src": "/assets/images/haji-pir/hajipir2.webp",
-        "alt": "Devotees at the shrine in Kutch Gujarat"
+        "src": "/images/haji-pir/hajipir2.webp",
+        "alt": "Courtyard of Haji Pir during pilgrimage"
+      },
+      {
+        "src": "/images/haji-pir/hajipir3.webp",
+        "alt": "Salt flats landscape near Haji Pir"
       }
     ],
     "nearby": [
@@ -1719,7 +1698,7 @@
     "metaDesc": "Rising 462 meters above the salt-white plains, Kalo Dungar (Black Hill) is the highest point in\n                    Kutch. It offers the only place where you can see the panoramic view of the Great Rann of Kutch. It\n                    is also famous for the 400-year-old Dattatreya Temple where priests feed wild jackals every\n                    evening—a phenomenon where these shy animals respond to the beating of a plate. The hill is a border\n                    area, and from the top, you are looking towards the edge of India.",
     "metaKeywords": "Kalo Dungar, Kalo Dungar Kutch, visit Kalo Dungar, things to do Kalo Dungar, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Kalo Dungar — Highest Peak in Kutch",
-    "heroImage": "/assets/images/kalo-dungar/kalo-dungar1.webp",
+    "heroImage": "/images/kalo-dungar/overview.webp",
     "leadText": "Rising 462 meters above the salt-white plains, Kalo Dungar (Black Hill) is the highest point in\n                    Kutch. It offers the only place where you can see the panoramic view of the Great Rann of Kutch. It\n                    is also famous for the 400-year-old Dattatreya Temple where priests feed wild jackals every\n                    evening—a phenomenon where these shy animals respond to the beating of a plate. The hill is a border\n                    area, and from the top, you are looking towards the edge of India.",
     "whoShouldVisit": [
       "<strong>Landscape Photographers</strong>: For the best panoramic shots of the White Rann.",
@@ -1774,28 +1753,28 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=kalo%20dungar%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar1.webp",
-        "alt": "Dattatreya Temple at the summit in Kutch Gujarat"
+        "src": "/images/kalo-dungar/overview.webp",
+        "alt": "Panoramic view from Kalo Dungar Black Hill"
       },
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar2.webp",
-        "alt": "White Rann of Kutch salt desert during Rann Utsav festival"
+        "src": "/images/kalo-dungar/a-view-of-the-great-rann.webp",
+        "alt": "View of the Great Rann of Kutch from Kalo Dungar"
       },
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar3.webp",
-        "alt": "Sunset colors over the salt flats in Kutch Gujarat"
+        "src": "/images/kalo-dungar/kalo-dungar1.webp",
+        "alt": "Dattatreya Temple atop Kalo Dungar"
       },
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar4.webp",
-        "alt": "The Magnetic Hill road illusion in Kutch Gujarat"
+        "src": "/images/kalo-dungar/kalo-dungar2.webp",
+        "alt": "Sunset over the salt desert from Kalo Dungar"
       },
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar5.webp",
-        "alt": "Traditional temple architecture and local ritual in Kutch Gujarat"
+        "src": "/images/kalo-dungar/kalo-dungar4.webp",
+        "alt": "Rugged ridges of Black Hill Kutch"
       },
       {
-        "src": "/assets/images/kalo-dungar/kalo-dungar6.webp",
-        "alt": "Jackal feeding: a unique local tradition in Kutch Gujarat"
+        "src": "/images/kalo-dungar/sunset.webp",
+        "alt": "Golden sunset hues at Kalo Dungar"
       }
     ],
     "nearby": [
@@ -1946,20 +1925,20 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=kashi%20vishwanath%20beach%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/mandvi/mandvi1.webp",
-        "alt": "Kashi Vishwanath Temple in Kutch Gujarat"
+        "src": "/images/mandvi/kashivishwanath beach1.webp",
+        "alt": "Kashi Vishwanath Temple and Beach Mandvi"
       },
       {
-        "src": "/assets/images/mandvi/mandvi2.webp",
-        "alt": "Beach View in Kutch Gujarat"
+        "src": "/images/mandvi/kashivishwanath beach3.webp",
+        "alt": "Serene coastal waters at Kashi Vishwanath Beach"
       },
       {
-        "src": "/assets/images/mandvi/mandvi1.webp",
-        "alt": "Coastal Landscape in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi1.webp",
+        "alt": "Mandvi shoreline"
       },
       {
-        "src": "/assets/images/mandvi/mandvi2.webp",
-        "alt": "Peaceful Shores in Kutch Gujarat"
+        "src": "/images/mandvi/beach1.webp",
+        "alt": "Peaceful sandy shore at Mandvi"
       }
     ],
     "nearby": []
@@ -2075,7 +2054,7 @@
     "metaDesc": "Lakhpat is a historic town in Kachchh district, Gujarat, located near the mouth of Kori Creek and enclosed by about 7 km of old fort walls. Named after Rao Lakha, it once functioned as an important trade link between Gujarat and Sindh and was known for maritime activity and agricultural revenue. In the early 19th century, Lakhpat was far more prosperous than it is today, with a much larger population and active port economy.<br/><br/>Its decline is closely tied to the 1819 earthquake and the formation of the Allah Bund, which altered regional water flow and weakened its port role. Over time, trade reduced and the settlement became sparsely populated, leaving behind a fortified townscape of ruins, shrines, and historic architecture. Today, Lakhpat is known for its fort walls, the tomb of Pir Ghaus Muhammad, Gurudwara Guru Nanak Darbar, and its unique position near the India-Pakistan border zone.",
     "metaKeywords": "Lakhpat, port town, historical fort, Kutch heritage, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Lakhpat — Ghost Town of the Indus",
-    "heroImage": "/assets/images/lakhpat/lakhpat1.webp",
+    "heroImage": "/images/lakhpat/overview.webp",
     "leadText": "Lakhpat is a historic town in Kachchh district, Gujarat, located near the mouth of Kori Creek and enclosed by about 7 km of old fort walls. Named after Rao Lakha, it once functioned as an important trade link between Gujarat and Sindh and was known for maritime activity and agricultural revenue. In the early 19th century, Lakhpat was far more prosperous than it is today, with a much larger population and active port economy.<br/><br/>Its decline is closely tied to the 1819 earthquake and the formation of the Allah Bund, which altered regional water flow and weakened its port role. Over time, trade reduced and the settlement became sparsely populated, leaving behind a fortified townscape of ruins, shrines, and historic architecture. Today, Lakhpat is known for its fort walls, the tomb of Pir Ghaus Muhammad, Gurudwara Guru Nanak Darbar, and its unique position near the India-Pakistan border zone.",
     "whoShouldVisit": [
       "Information unavailable",
@@ -2109,7 +2088,7 @@
         "desc": "A peaceful Sikh site associated with Guru Nanak's travels, offering calm space and community warmth."
       },
       {
-        "img": "/assets/images/lakhpat/lakhpat6.webp",
+        "img": "/images/lakhpat/lakhpat1.webp",
         "title": "Kori Creek Sunset Views",
         "desc": "End your visit at golden hour when creek haze, birds, and old walls create unforgettable frames."
       }
@@ -2158,28 +2137,28 @@
     "mapIframe": "https://www.google.com/maps?output=embed&amp;saddr=Bhuj,%20Gujarat&amp;daddr=Lakhpat,%20Kutch,%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/lakhpat/lakhpat1.webp",
-        "alt": "Lakhpat Fort Walls in Kutch Gujarat"
+        "src": "/images/lakhpat/overview.webp",
+        "alt": "Massive fort battlements of Lakhpat"
       },
       {
-        "src": "/assets/images/lakhpat/lakhpat2.webp",
-        "alt": "Kori Creek Views in Kutch Gujarat"
+        "src": "/images/lakhpat/lakhpat1.webp",
+        "alt": "Lakhpat Gurdwara Sahib historic complex"
       },
       {
-        "src": "/assets/images/lakhpat/lakhpat3.webp",
-        "alt": "Ancient Fort Gates in Kutch Gujarat"
+        "src": "/images/lakhpat/lakhpat3.webp",
+        "alt": "Lakhpat fort walls overlooking Kori Creek"
       },
       {
-        "src": "/assets/images/lakhpat/lakhpat4.webp",
-        "alt": "Gurudwara Sahib in Kutch Gujarat"
+        "src": "/images/lakhpat/lakhpat4.webp",
+        "alt": "Historic tomb and ruins of Lakhpat"
       },
       {
-        "src": "/assets/images/lakhpat/lakhpat5.webp",
-        "alt": "Fort Architecture in Kutch Gujarat"
+        "src": "/images/lakhpat/lakhpat5.webp",
+        "alt": "Ghost town architecture of Lakhpat Fort"
       },
       {
-        "src": "/assets/images/lakhpat/lakhpat6.webp",
-        "alt": "Sunset over Kori Creek in Kutch Gujarat"
+        "src": "/images/lakhpat/attractions.webp",
+        "alt": "Lakhpat heritage sights"
       }
     ],
     "nearby": [
@@ -2314,80 +2293,76 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=mandvi%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/mandvi/mandvi1.webp",
-        "alt": "Vijay Vilas Palace in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi1.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/beach.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi5.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/beach1.webp",
-        "alt": "Wind Farm Beach in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi6.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/vijayvilas.webp",
-        "alt": "Vijay Vilas Palace in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi7.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/shipbuilding.webp",
-        "alt": "Traditional wooden shipbuilding yard in Mandvi, Kutch heritage craft"
+        "src": "/images/mandvi/mandvi11.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/72-jinalaya-jain-temple.webp",
-        "alt": "72 Jinalaya in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi13.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/shyamji.webp",
-        "alt": "Shyamji Krishna Varma Memorial in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi14.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi15.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi3.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi16.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi7.webp",
-        "alt": "Coastal Vibes in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi17.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi8.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi19.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi9.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi20.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi10.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi21.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi11.webp",
-        "alt": "Local Life in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi22.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi13.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi24.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi14.webp",
-        "alt": "Mandvi beach and Vijay Vilas Palace on Arabian Sea coast in Kutch Gujarat"
+        "src": "/images/mandvi/mandvi25.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/mandvi pvt beach.webp",
-        "alt": "Private Beach in Kutch Gujarat"
+        "src": "/images/mandvi/beach1.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       },
       {
-        "src": "/assets/images/mandvi/kashivishwanath beach1.webp",
-        "alt": "Kashi Vishwanath Beach in Kutch Gujarat"
-      },
-      {
-        "src": "/assets/images/mandvi/kashivishwanath beach3.webp",
-        "alt": "Beach Views in Kutch Gujarat"
+        "src": "/images/mandvi/beach3.webp",
+        "alt": "Mandvi beach and heritage coastal view"
       }
     ],
     "nearby": [
@@ -2636,7 +2611,7 @@
     "metaDesc": "",
     "metaKeywords": "Nanamo Hill   Roha, Nanamo Hill   Roha Kutch, visit Nanamo Hill   Roha, things to do Nanamo Hill   Roha, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Nanamo Hill   Roha - Tourist Attraction | Kutch Kutch | MyKutch.org",
-    "heroImage": "/assets/images/hero.webp",
+    "heroImage": "/images/roha/roha-main.webp",
     "leadText": "",
     "whoShouldVisit": [],
     "howToReach": [],
@@ -2647,7 +2622,24 @@
     "whenToVisit": "",
     "itinerary": "",
     "mapIframe": "",
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/roha/roha-main.webp",
+        "alt": "Roha Hill Fort ruins"
+      },
+      {
+        "src": "/images/roha/road-to-roha.webp",
+        "alt": "Scenic road to Roha Fort"
+      },
+      {
+        "src": "/images/roha/roha2.webp",
+        "alt": "Roha Fort ancient battlements"
+      },
+      {
+        "src": "/images/roha/roha3.webp",
+        "alt": "Historic stone structures atop Roha Hill"
+      }
+    ],
     "nearby": []
   },
   {
@@ -2656,7 +2648,7 @@
     "metaDesc": "Narayan Sarovar and Koteshwar are twin spiritual destinations located on the westernmost tip of\n                    India, where the desert meets the Arabian Sea. Narayan Sarovar is one of the five holiest lakes in\n                    Hinduism, while Koteshwar features a stunning Shiva temple perched on a high cliff overlooking the\n                    ocean. The journey here is as mystical as the destination, passing through vast barren landscapes to\n                    reach this sanctuary of peace.",
     "metaKeywords": "Narayan Sarovar, pilgrimage site, holy lake, Koteshwar temple, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Narayan Sarovar &amp; Koteshwar — Explore the Unseen",
-    "heroImage": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
+    "heroImage": "/images/narayan-sarovar-koteshwar/narayan-sarovar.webp",
     "leadText": "Narayan Sarovar and Koteshwar are twin spiritual destinations located on the westernmost tip of\n                    India, where the desert meets the Arabian Sea. Narayan Sarovar is one of the five holiest lakes in\n                    Hinduism, while Koteshwar features a stunning Shiva temple perched on a high cliff overlooking the\n                    ocean. The journey here is as mystical as the destination, passing through vast barren landscapes to\n                    reach this sanctuary of peace.",
     "whoShouldVisit": [
       "<strong>Pilgrims</strong>: A major Hindu pilgrimage site (Panch Sarovar).",
@@ -2672,22 +2664,22 @@
     ],
     "landmarks": [
       {
-        "img": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar-koteshwar1.webp",
+        "img": "/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
         "title": "Koteshwar Mahadev Temple",
         "desc": "(30 Mins) Visit the cliff-top temple. The view of the sea\n                                crashing against the walls is mesmerizing."
       },
       {
-        "img": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar-koteshwar1.webp",
+        "img": "/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
         "title": "Narayan Sarovar Lake",
         "desc": "(30 Mins) Visit the temples complex (Laxminarayan, Trikamraiji)\n                                and see the holy lake."
       },
       {
-        "img": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar-koteshwar1.webp",
+        "img": "/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
         "title": "Sunset Watching",
         "desc": "(Evening) Sit at the Koteshwar pier/jetty to watch the sun dip\n                                into the Arabian Sea waters."
       },
       {
-        "img": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar-koteshwar1.webp",
+        "img": "/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
         "title": "Border Glimpse",
         "desc": "You are very close to the Pakistan marine border (Sir Creek\n                                area). You can see the glow of Karachi lights on a clear night."
       }
@@ -2709,28 +2701,28 @@
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=narayan%20sarovar%20koteshwar%2C%20Kutch%2C%20Gujarat",
     "gallery": [
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
-        "alt": "Narayan Sarovar Lake in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar.webp",
+        "alt": "Narayan Sarovar sacred lake and temples"
       },
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar2.webp",
-        "alt": "Koteshwar Mahadev Temple in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar1.webp",
+        "alt": "Koteshwar Mahadev Temple on the coast"
       },
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar3.webp",
-        "alt": "Sunset at Koteshwar in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar2.webp",
+        "alt": "Temple ghats of Narayan Sarovar"
       },
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar4.webp",
-        "alt": "Temple Complex in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar3.webp",
+        "alt": "Ancient stone architecture of Narayan Sarovar"
       },
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar5.webp",
-        "alt": "Pilgrims at the Lake in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar4.webp",
+        "alt": "Sunset over Koteshwar sea coast"
       },
       {
-        "src": "/assets/images/narayan-sarovar-koteshwar/narayan-sarovar6.webp",
-        "alt": "Scenic Coastline in Kutch Gujarat"
+        "src": "/images/narayan-sarovar-koteshwar/narayan-sarovar5.webp",
+        "alt": "Koteshwar temple view from Arabian Sea"
       }
     ],
     "nearby": [
@@ -2747,7 +2739,7 @@
     "metaDesc": "Located approximately 40 km from Bhuj, **Nirona Village** is a celebrated hub of traditional art and\n                    craftsmanship in Kutch. This unassuming rural village carries a rich heritage, preserving unique art\n                    forms that have been passed down through generations for centuries. Nirona is one of the few places in\n                    the world where you can witness the rare **Rogan Art**, hear the melodious chimes of handcrafted\n                    **Copper Bells**, and see the vibrant colors of traditional **Lacquer Work**. Set against the arid\n                    beauty of the Kutch landscape, a visit to Nirona offers a direct connection to the region's living\n                    culture and the artisans who keep it alive.",
     "metaKeywords": "Nirona, Nirona Kutch, visit Nirona, things to do Nirona, Kutch attractions, places to visit Kutch, Kutch tourism",
     "heroTitle": "Nirona Village — Art for Generations",
-    "heroImage": "/assets/images/nirona/nirona1.webp",
+    "heroImage": "/images/crafts/rogan/rogan1.webp",
     "leadText": "Located approximately 40 km from Bhuj, **Nirona Village** is a celebrated hub of traditional art and\n                    craftsmanship in Kutch. This unassuming rural village carries a rich heritage, preserving unique art\n                    forms that have been passed down through generations for centuries. Nirona is one of the few places in\n                    the world where you can witness the rare **Rogan Art**, hear the melodious chimes of handcrafted\n                    **Copper Bells**, and see the vibrant colors of traditional **Lacquer Work**. Set against the arid\n                    beauty of the Kutch landscape, a visit to Nirona offers a direct connection to the region's living\n                    culture and the artisans who keep it alive.",
     "whoShouldVisit": [
       "Information coming soon..."
@@ -2768,7 +2760,20 @@
     "whenToVisit": "Best time to visit is winter (Oct-Feb).",
     "itinerary": "<!-- Itinerary coming soon -->",
     "mapIframe": "https://www.google.com/maps?output=embed&saddr=Bhuj,%20Gujarat&daddr=nirona%2C%20Kutch%2C%20Gujarat",
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/crafts/rogan/rogan1.webp",
+        "alt": "Master artisan demonstrating Rogan Art in Nirona"
+      },
+      {
+        "src": "/images/crafts/rogan/rogan2.webp",
+        "alt": "Intricate hand-painted Rogan motif on silk"
+      },
+      {
+        "src": "/images/crafts/rogan/rogan3.webp",
+        "alt": "Tree of Life Rogan Art craft from Nirona"
+      }
+    ],
     "nearby": [
       {
         "title": "Bhuj",

@@ -12,8 +12,8 @@
   --sub-green: #1C6B3C;
   --sub-blue: #1E3A8A;
   --tone: var(--ink);
-  --emboss: var(--emboss-lg);
-  --emboss-sm: var(--emboss-xs);
+  --emboss: none;
+  --emboss-sm: none;
   --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 1l2.6 5.4L20.5 4l-2.4 5.9L23 12l-4.9 2.1 2.4 5.9-5.9-2.4L12 23l-2.6-5.4L3.5 20l2.4-5.9L1 12l4.9-2.1L3.5 4l5.9 2.4zM12 9a3 3 0 1 0 0 6a3 3 0 1 0 0-6z'/%3E%3C/svg%3E");
 }
 
@@ -62,7 +62,7 @@
   font-size: clamp(2.2rem, 4vw, 3rem);
   line-height: 1.05;
   color: var(--brand);
-  text-shadow: var(--emboss);
+  text-shadow: none;
 }
 
 /* Raised disc with an Ajrakh-style star in the section colour */
@@ -149,7 +149,7 @@
 .dest-title {
   font-size: clamp(3.6rem, 9vw, 7.5rem);
   color: var(--brand);
-  text-shadow: var(--emboss-lg);
+  text-shadow: none;
   line-height: 1.1;
   margin-bottom: 0.9rem;
 }
@@ -160,7 +160,7 @@
   font-size: clamp(1.6rem, 2.8vw, 2.2rem);
   line-height: 1.2;
   color: var(--ink);
-  text-shadow: var(--emboss-sm);
+  text-shadow: none;
   margin-bottom: 1.5rem;
 }
 
@@ -198,7 +198,7 @@
   font-weight: 700;
   font-size: 1.15rem;
   color: var(--sub-orange);
-  text-shadow: var(--emboss-sm);
+  text-shadow: none;
 }
 
 .why-go p {
@@ -291,7 +291,7 @@
   font-family: var(--font-subheading);
   font-weight: 700;
   letter-spacing: 0.005em;
-  text-shadow: var(--emboss-sm);
+  text-shadow: none;
 }
 
 /* Subheadings cycle through dark orange, green and dark blue */
@@ -355,7 +355,7 @@
   font-size: 1.6rem;
   line-height: 1;
   color: var(--brand);
-  text-shadow: var(--emboss-sm);
+  text-shadow: none;
 }
 
 .step-card h3 {
@@ -558,7 +558,7 @@
   font-size: 1.7rem;
   line-height: 1.15;
   color: var(--brand);
-  text-shadow: var(--emboss-md);
+  text-shadow: none;
   margin-bottom: 1.1rem;
 }
 

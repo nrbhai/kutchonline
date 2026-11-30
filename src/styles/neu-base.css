@@ -31,10 +31,10 @@
   --page-max: 1800px;
   --gutter: clamp(1rem, 3vw, 2.5rem);
 
-  /* Heading emboss, taken from the hero headline and scaled by heading size */
-  --emboss-lg: -2px -2px 1px var(--hi), 3px 3px 6px var(--lo);
-  --emboss-md: -1.5px -1.5px 1px var(--hi), 2px 2px 4px var(--lo);
-  --emboss-xs: -1px -1px 1px var(--hi), 1.5px 1.5px 2.5px var(--lo);
+  /* Headings: clean and crisp without muddy emboss shadows */
+  --emboss-lg: none;
+  --emboss-md: none;
+  --emboss-xs: none;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -62,9 +62,9 @@
   --press-sm: inset 3px 3px 6px var(--lo), inset -2px -2px 5px var(--hi);
   --press-deep: inset 10px 10px 22px var(--lo), inset -8px -8px 18px var(--hi);
 
-  --emboss-lg: -1px -1px 1px var(--hi), 2px 2px 5px var(--lo);
-  --emboss-md: -1px -1px 1px var(--hi), 1.5px 1.5px 3px var(--lo);
-  --emboss-xs: -0.5px -0.5px 0.5px var(--hi), 1px 1px 2px var(--lo);
+  --emboss-lg: none;
+  --emboss-md: none;
+  --emboss-xs: none;
 }
 
 /* Layout.astro gives html and body height:100% with overflow-x:hidden, which
@@ -153,7 +153,7 @@ html body {
 }
 
 .section-title {
-  text-shadow: var(--emboss-lg);
+  text-shadow: none;
   font-family: var(--font-heading);
   font-weight: 400;
   font-size: clamp(2.1rem, 4.2vw, 3.1rem);
@@ -470,7 +470,7 @@ html body {
   line-height: 0.95;
   letter-spacing: -0.01em;
   color: var(--brand);
-  text-shadow: var(--emboss-lg);
+  text-shadow: none;
   margin-bottom: 1.6rem;
 }
 
@@ -604,7 +604,7 @@ html body {
 }
 
 .footer-column h4 {
-  text-shadow: var(--emboss-xs);
+  text-shadow: none;
   font-size: 1.05rem;
   font-weight: 600;
   margin-bottom: 0.9rem;
