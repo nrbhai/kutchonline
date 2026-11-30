@@ -4,9 +4,23 @@
    and a night-indigo map panel that stays beside the text.
    ========================================================================== */
 
-@property --z { syntax: "<number>"; inherits: true; initial-value: 1; }
-@property --tx { syntax: "<number>"; inherits: true; initial-value: 0; }
-@property --ty { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --z {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 1;
+}
+
+@property --tx {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
+
+@property --ty {
+  syntax: "<number>";
+  inherits: true;
+  initial-value: 0;
+}
 
 :root {
   --salt: #F2F3EF;
@@ -36,6 +50,11 @@
   --night: #181E4D;
 }
 
+[data-theme="dark"] .atlas-title,
+[data-theme="dark"] .chapter-title {
+  text-shadow: -0.5px -0.5px 0px rgba(255, 255, 255, 0.12), 1px 1.5px 3px rgba(0, 0, 0, 0.7);
+}
+
 /* Layout.astro makes body the scroll container and paints a dark shell;
    let the document scroll normally and use the page's own colours. */
 :root,
@@ -63,7 +82,9 @@ html body {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  html { scroll-behavior: smooth; }
+  html {
+    scroll-behavior: smooth;
+  }
 }
 
 /* Layout.astro animates every property on every link; switch that off here */
@@ -129,12 +150,19 @@ html body {
 
 /* Without blur support, a see-through bar would hurt legibility */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .sitebar { background: rgba(242, 243, 239, 0.95); }
-  [data-theme="dark"] .sitebar { background: rgba(14, 18, 48, 0.95); }
+  .sitebar {
+    background: rgba(242, 243, 239, 0.95);
+  }
+
+  [data-theme="dark"] .sitebar {
+    background: rgba(14, 18, 48, 0.95);
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  .sitebar { background: var(--salt); }
+  .sitebar {
+    background: var(--salt);
+  }
 }
 
 .theme-switch {
@@ -237,9 +265,10 @@ html body {
 .atlas-title {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: clamp(2.1rem, 4.1vw, 3.5rem);
-  line-height: 1.1;
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.15;
   margin-top: 0.75rem;
+  text-shadow: -1px -1px 0px rgba(255, 255, 255, 0.85), 1px 1.5px 2px rgba(150, 163, 184, 0.45);
 }
 
 .atlas-lead {
@@ -326,9 +355,10 @@ html body {
 .chapter-title {
   font-family: var(--font-heading);
   font-weight: 400;
-  font-size: clamp(1.9rem, 3.5vw, 2.9rem);
-  line-height: 1.1;
+  font-size: clamp(1.7rem, 2.8vw, 2.3rem);
+  line-height: 1.15;
   color: var(--accent);
+  text-shadow: -1px -1px 0px rgba(255, 255, 255, 0.85), 1px 1.5px 2px rgba(150, 163, 184, 0.45);
 }
 
 .chapter-note {
@@ -654,9 +684,17 @@ html body {
   pointer-events: none;
 }
 
-.map-town[data-side="left"] { transform: translate(calc(-100% - 9px), -50%); }
-.map-town[data-side="above"] { transform: translate(-50%, calc(-100% - 8px)); }
-.map-town[data-side="below"] { transform: translate(-50%, 9px); }
+.map-town[data-side="left"] {
+  transform: translate(calc(-100% - 9px), -50%);
+}
+
+.map-town[data-side="above"] {
+  transform: translate(-50%, calc(-100% - 8px));
+}
+
+.map-town[data-side="below"] {
+  transform: translate(-50%, 9px);
+}
 
 .map-water {
   transform: translate(-50%, -50%);

@@ -3,7 +3,7 @@
    Builds on neu-base.css (tokens, header, hero, footer).
    ========================================================================== */
 
-/* Card and item headings: clean typography */
+/* Card and item headings: refined emboss typography */
 .intro-card-title,
 .gem-title,
 .pop-title,
@@ -12,11 +12,11 @@
 .fest-title,
 .tip-title,
 .itin-day h3 {
-  text-shadow: none;
+  text-shadow: var(--emboss-xs);
 }
 
 .pop-card:first-child .pop-title {
-  text-shadow: none;
+  text-shadow: var(--emboss-md);
 }
 
 /* --------------------------------------------------------------------------
