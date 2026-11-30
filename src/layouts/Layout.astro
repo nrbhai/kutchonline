@@ -14,7 +14,7 @@ const {
 import FloatingBooking from "../components/common/FloatingBooking.astro";
 ---
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -35,15 +35,12 @@ import FloatingBooking from "../components/common/FloatingBooking.astro";
 
     <title>{title}</title>
     
-    <!-- IMMEDIATE THEME INITIALIZATION (Zero FOUC) -->
+    <!-- IMMEDIATE THEME INITIALIZATION (Zero FOUC - Strictly Light Theme Default) -->
     <script is:inline>
       (function() {
         try {
           var saved = localStorage.getItem('kutch_theme');
-          var theme = saved;
-          if (!theme) {
-            theme = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-          }
+          var theme = saved === 'dark' ? 'dark' : 'light';
           document.documentElement.setAttribute('data-theme', theme);
         } catch(e) {
           document.documentElement.setAttribute('data-theme', 'light');

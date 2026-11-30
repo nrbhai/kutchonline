@@ -120,4 +120,12 @@ if (stage && areaEl && placeEl && label) {
   stage.addEventListener("pointerout", (e) => {
     if (e.target.closest(".pin")) showLabel(slug && pins.get(slug));
   });
+
+  // Clicking a pin navigates directly to that place's travel guide
+  stage.addEventListener("click", (e) => {
+    const pin = e.target.closest(".pin");
+    if (pin && pin.getAttribute("href")) {
+      window.location.href = pin.getAttribute("href");
+    }
+  });
 }

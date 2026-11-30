@@ -59,7 +59,7 @@ const byName = (list) => [...list].sort((a, b) => a.name.localeCompare(b.name));
           </a>
           <ul class="idx-list">
             {byName(area.places).map((p) => (
-              <li><a href={`#p-${p.slug}`}>{p.name}</a></li>
+              <li><a href={p.href}>{p.name}</a></li>
             ))}
           </ul>
         </div>
@@ -91,9 +91,9 @@ const byName = (list) => [...list].sort((a, b) => a.name.localeCompare(b.name));
         <ul class="entries">
           {area.full.map((p) => (
             <li class="entry" id={`p-${p.slug}`} data-slug={p.slug} data-name={p.name} data-distance={p.distance}>
-              <div class="entry-photo">
+              <a href={p.href} class="entry-photo" aria-label={`Explore ${p.name}`}>
                 <img src={p.img} alt={p.alt} loading="lazy" decoding="async" width="480" height="360" />
-              </div>
+              </a>
               <div class="entry-body">
                 <h3 class="entry-name"><a href={p.href}>{p.name}</a></h3>
                 {(p.kind || p.distance) && (
@@ -103,6 +103,7 @@ const byName = (list) => [...list].sort((a, b) => a.name.localeCompare(b.name));
                   </p>
                 )}
                 <p class="entry-text">{p.text}</p>
+                <a href={p.href} class="entry-cta" aria-label={`Read guide for ${p.name}`}>Explore guide →</a>
               </div>
             </li>
           ))}
@@ -164,13 +165,13 @@ const byName = (list) => [...list].sort((a, b) => a.name.localeCompare(b.name));
         {pinned.map((p) => (
           <a
             class="pin"
-            href={`#p-${p.slug}`}
+            href={p.href}
             style={`--x:${p.x};--y:${p.y};--c:${p.pin}`}
             data-slug={p.slug}
             data-area={p.area}
             data-name={p.name}
-            tabindex="-1"
-            aria-hidden="true"
+            title={`Explore ${p.name}`}
+            aria-label={`Explore ${p.name}`}
           ></a>
         ))}
         <span class="map-label" id="mapLabel" aria-hidden="true" hidden></span>

@@ -364,14 +364,27 @@ html body {
   gap: 1.35rem;
   padding: 1.35rem 0;
   border-bottom: 1px solid var(--rule);
+  cursor: pointer;
+}
+
+.entry-photo {
+  display: block;
+  text-decoration: none;
+  overflow: hidden;
+  border-radius: 4px;
 }
 
 .entry-photo img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  border-radius: 2px;
+  border-radius: 4px;
   background: var(--rule);
+  transition: transform 0.3s ease;
+}
+
+.entry:hover .entry-photo img {
+  transform: scale(1.04);
 }
 
 .entry-name {
@@ -384,6 +397,25 @@ html body {
 
 .entry-name a {
   text-decoration: none;
+  color: inherit;
+  transition: color 0.2s ease;
+}
+
+.entry-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.entry:hover .entry-cta {
+  gap: 0.55rem;
+  text-decoration: underline;
 }
 
 /* The whole row opens the guide */
@@ -391,6 +423,7 @@ html body {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
 }
 
 .entry:hover .entry-name a,
@@ -574,13 +607,14 @@ html body {
 }
 
 .pin {
-  width: 10px;
-  height: 10px;
-  margin: -5px 0 0 -5px;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
   border-radius: 50%;
   background: var(--c);
   box-shadow: 0 0 0 2px var(--night);
-  z-index: 1;
+  z-index: 5;
+  cursor: pointer;
 }
 
 @media (prefers-reduced-motion: no-preference) {
