@@ -71,7 +71,8 @@ const CITIES = {
     ],
     staticPages: [
       '', 'about', 'about-bhuj', 'create-digital-card', 'create-webpage',
-      'form', 'jobs', 'offers', 'haritech.html', 'pioneer.html'
+      'form', 'jobs', 'offers', 'haritech.html', 'pioneer.html',
+      'ca-ritu-thacker.html', 'dwarka.html', 'jdconsultant.html', 'liberty-computers.html'
     ]
   },
   mundra: {

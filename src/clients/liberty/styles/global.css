@@ -1,0 +1,40 @@
+@import '@fontsource-variable/montserrat/index.css';
+@import '@fontsource-variable/orbitron/index.css';
+
+:root {
+  --ink: #171412;
+  --paper: #f1e9dc;
+  --accent: #e85d2f;
+  --font-sign: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --font-wall: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --font-digital: 'Orbitron Variable', 'Orbitron', system-ui, sans-serif;
+  --font-body: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ---- room geometry ----
+     The back wall sits in the screen plane (z = 0) so its text renders 1:1 and razor sharp.
+     Floor, ceiling and side walls come TOWARD the viewer by --D.
+     --k = (p - D) / p  → how much of the screen the back wall fills. */
+  --p: 1000px;
+  --D: 360px;
+  --k: 0.64;
+  --W0: calc(100vw * var(--k));   /* back wall width  */
+  --H0: calc(100vh * var(--k));   /* back wall height */
+  --u: calc(min(var(--W0), var(--H0)) / 100);  /* 1% of the wall's short side */
+}
+@media (max-width: 760px) {
+  :root { --p: 800px; --D: 176px; --k: 0.78; --u: calc(var(--W0) / 76); }
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+html, body { overflow-x: clip; }
+body {
+  font-family: var(--font-body); background: #0f0d0c; color: var(--ink);
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: geometricPrecision;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+img, svg { display: block; max-width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

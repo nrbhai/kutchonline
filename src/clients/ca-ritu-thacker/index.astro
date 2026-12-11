@@ -1,0 +1,51 @@
+---
+// CA Ritu Punit Thacker (R. Navinchandra & Co.) — client page at /ca-ritu-thacker/.
+// Ledger theme: see styles/global.css for the token set and rationale.
+// smoothScroll is off because global.css sets scroll-behavior: smooth itself
+// (and respects prefers-reduced-motion) for the in-page anchor links.
+import ClientLayout from "../../layouts/ClientLayout.astro";
+import "./styles/global.css";
+import { PRACTICE } from "./data/practice";
+import Navbar from "./components/Navbar.astro";
+import Hero from "./components/Hero.astro";
+import ServicesDirectory from "./components/ServicesDirectory.astro";
+import AboutPractice from "./components/AboutPractice.astro";
+import ContactHub from "./components/ContactHub.astro";
+import Footer from "./components/Footer.astro";
+import MobileActionBar from "./components/MobileActionBar.astro";
+
+const canonical = "https://bhuj.kutchonline.com/ca-ritu-thacker.html";
+const title = `${PRACTICE.name} | ${PRACTICE.firm}, Chartered Accountant in Bhuj`;
+const description = `${PRACTICE.name}, proprietor of ${PRACTICE.firm}, Sanskarnagar, Bhuj. Income tax, GST, auditing, internal audit, accounting, project finance, IEC code, CA certificates and agreements.`;
+---
+<ClientLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  themeColor="#e6ebf3"
+  favicon="/assets/ca-ritu-thacker-favicon.svg"
+  smoothScroll={false}
+>
+  <Fragment slot="head">
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap"
+      rel="stylesheet"
+    />
+  </Fragment>
+
+  <Navbar />
+  <main>
+    <Hero />
+    <ServicesDirectory />
+    <AboutPractice />
+    <ContactHub />
+  </main>
+  <Footer />
+  <MobileActionBar />
+</ClientLayout>

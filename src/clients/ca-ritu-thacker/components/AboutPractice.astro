@@ -1,0 +1,172 @@
+---
+import { Image } from 'astro:assets';
+import office from '../assets/hero-ca-office.jpg';
+import { PRACTICE } from '../data/practice';
+
+const principles = [
+  {
+    title: 'You work with her directly',
+    text: 'Your questions, timelines and filings are handled by CA Ritu Punit Thacker herself, so you always know who is accountable.',
+  },
+  {
+    title: 'A woman-led practice',
+    text: 'Careful analysis with plain explanations, so founders, families and finance teams understand where they stand.',
+  },
+  {
+    title: 'Rooted in Bhuj',
+    text: 'Based in Sanskarnagar for clients across Kutch, with remote work for clients elsewhere in India.',
+  },
+];
+
+const facts = [
+  { label: 'Proprietor', value: PRACTICE.name },
+  { label: 'Firm', value: PRACTICE.firm },
+  { label: 'Office', value: PRACTICE.fullAddress },
+  { label: 'Phone', value: PRACTICE.phoneDisplay, href: PRACTICE.phoneHref },
+];
+---
+
+<section id="about" class="section about">
+  <div class="container about-grid">
+    <div class="about-copy">
+      <h2 class="section-title">About the practice</h2>
+      <p class="about-lead">
+        Ritu Punit Thacker is a practising Chartered Accountant and the proprietor of
+        {' '}{PRACTICE.firm} in Bhuj. She works hands-on with salaried people and
+        families, traders, MSMEs, trusts and companies on tax, GST, audits, project
+        finance and the paperwork around them.
+      </p>
+
+      <dl class="facts">
+        {facts.map((f) => (
+          <div class="fact">
+            <dt>{f.label}</dt>
+            <dd class="tabular">{f.href ? <a href={f.href}>{f.value}</a> : f.value}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+
+    <figure class="about-photo">
+      <Image
+        src={office}
+        alt={`Consultation desk at ${PRACTICE.firm}, Bhuj`}
+        widths={[420, 640, 900]}
+        sizes="(max-width: 899px) 92vw, 420px"
+        loading="lazy"
+      />
+      <figcaption>{PRACTICE.firm}, 211, JV Square 2, Sanskarnagar</figcaption>
+    </figure>
+
+    <div class="principles">
+      {principles.map((p) => (
+        <div class="principle">
+          <h3>{p.title}</h3>
+          <p>{p.text}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .about { background: var(--surface); }
+
+  .about-grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  @media (min-width: 900px) {
+    .about-grid { grid-template-columns: minmax(0, 1fr) 380px; gap: 4rem; }
+  }
+
+  .about-lead {
+    margin-top: 1rem;
+    max-width: 62ch;
+    font-size: 1.12rem;
+    line-height: 1.65;
+  }
+
+  /* Facts sit in a pressed-in ledger panel */
+  .facts {
+    margin: 1.75rem 0 0;
+    max-width: 640px;
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius);
+    box-shadow: var(--inset);
+  }
+
+  .fact {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--soft-line);
+  }
+
+  .fact:last-child { border-bottom: 0; }
+
+  .fact dt { color: var(--ink-soft); font-size: 0.95rem; }
+  .fact dd { margin: 0; font-weight: 650; }
+
+  /* Taller hit area without changing the row's height */
+  .fact a {
+    display: inline-block;
+    padding-block: 0.75rem;
+    margin-block: -0.75rem;
+    text-decoration: underline;
+    text-decoration-color: var(--madder);
+    text-underline-offset: 4px;
+  }
+
+  .principles {
+    grid-column: 1 / -1;
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  @media (min-width: 700px) {
+    .principles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+
+  .principle {
+    padding: 1.35rem 1.4rem;
+    border-radius: var(--radius);
+    box-shadow: var(--raised), inset 3px 0 0 var(--madder);
+  }
+
+  .principle h3 { font-size: 1.02rem; font-stretch: 112%; }
+
+  .principle p {
+    margin-top: 0.4rem;
+    font-size: 0.93rem;
+    color: var(--ink-soft);
+  }
+
+  .about-photo {
+    margin: 0;
+    padding: 0.75rem;
+    border-radius: calc(var(--radius) + 6px);
+    box-shadow: var(--raised);
+  }
+
+  .about-photo :global(img) {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius);
+  }
+
+  .about-photo figcaption {
+    margin: 0.7rem 0.25rem 0.1rem;
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+  }
+
+  @media (max-width: 899px) {
+    .about-photo { max-width: 420px; }
+    .about-photo :global(img) { aspect-ratio: 3 / 2; }
+  }
+</style>

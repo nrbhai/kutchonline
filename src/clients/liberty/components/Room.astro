@@ -1,0 +1,82 @@
+---
+/**
+ * One 3D room (open at the front). Rooms sit side by side in the "world";
+ * scrolling slides the world sideways so you walk from room to room.
+ *
+ * Walls between rooms are THICK solid boxes (front pillar, lintel, back pillar)
+ * with a glass door in the opening that swings as you walk through.
+ *
+ * Slots:
+ *   wall   – content painted / hung on the back wall
+ *   props  – tables & objects standing on the floor
+ *   side   – a poster on the side wall to the left of this room
+ */
+interface Props {
+  id: string;
+  index: number;
+  name: string;
+  wall: string;        // back-wall colour
+  ink: string;         // paint colour for wall text
+  prevWall?: string;   // colour of the room to the left (other face of the shared wall)
+  nextWall?: string;   // colour of the room to the right (only used on the last room)
+  floor?: 'wood' | 'tile' | 'concrete' | 'carpet';
+  first?: boolean;
+  last?: boolean;
+}
+const { id, index, name, wall, ink, prevWall = '#e9e4da', nextWall = '#e9e4da', floor = 'wood', first = false, last = false } = Astro.props;
+const no = String(index + 1).padStart(2, '0');
+// one wall "box" = 5 visible faces; +z face looks into THIS room, -z face into the neighbour
+const faces = ['in', 'out', 'cap', 'jamb', 'top', 'under'];
+---
+<section
+  class={`room floor-${floor}`}
+  id={id}
+  data-room={index}
+  aria-label={name}
+  style={`--i:${index}; --wall:${wall}; --ink:${ink}; --wallPrev:${prevWall}; --wallNext:${nextWall};`}
+>
+  <div class="plane ceiling"><span class="lamp lamp--a"></span><span class="lamp lamp--b"></span></div>
+  <div class="plane floor"></div>
+
+  <!-- thick wall on the left of this room -->
+  <div class={`partition ${first ? 'partition--solid' : ''}`}>
+    {first ? (
+      <div class="wb wb--full">{faces.map((f) => <i class={`wf wf--${f}`}></i>)}</div>
+    ) : (
+      <>
+        <div class="wb wb--front">
+          {faces.map((f) => <i class={`wf wf--${f}`}>{f === 'in' && <span class="wf__poster"><slot name="side" /></span>}</i>)}
+        </div>
+        <div class="wb wb--lintel">{faces.map((f) => <i class={`wf wf--${f}`}></i>)}</div>
+        <div class="wb wb--back">{faces.map((f) => <i class={`wf wf--${f}`}></i>)}</div>
+        <div class="door" data-door={index} aria-hidden="true">
+          <span class="door__glass"></span>
+          <span class="door__label">{no} · {name}</span>
+          <span class="door__label door__label--back">{no} · {name}</span>
+          <span class="door__band"></span>
+          <span class="door__handle"></span>
+        </div>
+      </>
+    )}
+  </div>
+  {last && (
+    <div class="partition partition--end">
+      <div class="wb wb--full">{faces.map((f) => <i class={`wf wf--${f}`}></i>)}</div>
+    </div>
+  )}
+
+  <div class="plane back">
+    <div class="back__light"></div>
+    <span class="back__cone back__cone--a"></span>
+    <span class="back__cone back__cone--b"></span>
+    <span class="room-tag">{no} — {name}</span>
+    <div class="skirting"></div>
+  </div>
+  <!-- wall content lives on its own layer just in front of the painted wall,
+       so 3D frames / the logo sign can stand off it without z-fighting -->
+  <div class="wallfront">
+    <div class="back__content"><slot name="wall" /></div>
+  </div>
+
+  <slot name="props" />
+</section>

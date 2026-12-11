@@ -1,0 +1,330 @@
+---
+import { PRACTICE, SERVICES } from '../data/practice';
+import Icons from './Icons.astro';
+
+const channels = [
+  {
+    icon: 'phone',
+    label: 'Phone',
+    value: PRACTICE.phoneDisplay,
+    href: PRACTICE.phoneHref,
+    action: 'Call',
+    copy: PRACTICE.phoneDisplay,
+  },
+  {
+    icon: 'whatsapp',
+    label: 'WhatsApp',
+    value: PRACTICE.whatsappDisplay,
+    href: PRACTICE.whatsappBaseUrl,
+    action: 'Chat',
+    external: true,
+  },
+  {
+    icon: 'instagram',
+    label: 'Instagram',
+    value: PRACTICE.instagramHandle,
+    href: PRACTICE.instagramUrl,
+    action: 'Follow',
+    external: true,
+  },
+  {
+    icon: 'map-pin',
+    label: 'Office',
+    value: PRACTICE.fullAddress,
+    href: PRACTICE.directionsUrl,
+    action: 'Directions',
+    external: true,
+    copy: PRACTICE.fullAddress,
+  },
+] as const;
+---
+
+<section id="contact" class="section contact">
+  <div class="container contact-grid">
+    <div>
+      <h2 class="section-title">Get in touch</h2>
+      <p class="section-intro">
+        Call, message on WhatsApp, or visit the office in Sanskarnagar. Walk-ins are
+        welcome; a quick call first saves you a wait.
+      </p>
+
+      <ul class="channels">
+        {channels.map((c) => (
+          <li class="channel">
+            <span class="channel-icon" aria-hidden="true">
+              <Icons name={c.icon} size={19} />
+            </span>
+            <span class="channel-text">
+              <span class="channel-label">{c.label}</span>
+              <strong class="tabular">{c.value}</strong>
+            </span>
+            <span class="channel-actions">
+              {'copy' in c && (
+                <button type="button" class="copy-btn" data-copy={c.copy} aria-label={`Copy ${c.label.toLowerCase()}`}>
+                  <Icons name="copy" size={15} />
+                  <span>Copy</span>
+                </button>
+              )}
+              <a
+                href={c.href}
+                class="channel-go"
+                {...('external' in c ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+              >
+                {c.action}
+              </a>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <form id="wa-form" class="wa-form" aria-labelledby="wa-form-title">
+      <h3 id="wa-form-title">Send a message on WhatsApp</h3>
+      <p class="wa-form-intro">
+        Fill this in and WhatsApp opens with your message ready to send to
+        {' '}{PRACTICE.whatsappDisplay}.
+      </p>
+
+      <div class="field">
+        <label for="wa-name">Your name</label>
+        <input type="text" id="wa-name" name="name" autocomplete="name" required />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="wa-service">What do you need help with?</label>
+          <select id="wa-service" name="service">
+            {SERVICES.map((s) => <option value={s.title}>{s.title}</option>)}
+            <option value="Something else">Something else</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="wa-profile">You are</label>
+          <select id="wa-profile" name="profile">
+            <option>An individual or salaried</option>
+            <option>A proprietor or MSME</option>
+            <option>A partnership, LLP or company</option>
+            <option>Someone starting a new business</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="wa-notes">Details <span class="optional">(optional)</span></label>
+        <textarea id="wa-notes" name="notes" rows="3"></textarea>
+        <p class="field-help">For example, a notice you received or a good time to call you back.</p>
+      </div>
+
+      <button type="submit" class="btn btn-send">
+        <Icons name="whatsapp" size={19} />
+        <span>Open WhatsApp</span>
+      </button>
+    </form>
+  </div>
+
+  <div id="copy-toast" class="toast" role="status" aria-live="polite" hidden>
+    <Icons name="check" size={16} />
+    <span id="copy-toast-text"></span>
+  </div>
+</section>
+
+<script define:vars={{ PRACTICE }}>
+  const toast = document.getElementById('copy-toast');
+  const toastText = document.getElementById('copy-toast-text');
+  let timer;
+
+  const showToast = (msg) => {
+    if (!toast || !toastText) return;
+    toastText.textContent = msg;
+    toast.hidden = false;
+    clearTimeout(timer);
+    timer = setTimeout(() => { toast.hidden = true; }, 2200);
+  };
+
+  document.querySelectorAll('[data-copy]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const value = btn.getAttribute('data-copy') || '';
+      try {
+        await navigator.clipboard.writeText(value);
+        showToast(`Copied ${value}`);
+      } catch {
+        showToast('Couldn’t copy. Select the text and copy it instead.');
+      }
+    });
+  });
+
+  const form = document.getElementById('wa-form');
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const get = (k) => String(data.get(k) || '').trim();
+    const lines = [
+      `Hello ${PRACTICE.name},`,
+      `My name is ${get('name')}.`,
+      `I need help with: ${get('service')}`,
+      `I am ${get('profile').replace(/^\w/, (m) => m.toLowerCase())}.`,
+      get('notes') ? `Details: ${get('notes')}` : '',
+    ].filter(Boolean);
+    window.open(`${PRACTICE.whatsappBaseUrl}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener,noreferrer');
+  });
+</script>
+
+<style>
+  .contact { background: var(--surface); }
+
+  .contact-grid {
+    display: grid;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  @media (min-width: 960px) {
+    .contact-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3.5rem; }
+  }
+
+  .channels {
+    list-style: none;
+    margin: 2rem 0 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .channel {
+    display: grid;
+    grid-template-columns: 2.75rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.9rem 1rem;
+    border-radius: var(--radius);
+    box-shadow: var(--raised-sm);
+  }
+
+  .channel-icon {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 50%;
+    box-shadow: var(--inset-sm);
+  }
+
+  .channel-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: 1.35;
+  }
+
+  .channel-label { font-size: 0.85rem; color: var(--ink-soft); }
+  .channel-text strong { font-weight: 650; overflow-wrap: anywhere; }
+
+  .channel-actions { display: flex; gap: 0.5rem; }
+
+  .copy-btn,
+  .channel-go {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 44px;
+    padding: 0.45rem 0.9rem;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    font-size: 0.9rem;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: var(--raised-sm);
+    transition: box-shadow 0.15s ease;
+  }
+
+  .copy-btn { color: var(--ink-soft); }
+  .channel-go { color: var(--ink); }
+
+  .copy-btn:active,
+  .channel-go:active { box-shadow: var(--inset-sm); }
+
+  @media (max-width: 519px) {
+    .channel { grid-template-columns: 2.75rem minmax(0, 1fr); }
+    .channel-actions { grid-column: 2; }
+    .copy-btn span { display: none; }
+  }
+
+  .wa-form {
+    padding: clamp(1.5rem, 3vw, 2.1rem);
+    border-radius: calc(var(--radius) + 6px);
+    background: var(--surface);
+    box-shadow: var(--raised), inset 4px 0 0 var(--madder);
+  }
+
+  .wa-form h3 { font-size: 1.3rem; }
+
+  .wa-form-intro {
+    margin-top: 0.45rem;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+  }
+
+  .field { display: grid; gap: 0.4rem; margin-top: 1.15rem; min-width: 0; }
+
+  .field-row { display: grid; gap: 0 1rem; }
+  @media (min-width: 560px) { .field-row { grid-template-columns: 1fr 1fr; } }
+
+  .field label { font-weight: 650; font-size: 0.95rem; }
+  .optional { font-weight: 400; color: var(--ink-soft); }
+
+  /* Fields are pressed-in wells */
+  .field input,
+  .field select,
+  .field textarea {
+    width: 100%;
+    min-height: 50px;
+    padding: 0.7rem 0.9rem;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    box-shadow: var(--inset);
+    font-size: 1rem;
+  }
+
+  .field textarea { resize: vertical; min-height: 104px; }
+
+  .field input:focus-visible,
+  .field select:focus-visible,
+  .field textarea:focus-visible {
+    outline: 3px solid var(--madder);
+    outline-offset: 2px;
+  }
+
+  .field-help { font-size: 0.85rem; color: var(--ink-soft); }
+
+  .btn-send {
+    width: 100%;
+    margin-top: 1.5rem;
+    background: linear-gradient(145deg, #0e7a40, #0a5a2f);
+    color: #fff;
+  }
+
+  .btn-send:active { box-shadow: inset 3px 3px 7px #08482a, inset -2px -2px 6px #17a057; }
+
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: 5.5rem;
+    transform: translateX(-50%);
+    z-index: 70;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.15rem;
+    border-radius: var(--radius-sm);
+    background: var(--ink);
+    color: #fff;
+    font-size: 0.92rem;
+    box-shadow: 6px 6px 16px var(--nm-dark);
+  }
+
+  .toast[hidden] { display: none; }
+</style>

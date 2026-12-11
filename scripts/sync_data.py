@@ -139,6 +139,21 @@ COLUMN_ALIASES = {
     "top_rated": ("Ratings", "Top Rated"),
 }
 
+def normalize_webpage(raw):
+    """CSV webpage values are either real URLs or bare names of pages from the old flat site
+    (e.g. "haritech.html"). A bare name resolves relative to the category page and 404s, so turn it
+    into an absolute URL on the city subdomain - but only if that page exists in src/pages/<city>/;
+    otherwise return "" so the template shows the disabled Website button instead of a dead link."""
+    value = (raw or "").strip()
+    if not value or re.match(r"https?://", value, re.I):
+        return value
+    stem = re.sub(r"\.html$", "", value.strip("/"), flags=re.I)
+    page = os.path.join(ROOT_DIR, "src", "pages", CITY, stem + ".html.astro")
+    if os.path.exists(page):
+        return f"https://{CITY}.kutchonline.com/{stem}.html"
+    print(f"  note: webpage '{value}' has no page in src/pages/{CITY}/ - left blank")
+    return ""
+
 def get_field(row, field):
     for col in COLUMN_ALIASES[field]:
         value = (row.get(col) or "").strip()
@@ -201,7 +216,7 @@ for idx, row in enumerate(csv_rows):
         "phone": get_field(row, 'phone'),
         "area": get_field(row, 'area') or CITY.title(),
         "tags": tags,
-        "webpage": get_field(row, 'webpage'),
+        "webpage": normalize_webpage(get_field(row, 'webpage')),
         "badge": "",
         "verified": verified,
         "top_rated": top_rated,

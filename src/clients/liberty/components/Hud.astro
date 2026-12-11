@@ -1,0 +1,26 @@
+---
+import { rooms, site } from '../data/site';
+---
+<div class="hud">
+  <div class="hud__top">
+    <a href="#reception" class="logo" data-goto="0" aria-label={`${site.name} — back to reception`}>
+      <span class="logo__mark">L</span>
+      <span>Liberty<small>Computers · Bhuj</small></span>
+    </a>
+    <div class="hud__room" aria-live="polite"><b data-hud-no>01</b><span data-hud-name>{rooms[0].label}</span></div>
+    <a class="hud__cta" href={site.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <div class="hud__bottom">
+    <div class="hud__hint"><i></i><span>Scroll to walk</span></div>
+    <nav class="map" aria-label="Rooms">
+      <span class="map__bar"></span><span class="map__fill" data-map-fill></span>
+      {rooms.map((r, i) => (
+        <div class={`map__dot ${i === 0 ? 'is-active' : ''}`} data-dot={i}>
+          <span>{r.label}</span>
+          <button data-goto={i} aria-label={`Go to ${r.label}`}></button>
+        </div>
+      ))}
+    </nav>
+  </div>
+</div>

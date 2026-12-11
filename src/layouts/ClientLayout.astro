@@ -1,0 +1,87 @@
+---
+// Shared document shell for the paid-client pages in src/clients/.
+//
+// Deliberately does NOT load the site design-system CSS or navbar.js: these are
+// standalone client sites, and the site-wide styles restyle them. That is why
+// haritech and dwarka bypassed ContentLayout entirely. Pioneer and JD Consultant
+// do currently load it, so they pass siteChrome and keep rendering as they do now.
+//
+// gtag and clarity default to FALSE on purpose. Today only haritech has Clarity
+// and JD Consultant has no gtag at all; a truthy default would start tracking a
+// client's visitors without their consent. Each client opts in to exactly what
+// it already has.
+import SmoothScroll from "../components/SmoothScroll.astro";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  noindex?: boolean;
+  themeColor?: string;
+  favicon?: string;
+  lang?: string;
+  bodyClass?: string;
+  gtag?: boolean;
+  clarity?: boolean;
+  siteChrome?: boolean;
+  smoothScroll?: boolean;
+}
+const {
+  title, description, canonical,
+  noindex = false, themeColor, favicon, lang = 'en', bodyClass,
+  gtag = false, clarity = false, siteChrome = false,
+  smoothScroll = true,
+} = Astro.props;
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+  {gtag && (
+    <Fragment>
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-5WQBTM9EPH"></script>
+      <script is:inline>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5WQBTM9EPH');
+      </script>
+    </Fragment>
+  )}
+  {clarity && (
+    <script is:inline type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "xvg1l82sy3");
+    </script>
+  )}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  {noindex && <meta name="robots" content="noindex, follow">}
+  {themeColor && <meta name="theme-color" content={themeColor}>}
+  {favicon && <link rel="icon" type="image/svg+xml" href={favicon}>}
+  {/* Reproduces ContentLayout's head contribution in full, in its original
+      order — not just the stylesheets. Pioneer and JD Consultant came from
+      ContentLayout, so dropping its preconnects or its fonts link would change
+      how their fonts load. */}
+  {siteChrome && (
+    <Fragment>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap">
+      <link rel="stylesheet" href="/assets/css/design-system.css">
+      <link rel="stylesheet" href="/assets/css/provider-components.css?v=20260909-card-colors">
+      <style is:inline>body { background-color: #e0f2fe !important; color: #0f172a !important; }</style>
+    </Fragment>
+  )}
+  <slot name="head" />
+</head>
+<body class={bodyClass}>
+  <slot />
+  {smoothScroll && <SmoothScroll />}
+</body>
+</html>

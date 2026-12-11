@@ -1,0 +1,1183 @@
+---
+// Jay Dwarkadhish Travels - a paid client page. Markup and CSS are the
+// client's approved design, carried over verbatim. This page is INDEXABLE
+// and self-canonical to bhuj.kutchonline.com, unlike the haritech and jdconsultant
+// mirrors, so its canonical and the absence of a robots tag both matter.
+// white-rann-fleet.webp stays on its public path: the JSON-LD "image" field
+// references it by absolute URL, and a hashed /_astro/ name would change
+// every time the file does.
+import ClientLayout from "../../layouts/ClientLayout.astro";
+import { Image } from "astro:assets";
+import artica from "./images/artica.avif";
+import aViewOfTheGreatRann from "./images/a-view-of-the-great-rann.webp";
+import bhuj182 from "./images/bhuj18 (2).webp";
+import dholavira4 from "./images/dholavira4.webp";
+import dhordoMain from "./images/dhordo-main.webp";
+import history from "./images/history.webp";
+import innova from "./images/innova.webp";
+import innovaCrista from "./images/innova-crista.jpg";
+import mandvi22 from "./images/mandvi22.webp";
+import mataNaMadh1 from "./images/mata-na-madh1.webp";
+import minibus from "./images/minibus.webp";
+import rannUtsavMain1 from "./images/rann-utsav-main1.webp";
+import swiftDzire from "./images/swift-dzire.webp";
+import tempo1 from "./images/tempo1.webp";
+import urbania from "./images/urbania.webp";
+---
+<ClientLayout
+  title="Jay Dwarkadhish Travels | Taxi & Car Rental in Kutch"
+  description="Jay Dwarkadhish Travels offers reliable taxi & car rental with driver across Kutch, Gujarat. 15+ years experience. Innova, Swift Dzire, Tempo Traveller & more."
+  canonical="https://bhuj.kutchonline.com/dwarka.html"
+  themeColor="#ffffff"
+  gtag={true}
+>
+<Fragment slot="head" is:raw>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bhuj.kutchonline.com/dwarka.html">
+    <meta property="og:title" content="Jay Dwarkadhish Travels | Taxi & Car Rental in Kutch">
+    <meta property="og:description" content="Reliable taxi & car rental with driver across Kutch, Gujarat. 15+ years experience. Innova, Swift Dzire, Tempo Traveller & more.">
+    <meta property="og:image" content="https://bhuj.kutchonline.com/assets/public/images/bhujonline-logo.png">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://bhuj.kutchonline.com/dwarka.html">
+    <meta property="twitter:title" content="Jay Dwarkadhish Travels | Taxi & Car Rental in Kutch">
+    <meta property="twitter:description" content="Reliable taxi & car rental with driver across Kutch, Gujarat. 15+ years experience. Innova, Swift Dzire, Tempo Traveller & more.">
+    <meta property="twitter:image" content="https://bhuj.kutchonline.com/assets/public/images/bhujonline-logo.png">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "AutoRental",
+                "@id": "https://bhuj.kutchonline.com/dwarka.html#business",
+                "name": "Jay Dwarkadhish Travels",
+                "image": "https://bhuj.kutchonline.com/assets/dwarka/images/white-rann-fleet.webp",
+                "url": "https://bhuj.kutchonline.com/dwarka.html",
+                "telephone": "+91-9726156147",
+                "priceRange": "₹₹",
+                "areaServed": {
+                    "@type": "AdministrativeArea",
+                    "name": "Kutch, Gujarat"
+                },
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Bhuj",
+                    "addressRegion": "Gujarat",
+                    "addressCountry": "IN",
+                    "postalCode": "370001"
+                },
+                "description": "Taxi cab and car rental with driver across Kutch, Gujarat — 15+ years of experience serving Bhuj, Mandvi, White Rann, Dholavira and nearby destinations.",
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Fleet",
+                    "itemListElement": [
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Innova Crysta rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Innova rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Swift Dzire rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ertiga rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tempo Traveller (17+1) rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Urbania (16+1) rental with driver" } },
+                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mini Bus rental with driver" } }
+                    ]
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "What vehicles does Jay Dwarkadhish Travels offer in Kutch?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Jay Dwarkadhish Travels offers Innova, Innova Crysta, Swift Dzire, Ertiga, Tempo Traveller (17+1), Urbania (16+1) and Mini Bus — all with a driver, for both local sightseeing and outstation trips across Kutch."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does Jay Dwarkadhish Travels provide outstation car rental across Kutch?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Jay Dwarkadhish Travels offers car rental with driver across Bhuj and all of Kutch, including Mandvi, White Rann, Dholavira, Mata na Madh, Kalo Dungar, Nakhatrana, Anjar and Gandhidham."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How do I book a taxi with Jay Dwarkadhish Travels?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Call or WhatsApp Jay Dwarkadhish Travels at 9726156147 to book a taxi or car rental with driver anywhere in Kutch."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How many years of experience does Jay Dwarkadhish Travels have?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Jay Dwarkadhish Travels has offered car rental with driver services across Kutch for over 15 years."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/style.css?v=1790173752">
+
+    <style>
+        :root {
+            --primary: #f59e0b;
+            --primary-dark: #b45309;
+            --accent: #fbbf24;
+            --bg-dark: #1a1305;
+            --text-light: #fffbeb;
+            --text-dim: #cbb892;
+            --glass: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(251, 191, 36, 0.18);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ── Navbar (own, self-contained) ── */
+        .site-nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            background: rgba(26, 19, 5, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .site-nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 13px 20px;
+            gap: 20px;
+        }
+
+        .site-nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            min-width: 0;
+        }
+
+        .site-nav-brand-icon {
+            font-size: 1.6rem;
+            flex-shrink: 0;
+        }
+
+        .site-nav-brand-text strong {
+            display: block;
+            font-size: 0.98rem;
+            font-weight: 800;
+            color: #fff;
+            white-space: nowrap;
+        }
+
+        .site-nav-brand-text span {
+            display: block;
+            font-size: 0.68rem;
+            color: var(--text-dim);
+            letter-spacing: 0.4px;
+        }
+
+        .site-nav-links {
+            display: flex;
+            align-items: center;
+            gap: 26px;
+        }
+
+        .site-nav-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.92rem;
+            white-space: nowrap;
+        }
+
+        .site-nav-links a:hover {
+            color: #fff;
+        }
+
+        .site-nav-call {
+            background: var(--primary);
+            color: #1a1305 !important;
+            padding: 8px 18px;
+            border-radius: 999px;
+            font-weight: 700 !important;
+        }
+
+        @media (max-width: 700px) {
+            .site-nav-links a:not(.site-nav-call) { display: none; }
+            .site-nav-brand-text span { display: none; }
+        }
+
+        /* ── Hero ── */
+        .hero {
+            position: relative;
+            height: 88vh;
+            min-height: 560px;
+            max-height: 780px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 0 20px;
+            margin-top: 66px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #78350f 0%, #1a1305 70%);
+            border-radius: 0 0 50px 50px;
+        }
+
+        .hero-fleet-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .hero-fleet-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 60%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(26, 19, 5, 0.55) 0%, rgba(26, 19, 5, 0.35) 35%, rgba(26, 19, 5, 0.55) 70%, rgba(26, 19, 5, 0.95) 100%);
+            z-index: 2;
+        }
+
+        .hero-scroll-btn {
+            position: absolute;
+            bottom: 26px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.35);
+            backdrop-filter: blur(6px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 1.3rem;
+            text-decoration: none;
+            animation: heroScrollBounce 2.2s infinite;
+            transition: background 0.3s ease, border-color 0.3s ease;
+        }
+
+        .hero-scroll-btn:hover {
+            background: rgba(255,255,255,0.22);
+            border-color: rgba(255,255,255,0.6);
+        }
+
+        @keyframes heroScrollBounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(9px); }
+        }
+
+        .hero-content {
+            max-width: 900px;
+            z-index: 10;
+            position: relative;
+        }
+
+        .hero-kicker {
+            font-family: 'Outfit', sans-serif;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: inline-block;
+            background: rgba(26, 19, 5, 0.55);
+            padding: 10px 22px;
+            border-radius: 999px;
+            backdrop-filter: blur(4px);
+        }
+
+        .hero h1 {
+            font-family: 'Outfit', sans-serif;
+            font-size: clamp(2.2rem, 6vw, 3.8rem);
+            font-weight: 900;
+            line-height: 1.15;
+            margin-bottom: 18px;
+            color: #e6b94d;
+            text-shadow:
+                -1px -1px 0 rgba(255, 255, 255, 0.35),
+                1px 1px 1px rgba(0, 0, 0, 0.5),
+                2px 2px 3px rgba(0, 0, 0, 0.45),
+                0 0 30px rgba(245, 158, 11, 0.25);
+        }
+
+        .hero-tagline {
+            font-size: clamp(1rem, 1.8vw, 1.3rem);
+            font-weight: 600;
+            color: #fde68a;
+            max-width: 480px;
+            margin: 0 auto 36px;
+            line-height: 1.35;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-glow {
+            padding: 16px 45px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-glow.primary {
+            background: var(--primary);
+            color: #1a1305;
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+        }
+
+        .btn-glow.primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(245, 158, 11, 0.6);
+        }
+
+        .btn-glow.outline {
+            background: transparent;
+            color: white;
+            border: 2px solid var(--glass-border);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-glow.outline:hover {
+            background: rgba(255,255,255,0.05);
+            border-color: white;
+            transform: translateY(-5px);
+        }
+
+        /* ── Services ── */
+        .services {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-head {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-head h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+        }
+
+        .section-head p {
+            color: var(--text-dim);
+            font-size: 1.1rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 0 0 35px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-content {
+            padding: 30px 35px 0;
+        }
+
+        .fleet-img-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 10;
+            background: linear-gradient(160deg, #fff7e6 0%, #fde9bf 100%);
+            border-bottom: 1px solid var(--glass-border);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            overflow: hidden;
+            padding: 18px;
+        }
+
+        .fleet-img-wrap::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 10%;
+            transform: translateX(-50%);
+            width: 62%;
+            height: 16%;
+            background: radial-gradient(ellipse at center, rgba(26, 19, 5, 0.38) 0%, rgba(26, 19, 5, 0.18) 55%, transparent 75%);
+            filter: blur(4px);
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .fleet-img-wrap img {
+            position: relative;
+            z-index: 2;
+            max-width: 100%;
+            max-height: 100%;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            object-position: center;
+            filter: drop-shadow(0 18px 14px rgba(26, 19, 5, 0.45));
+        }
+
+        .fleet-img-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            color: var(--text-dim);
+        }
+
+        .fleet-img-placeholder .placeholder-icon {
+            font-size: 2.6rem;
+            opacity: 0.7;
+        }
+
+        .fleet-img-placeholder .placeholder-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            opacity: 0.65;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at top right, rgba(245, 158, 11, 0.12), transparent 70%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 22px;
+            display: block;
+        }
+
+        .service-card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.25rem;
+            margin-bottom: 14px;
+        }
+
+        .service-card p {
+            color: var(--text-dim);
+            font-size: 1rem;
+        }
+
+        .spec-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+
+        .spec-chip {
+            background: rgba(251, 191, 36, 0.12);
+            border: 1px solid rgba(251, 191, 36, 0.28);
+            color: var(--accent);
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        /* ── Destinations ── */
+        .destinations-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .dest-card {
+            display: block;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 18px;
+            padding: 0 0 24px;
+            text-decoration: none;
+            color: var(--text-light);
+            transition: all 0.35s ease;
+            overflow: hidden;
+        }
+
+        .dest-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--primary);
+            box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+        }
+
+        .dest-img-wrap {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background: linear-gradient(160deg, #fff7e6 0%, #fde9bf 100%);
+            border-bottom: 1px solid var(--glass-border);
+            overflow: hidden;
+        }
+
+        .dest-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .dest-img-wrap::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(26, 19, 5, 0) 55%, rgba(26, 19, 5, 0.55) 100%);
+        }
+
+        .dest-img-wrap .dest-icon {
+            position: absolute;
+            left: 14px;
+            bottom: 10px;
+            margin-bottom: 0;
+            z-index: 2;
+            font-size: 1.8rem;
+            filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+        }
+
+        .dest-card:not(:has(.dest-img-wrap)) {
+            padding: 28px 24px;
+        }
+
+        .dest-content {
+            padding: 20px 24px 0;
+        }
+
+        .dest-icon {
+            font-size: 2.2rem;
+            display: block;
+            margin-bottom: 14px;
+        }
+
+        .dest-card h3 {
+            font-size: 1.1rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .dest-card p {
+            color: var(--text-dim);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        /* ── Stats Strip (compact) ── */
+        .stats {
+            background: rgba(245, 158, 11, 0.06);
+            padding: 18px 20px;
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .stats-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px 28px;
+            text-align: center;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+
+        .stat-item h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: white;
+        }
+
+        .stat-item p {
+            color: var(--accent);
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            font-size: 0.72rem;
+        }
+
+        /* ── Contact Card ── */
+        .cta-section {
+            padding: 120px 20px;
+        }
+
+        .cta-card {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #451a03 100%);
+            border-radius: 40px;
+            padding: 80px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 30px 100px rgba(0,0,0,0.5);
+        }
+
+        .cta-card h2 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 3rem;
+            margin-bottom: 25px;
+        }
+
+        .cta-card p {
+            color: #fde68a;
+            font-size: 1.2rem;
+            margin-bottom: 50px;
+        }
+
+        .cta-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .cta-item {
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(255,255,255,0.15);
+            padding: 20px 30px;
+            border-radius: 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-item:hover {
+            background: white;
+            color: var(--primary-dark);
+            transform: translateY(-5px);
+        }
+
+        /* ── Footer ── */
+        footer {
+            padding: 60px 20px;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+            background: #120c02;
+        }
+
+        .footer-logo {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            display: block;
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .copy {
+            color: #78716c;
+            font-size: 0.85rem;
+        }
+
+        /* ── Floating Call Button ── */
+        .floating-call-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 900;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary);
+            color: #1a1305;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            text-decoration: none;
+            box-shadow: 0 8px 24px rgba(245, 158, 11, 0.5);
+            animation: floatCallPulse 2.2s infinite;
+            transition: transform 0.25s ease;
+        }
+
+        .floating-call-btn:hover {
+            transform: scale(1.08);
+        }
+
+        @keyframes floatCallPulse {
+            0%, 100% { box-shadow: 0 8px 24px rgba(245, 158, 11, 0.5); }
+            50% { box-shadow: 0 8px 24px rgba(245, 158, 11, 0.5), 0 0 0 12px rgba(245, 158, 11, 0.18); }
+        }
+
+        @media (max-width: 480px) {
+            .floating-call-btn {
+                width: 52px;
+                height: 52px;
+                font-size: 1.4rem;
+                bottom: 18px;
+                right: 18px;
+            }
+        }
+
+        /* ── Responsive ── */
+        @media (max-width: 768px) {
+            nav.proper-navbar {
+                padding: 10px 20px;
+            }
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.2rem; }
+            .cta-card { padding: 50px 20px; }
+            .cta-card h2 { font-size: 2rem; }
+        }
+    </style>
+</Fragment>
+
+    <nav class="site-nav" aria-label="Top navigation">
+        <div class="site-nav-inner">
+            <a href="#" class="site-nav-brand">
+                <span class="site-nav-brand-icon">🚖</span>
+                <span class="site-nav-brand-text">
+                    <strong>Jay Dwarkadhish Travels</strong>
+                    <span>Taxi & Car Rental in Kutch</span>
+                </span>
+            </a>
+            <div class="site-nav-links">
+                <a href="#fleet">Fleet</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#contact">Contact</a>
+                <a href="tel:9726156147" class="site-nav-call">📞 Call Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-fleet-bg" aria-hidden="true">
+            <img src="/assets/dwarka/images/white-rann-fleet.webp" alt="Jay Dwarkadhish Travels fleet — Ertiga, Innova Crysta, Innova, Swift Dzire and Tempo Travellers lined up in Kutch">
+        </div>
+        <div class="hero-content">
+            <span class="hero-kicker">🚖 Car Rental With Driver · Kutch, Gujarat</span>
+            <h1>Jay Dwarkadhish Travels</h1>
+            <p class="hero-tagline">Your Trusted Travel Partner Across Kutch</p>
+            <div class="hero-actions">
+                <a href="tel:9726156147" class="btn-glow primary">📞 Call 9726156147</a>
+                <a href="https://wa.me/919726156147" target="_blank" class="btn-glow outline">💬 WhatsApp Us</a>
+            </div>
+        </div>
+        <a href="#fleet" class="hero-scroll-btn" aria-label="Scroll down to see the car fleet">⌄</a>
+    </section>
+
+    <section class="stats">
+        <div class="stats-inner">
+            <div class="stat-item"><h4>15+</h4><p>Years Experience</p></div>
+            <div class="stat-item"><h4>7</h4><p>Vehicle Types</p></div>
+            <div class="stat-item"><h4>24/7</h4><p>Availability</p></div>
+            <div class="stat-item"><h4>100%</h4><p>Driver Included</p></div>
+        </div>
+    </section>
+
+    <section id="fleet" class="services">
+        <div class="section-head">
+            <h2>Our Car Fleet</h2>
+            <p>Car rental with driver — choose the right vehicle for your trip.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={innovaCrista} alt="Toyota Innova Crysta - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚙</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Innova Crysta</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 7 Seater</span>
+                        <span class="spec-chip">⛽ Diesel</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🧳 Large Boot</span>
+                    </div>
+                    <p>Toyota's flagship MUV — plush captain seats and a smooth ride, our top pick for outstation trips and airport transfers.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={innova} alt="Toyota Innova - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚗</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Innova</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 7-8 Seater</span>
+                        <span class="spec-chip">⛽ Diesel</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🧳 Ample Luggage</span>
+                    </div>
+                    <p>Toyota's tried-and-tested workhorse — spacious cabin and dependable mileage, well suited for family trips and pilgrimages.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={swiftDzire} alt="Maruti Swift Dzire - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚘</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Swift Dzire</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 4 Seater</span>
+                        <span class="spec-chip">⛽ Petrol/CNG</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🧳 Compact Boot</span>
+                    </div>
+                    <p>A nimble, fuel-efficient sedan — perfect for city rides, airport drop-offs, and quick point-to-point trips within Bhuj.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={artica} alt="Maruti Ertiga - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚐</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Ertiga</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 6-7 Seater</span>
+                        <span class="spec-chip">⛽ Petrol/CNG</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🧳 Medium Boot</span>
+                    </div>
+                    <p>Maruti Suzuki's compact MUV — more headroom and boot space than a sedan, a great fit for small families and group outings.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={tempo1} alt="Tempo Traveller 17+1 - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚌</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Tempo Traveller (17+1)</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 17+1 Seater</span>
+                        <span class="spec-chip">⛽ Diesel</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🛋️ Push-Back Seats</span>
+                    </div>
+                    <p>Force Traveller with push-back reclining seats and generous legroom — built for large families, tour groups, and group excursions.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={urbania} alt="Force Urbania 16+1 - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚍</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Urbania (16+1)</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 16+1 Seater</span>
+                        <span class="spec-chip">⛽ Diesel</span>
+                        <span class="spec-chip">❄️ Premium AC</span>
+                        <span class="spec-chip">🛋️ Executive Seating</span>
+                    </div>
+                    <p>Force Urbania — a premium mini coach with executive-style seating and a taller cabin, ideal for corporate travel and VIP group tours.</p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="fleet-img-wrap">
+                    <Image src={minibus} alt="Mini Bus - Jay Dwarkadhish Travels" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                    <div class="fleet-img-placeholder" style="display:none;">
+                        <span class="placeholder-icon">🚎</span>
+                        <span class="placeholder-label">Photo Coming Soon</span>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <h3>Mini Bus</h3>
+                    <div class="spec-chips">
+                        <span class="spec-chip">👥 25-32 Seater</span>
+                        <span class="spec-chip">⛽ Diesel</span>
+                        <span class="spec-chip">❄️ AC</span>
+                        <span class="spec-chip">🧳 Cargo Space</span>
+                    </div>
+                    <p>Our largest vehicle — built for weddings, big events, and group pilgrimages where the whole group needs to travel together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinations" class="services">
+        <div class="section-head">
+            <h2>Popular Kutch Destinations</h2>
+            <p>Outstation trips to Kutch's most-visited places — sightseeing packages available.</p>
+        </div>
+
+        <div class="destinations-grid">
+            <a href="https://travelkutch.com/destinations/bhuj/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={bhuj182} alt="Bhuj" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🏛️</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Bhuj</h3>
+                    <p>The historic heart of Kutch — palaces, museums, and local markets.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/destinations/mandvi/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={mandvi22} alt="Mandvi" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🏖️</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Mandvi</h3>
+                    <p>Beaches, the Vijay Vilas Palace, and traditional shipbuilding yards.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/destinations/white-rann/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={dhordoMain} alt="White Rann" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🤍</span>
+                </div>
+                <div class="dest-content">
+                    <h3>White Rann</h3>
+                    <p>The dazzling white salt desert of Kutch — a must-see under the full moon.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/destinations/kalo-dungar/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={aViewOfTheGreatRann} alt="Kalo Dungar" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">⛰️</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Kalo Dungar</h3>
+                    <p>Kutch's highest point, with panoramic views over the Great Rann.</p>
+                </div>
+            </a>
+
+            <a href="#" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={history} alt="Road to Heaven" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🛣️</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Road to Heaven</h3>
+                    <p>The famous stretch of road with white salt desert on either side.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/destinations/mata-na-madh/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={mataNaMadh1} alt="Mata na Madh" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🛕</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Mata na Madh</h3>
+                    <p>Ashapura Mata Temple — a revered pilgrimage site near Bhuj.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/destinations/dholavira/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={dholavira4} alt="Dholavira" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🏺</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Dholavira</h3>
+                    <p>UNESCO World Heritage Harappan archaeological site.</p>
+                </div>
+            </a>
+
+            <a href="https://travelkutch.com/rann-utsav-2026/" target="_blank" rel="noopener" class="dest-card">
+                <div class="dest-img-wrap">
+                    <Image src={rannUtsavMain1} alt="Rann Utsav 2026" loading="lazy" onerror="this.parentElement.style.display='none'" />
+                    <span class="dest-icon">🎪</span>
+                </div>
+                <div class="dest-content">
+                    <h3>Rann Utsav 2026</h3>
+                    <p>Kutch's famous winter festival on the white salt desert — tents, culture & cuisine.</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+        <div class="cta-card">
+            <h2>Plan Your Kutch Trip</h2>
+            <p>Reliable taxi & car rental with driver — 15 years of experience serving Kutch.</p>
+            <div class="cta-grid">
+                <a href="tel:9726156147" class="cta-item">
+                    <span>📞</span> Call 9726156147
+                </a>
+                <a href="tel:7433030330" class="cta-item">
+                    <span>📞</span> Call 7433030330
+                </a>
+                <a href="https://wa.me/919726156147" target="_blank" class="cta-item">
+                    <span>💬</span> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="seo-info-section" style="padding: 80px 20px; background: rgba(255,255,255,0.02); border-top: 1px solid var(--glass-border);">
+        <div class="wrap-wide" style="display: grid; gap: 40px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+            <div class="seo-block">
+                <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.3rem; color: var(--accent); margin-bottom: 20px;">Why Choose a Verified Taxi Service in Kutch?</h2>
+                <p style="color: var(--text-dim); line-height: 1.8; font-size: 1rem;">bhuj.kutchonline.com is your <strong>trusted local directory</strong> for finding verified taxi cab services across Kutch. Jay Dwarkadhish Travels has offered <strong>car rental with driver</strong> for 15 years, and their contact details are verified.</p>
+            </div>
+            <div class="seo-block">
+                <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.3rem; color: var(--accent); margin-bottom: 20px;">Looking for Taxi / Car Rental Near You in Bhuj?</h2>
+                <p style="color: var(--text-dim); line-height: 1.8; font-size: 1rem;">From the Innova and Innova Crysta to the Swift Dzire, Ertiga, Tempo Traveller, Urbania, and Mini Bus — Jay Dwarkadhish Travels has the right vehicle for both <strong>local sightseeing</strong> and <strong>outstation trips</strong>.</p>
+            </div>
+            <div class="seo-block">
+                <h2 style="font-family: 'Outfit', sans-serif; font-size: 1.3rem; color: var(--accent); margin-bottom: 20px;">Service Areas Across Kutch</h2>
+                <p style="color: var(--text-dim); line-height: 1.8; font-size: 1rem;">Jay Dwarkadhish Travels offers <strong>car rental with driver</strong> across Bhuj and all of Kutch — including Mandvi, Bhujodi, Dholavira, Nakhatrana, Anjar, Gandhidham, and nearby tourist destinations.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <a href="/" class="footer-logo">JAY DWARKADHISH TRAVELS</a>
+        <div class="footer-links">
+            <a href="/">Home</a>
+            <a href="/taxi-cab-services-in-bhuj.html/">Taxi Cab Services in Bhuj</a>
+            <a href="/offers/">Offers</a>
+            <a href="/about/">About</a>
+            <a href="/about-bhuj/">About Bhuj</a>
+        </div>
+        <p class="copy">© 2026 Jay Dwarkadhish Travels. All rights reserved. <br> Listed on bhuj.kutchonline.com</p>
+    </footer>
+
+    <a href="tel:9726156147" class="floating-call-btn" aria-label="Call Jay Dwarkadhish Travels now">📞</a>
+
+<script is:inline type="text/javascript">
+  var cId =  "308597";
+
+  (function(d, t) {
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = (document.location.protocol == "https:" ? "https://cdn0.cuelinks.com/js/" : "http://cdn0.cuelinks.com/js/") + "cuelinksv2.js";
+    document.getElementsByTagName("body")[0].appendChild(s);
+  }());
+</script>
+</ClientLayout>

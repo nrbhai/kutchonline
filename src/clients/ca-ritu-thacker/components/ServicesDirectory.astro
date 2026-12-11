@@ -1,0 +1,351 @@
+---
+import { SERVICES, PRACTICE, buildWhatsAppUrl } from '../data/practice';
+import Icons from './Icons.astro';
+
+// Account heads, in ledger order. This ledger replaces the former
+// "Focus" pillars section, which listed the same ten services twice.
+const heads = [
+  {
+    key: 'tax',
+    label: 'Tax and GST',
+    description: 'Returns, tax planning, TDS and GST filing for individuals, traders, professionals and companies.',
+  },
+  {
+    key: 'audit',
+    label: 'Audit and accounting',
+    description: 'Books kept up to date, checks on how money moves through the business, and statutory and tax audits.',
+  },
+  {
+    key: 'finance',
+    label: 'Finance and trade',
+    description: 'Project reports and CMA data for bank loans, advice on business structure, and IEC registration for importers and exporters.',
+  },
+  {
+    key: 'legal',
+    label: 'Certificates and agreements',
+    description: 'CA certificates for banks, visas and tenders, Form 15CA/15CB for remittances, and partnership deeds and agreements.',
+  },
+].map((h) => ({
+  ...h,
+  services: SERVICES.filter((s) => s.category === h.key),
+}));
+
+const askText = (title: string) => `Hello ${PRACTICE.name}, I would like help with ${title}.`;
+---
+
+<section id="services" class="section services">
+  <div class="container">
+    <div class="services-top">
+      <h2 class="section-title">Services</h2>
+      <p class="section-intro">
+        Ten areas of work, grouped the way a ledger groups accounts. Open any one to
+        see what’s included and which documents to keep ready. Tick the ones you
+        already have and they’re added to your WhatsApp message.
+      </p>
+    </div>
+
+    <div class="heads">
+      {heads.map((head) => (
+        <div class="head">
+          <div class="head-label">
+            <h3>{head.label}</h3>
+            <p>{head.description}</p>
+          </div>
+
+          <div class="entries">
+            {head.services.map((service) => (
+              <details class="entry" data-service={service.title}>
+                <summary>
+                  <span class="entry-icon" aria-hidden="true">
+                    <Icons name={service.icon} size={20} />
+                  </span>
+                  <span class="entry-main">
+                    <strong>{service.title}</strong>
+                    <span>{service.idealFor}</span>
+                  </span>
+                  <span class="entry-toggle" aria-hidden="true"></span>
+                </summary>
+
+                <div class="entry-body">
+                  <p class="entry-summary">{service.summary}</p>
+
+                  <div class="entry-cols">
+                    <div>
+                      <h4>What’s included</h4>
+                      <ul class="included">
+                        {service.deliverables.map((d) => (
+                          <li>
+                            <Icons name="check" size={15} />
+                            <span>{d}</span>
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    <fieldset class="docs">
+                      <legend>Documents to keep ready</legend>
+                      {service.documents.map((doc) => (
+                        <label>
+                          <input type="checkbox" value={doc} />
+                          <span>{doc}</span>
+                        </label>
+                      ))}
+                    </fieldset>
+                  </div>
+
+                  <a
+                    href={buildWhatsAppUrl(askText(service.title))}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-ink entry-ask"
+                  >
+                    <Icons name="whatsapp" size={18} class="wa-dot" />
+                    <span>Ask about {service.title}</span>
+                  </a>
+                </div>
+              </details>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<script define:vars={{ practiceName: PRACTICE.name, base: PRACTICE.whatsappBaseUrl }}>
+  document.querySelectorAll('.entry').forEach((entry) => {
+    const title = entry.getAttribute('data-service');
+    const link = entry.querySelector('.entry-ask');
+    const boxes = entry.querySelectorAll('input[type="checkbox"]');
+    if (!link || !title) return;
+
+    const update = () => {
+      const ready = Array.from(boxes).filter((b) => b.checked).map((b) => `- ${b.value}`);
+      const lines = [`Hello ${practiceName}, I would like help with ${title}.`];
+      if (ready.length) lines.push('', 'I already have:', ...ready);
+      link.setAttribute('href', `${base}?text=${encodeURIComponent(lines.join('\n'))}`);
+    };
+
+    boxes.forEach((b) => b.addEventListener('change', update));
+  });
+</script>
+
+<style>
+  .services { background: var(--surface); }
+
+  .services-top { max-width: 760px; }
+
+  .heads {
+    margin-top: clamp(2rem, 4vw, 3rem);
+  }
+
+  .head {
+    display: grid;
+    gap: 1rem 2.5rem;
+    padding-block: 2rem;
+    border-bottom: 1px solid var(--soft-line);
+    box-shadow: 0 1px 0 var(--nm-light);
+  }
+
+  .head:last-child { border-bottom: 0; box-shadow: none; }
+
+  @media (min-width: 900px) {
+    .head { grid-template-columns: 280px minmax(0, 1fr); }
+    .head-label { position: sticky; top: 6rem; align-self: start; }
+  }
+
+  .head-label h3 {
+    font-size: 1.2rem;
+    color: var(--madder);
+  }
+
+  .head-label p {
+    margin-top: 0.5rem;
+    font-size: 0.93rem;
+    color: var(--ink-soft);
+    max-width: 40ch;
+  }
+
+  .entries {
+    display: grid;
+    gap: 1.1rem;
+  }
+
+  .entry {
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--raised-sm);
+    transition: box-shadow 0.2s ease;
+  }
+
+  .entry:hover,
+  .entry[open] { box-shadow: var(--raised); }
+
+  .entry summary {
+    display: grid;
+    grid-template-columns: 2.5rem minmax(0, 1fr) 2.25rem;
+    align-items: center;
+    gap: 0.9rem;
+    min-height: 72px;
+    padding: 0.9rem 1rem;
+    cursor: pointer;
+    list-style: none;
+    border-radius: var(--radius);
+  }
+
+  .entry summary::-webkit-details-marker { display: none; }
+
+  .entry-icon {
+    display: grid;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    box-shadow: var(--inset-sm);
+  }
+
+  .entry-main {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+  }
+
+  .entry-main strong {
+    font-size: 1.08rem;
+    font-weight: 700;
+    font-stretch: 112%;
+  }
+
+  .entry-main span {
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+
+  /* Plus that turns into a minus: shows the row's open state. */
+  .entry-toggle {
+    position: relative;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    box-shadow: var(--raised-sm);
+    transition: box-shadow 0.15s ease;
+  }
+
+  .entry[open] .entry-toggle { box-shadow: var(--inset-sm); }
+
+  .entry-toggle::before,
+  .entry-toggle::after {
+    content: '';
+    position: absolute;
+    inset: calc(50% - 1px) 0.65rem auto;
+    height: 2px;
+    background: var(--ink);
+    transition: transform 0.2s ease;
+  }
+
+  .entry-toggle::after { transform: rotate(90deg); }
+  .entry[open] .entry-toggle::after { transform: rotate(0deg); }
+
+  .entry-body {
+    padding: 0.25rem 1rem 1.4rem calc(2.5rem + 1.9rem);
+  }
+
+  @media (max-width: 599px) {
+    .entry-body { padding-left: 1rem; }
+  }
+
+  .entry-summary {
+    max-width: 62ch;
+    color: var(--ink-soft);
+  }
+
+  .entry-cols {
+    display: grid;
+    gap: 1.25rem 2rem;
+    margin-top: 1.1rem;
+  }
+
+  @media (min-width: 700px) {
+    .entry-cols { grid-template-columns: 1fr 1fr; }
+  }
+
+  .entry-cols h4,
+  .docs legend {
+    margin: 0 0 0.5rem;
+    padding: 0;
+    font-size: 0.95rem;
+    font-weight: 700;
+  }
+
+  .included {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.45rem;
+  }
+
+  .included li {
+    display: grid;
+    grid-template-columns: 1rem minmax(0, 1fr);
+    gap: 0.55rem;
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+
+  .included :global(svg) { margin-top: 0.2rem; color: var(--madder); }
+
+  .docs {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    display: grid;
+    gap: 0.15rem;
+  }
+
+  .docs label {
+    display: grid;
+    grid-template-columns: 1.3rem minmax(0, 1fr);
+    gap: 0.6rem;
+    align-items: start;
+    padding: 0.45rem 0;
+    font-size: 0.94rem;
+    line-height: 1.45;
+    cursor: pointer;
+  }
+
+  /* Soft pressed-in well; fills indigo with a check when ticked. */
+  .docs input {
+    appearance: none;
+    display: grid;
+    place-items: center;
+    width: 1.3rem;
+    height: 1.3rem;
+    margin: 0.05rem 0 0;
+    border-radius: 6px;
+    background: var(--surface);
+    box-shadow: var(--inset-sm);
+    cursor: pointer;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .docs input::after {
+    content: '';
+    width: 0.35rem;
+    height: 0.65rem;
+    margin-top: -0.15rem;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg) scale(0);
+    transition: transform 0.15s ease;
+  }
+
+  .docs input:checked {
+    background: var(--ink);
+    box-shadow: var(--raised-sm);
+  }
+
+  .docs input:checked::after { transform: rotate(45deg) scale(1); }
+
+  .entry-ask { margin-top: 1.35rem; }
+</style>

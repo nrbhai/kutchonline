@@ -1,0 +1,2041 @@
+---
+// JD Consultant - a paid client page hosted here (it is his page on this directory, not
+// his own website), so it is indexable and self-canonical to bhuj.kutchonline.com.
+// It has NO gtag, unlike the other three; adding one would start
+// tracking this client's visitors without consent.
+// 
+// Every image stays in public/assets/jdconsultant/images/ rather than moving to
+// src/. Nine of the eleven are referenced from JS string literals inside
+// onclick="openLightbox('/assets/jdconsultant/images/...')", which astro:assets cannot rewrite,
+// so moving them would break the gallery lightbox. They were re-encoded in
+// place instead. The relative lightbox paths resolve against /jdconsultant/,
+// which is why this copy - not the jdconsultant.html one - is the survivor.
+import ClientLayout from "../../layouts/ClientLayout.astro";
+---
+<ClientLayout
+  title="Insurance Agent in Bhuj – JD Consultant | Mediclaim & Financial Advisor"
+  description="JD Consultant is a trusted Insurance Agent in Bhuj led by Bhargav Thacker (7x MDRT). Your local expert for Mediclaim, Life, Health & General Insurance and Mutual Funds — 1500+ families insured, 15+ years of service in Bhuj, Kutch."
+  canonical="https://bhuj.kutchonline.com/jdconsultant.html"
+  themeColor="#0F4C81"
+  siteChrome={true}
+  bodyClass="page-user-webpage bg-white text-gray-800"
+>
+<Fragment slot="head" is:raw>
+    <meta name="keywords" content="insurance agent in bhuj, insurance agent near me, mediclaim near me, insurance near me, health insurance agent in bhuj, mediclaim agent in bhuj, best insurance agent in bhuj, financial advisor in bhuj, mutual fund advisor in bhuj, life insurance agent near me, LIC agent bhuj, insurance agent bhuj kutch, financial consultant bhuj, Bajaj Life Insurance, Care Health Insurance">
+    <meta name="author" content="JD Consultant - Mr. Bhargav Thacker">
+    <link rel="icon" type="image/svg+xml" href="/assets/jdconsultant/images/jd-logo.svg">
+
+    <!-- Geo-Targeting Meta Tags -->
+    <meta name="geo.region" content="IN-GJ">
+    <meta name="geo.placename" content="Bhuj">
+    <meta name="geo.position" content="23.2420;69.6669">
+    <meta name="ICBM" content="23.2420, 69.6669">
+
+    <!-- Canonical URL -->
+
+    <!-- OpenGraph Tags -->
+    <meta property="og:title" content="JD Consultant - Insurance Agent in Bhuj | Mediclaim & Financial Advisor">
+    <meta property="og:description" content="Your trusted Insurance Agent in Bhuj for Mediclaim, Life, Health & General Insurance and Mutual Funds. 1500+ families insured, 7x MDRT Award Winner, 15+ years of experience.">
+    <meta property="og:type" content="business.business">
+    <meta property="og:url" content="https://bhuj.kutchonline.com/jdconsultant.html">
+    <meta property="og:image" content="https://bhuj.kutchonline.com/assets/jdconsultant/images/mainphoto.jpg">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:site_name" content="JD Consultant">
+
+    <!-- Twitter Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="JD Consultant - Insurance Agent in Bhuj | Mediclaim Expert">
+    <meta name="twitter:description" content="Trusted Insurance Agent in Bhuj for Mediclaim, Life, Health & General Insurance and Mutual Funds. 1500+ families insured, 7x MDRT Award Winner.">
+    <meta name="twitter:image" content="https://bhuj.kutchonline.com/assets/jdconsultant/images/mainphoto.jpg">
+
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        :root {
+            --primary: #0B2E4F;
+            --primary-light: #0F4C81;
+            --secondary: #1E88E5;
+            --accent: #14B8A6;
+            --gold: #D4AF37;
+        }
+
+        body {
+            scroll-behavior: smooth;
+            background-color: #FBFBFD;
+        }
+
+        /* Noise texture overlay for depth */
+        .noise-overlay::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            opacity: 0.05;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Glassmorphism */
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-20px);
+            }
+        }
+
+        @keyframes pulse-ring {
+            0% {
+                box-shadow: 0 0 0 0 rgba(30, 136, 229, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 20px rgba(30, 136, 229, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(30, 136, 229, 0);
+            }
+        }
+
+        .blue-glow {
+            box-shadow: 0 0 24px rgba(30, 136, 229, 0.25), inset 0 0 20px rgba(30, 136, 229, 0.06);
+            transition: box-shadow 0.3s ease;
+        }
+
+        .blue-glow:hover {
+            box-shadow: 0 0 36px rgba(30, 136, 229, 0.45), inset 0 0 24px rgba(30, 136, 229, 0.1);
+        }
+
+        @keyframes countUp {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in-left {
+            animation: slideInLeft 0.8s ease-out forwards;
+        }
+
+        .animate-slide-in-right {
+            animation: slideInRight 0.8s ease-out forwards;
+        }
+
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .animate-pulse-ring {
+            animation: pulse-ring 2s infinite;
+        }
+
+        /* Scroll Animations */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .scroll-animate.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gradient Background */
+        .gradient-bg {
+            background: linear-gradient(135deg, #0B2E4F 0%, #0F4C81 55%, #1E88E5 100%);
+        }
+
+        .mesh-bg {
+            background:
+                radial-gradient(at 15% 20%, rgba(30, 136, 229, 0.55) 0px, transparent 50%),
+                radial-gradient(at 85% 0%, rgba(20, 184, 166, 0.35) 0px, transparent 45%),
+                radial-gradient(at 80% 90%, rgba(212, 175, 55, 0.25) 0px, transparent 50%),
+                linear-gradient(160deg, #071B30 0%, #0B2E4F 45%, #0F4C81 100%);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #0B2E4F 0%, #1E88E5 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .surface-card {
+            background: #FFFFFF;
+            border: 1px solid rgba(15, 76, 129, 0.06);
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 12px 32px -16px rgba(11, 46, 79, 0.12);
+        }
+
+        /* Top accent line + glow for service cards */
+        .top-accent {
+            border-top-width: 3px;
+            border-top-style: solid;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .top-accent-blue {
+            border-top-color: #1E88E5;
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 12px 32px -16px rgba(11, 46, 79, 0.12), 0 -6px 18px -6px rgba(30, 136, 229, 0.45);
+        }
+
+        .top-accent-green {
+            border-top-color: #10B981;
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 12px 32px -16px rgba(11, 46, 79, 0.12), 0 -6px 18px -6px rgba(16, 185, 129, 0.45);
+        }
+
+        .top-accent-orange {
+            border-top-color: #F97316;
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 12px 32px -16px rgba(11, 46, 79, 0.12), 0 -6px 18px -6px rgba(249, 115, 22, 0.45);
+        }
+
+        .top-accent-purple {
+            border-top-color: #9333EA;
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 12px 32px -16px rgba(11, 46, 79, 0.12), 0 -6px 18px -6px rgba(147, 51, 234, 0.45);
+        }
+
+        .top-accent-blue:hover {
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 16px 36px -14px rgba(11, 46, 79, 0.16), 0 -6px 26px -4px rgba(30, 136, 229, 0.65);
+        }
+
+        .top-accent-green:hover {
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 16px 36px -14px rgba(11, 46, 79, 0.16), 0 -6px 26px -4px rgba(16, 185, 129, 0.65);
+        }
+
+        .top-accent-orange:hover {
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 16px 36px -14px rgba(11, 46, 79, 0.16), 0 -6px 26px -4px rgba(249, 115, 22, 0.65);
+        }
+
+        .top-accent-purple:hover {
+            box-shadow: 0 1px 2px rgba(11, 46, 79, 0.04), 0 16px 36px -14px rgba(11, 46, 79, 0.16), 0 -6px 26px -4px rgba(147, 51, 234, 0.65);
+        }
+
+        .accent-bar {
+            width: 44px;
+            height: 4px;
+            border-radius: 999px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--secondary);
+        }
+
+        /* Hero Image Frame */
+        .image-frame {
+            position: relative;
+            border-radius: 24px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #D4AF37 0%, #1E88E5 100%);
+            padding: 3px;
+            aspect-ratio: 4 / 5;
+            max-height: 560px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 1023px) {
+            .image-frame {
+                max-height: 480px;
+            }
+        }
+
+        @media (max-width: 639px) {
+            .image-frame {
+                max-height: 400px;
+            }
+        }
+
+        .image-frame::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent 30%, rgba(212, 175, 55, 0.1) 50%, transparent 70%);
+            animation: shimmer 3s infinite;
+            z-index: 1;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translate(-100%, -100%) rotate(45deg);
+            }
+            100% {
+                transform: translate(100%, 100%) rotate(45deg);
+            }
+        }
+
+        .image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 18px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Hover Effects */
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(15, 76, 129, 0.2);
+        }
+
+        /* Lightbox */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 9999;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 90vw;
+            max-height: 90vh;
+            margin: auto;
+        }
+
+        .lightbox-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 10px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: white;
+            font-size: 32px;
+            cursor: pointer;
+            z-index: 10000;
+            background: rgba(0, 0, 0, 0.5);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .lightbox-close:hover {
+            background: rgba(0, 0, 0, 0.8);
+            transform: rotate(90deg);
+        }
+
+        /* Sticky Navigation */
+        nav {
+            transition: all 0.3s ease;
+        }
+
+        nav.sticky {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+        }
+
+        /* Floating Buttons */
+        .floating-btn {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 100;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .floating-whatsapp {
+            bottom: 80px;
+            right: 20px;
+            background: #25D366;
+        }
+
+        .floating-call {
+            bottom: 150px;
+            right: 20px;
+            background: #1E88E5;
+        }
+
+        .floating-top {
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .floating-top.show {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        /* Accordion */
+        .accordion-item {
+            margin-bottom: 12px;
+            border: 1px solid #E5E7EB;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .accordion-item:hover {
+            box-shadow: 0 4px 12px rgba(15, 76, 129, 0.1);
+        }
+
+        .accordion-header {
+            padding: 18px;
+            background: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+
+        .accordion-header:hover {
+            background: #F9FAFB;
+        }
+
+        .accordion-header.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .accordion-icon {
+            font-size: 18px;
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-header.active .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            background: #F9FAFB;
+        }
+
+        .accordion-content.active {
+            max-height: 500px;
+            padding: 18px;
+        }
+
+        /* Masonry Gallery */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+            cursor: pointer;
+            aspect-ratio: 1;
+            background: #F0F0F0;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 76, 129, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 10;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay i {
+            font-size: 32px;
+            color: white;
+        }
+
+        .gallery-caption {
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            padding: 10px 14px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(to top, rgba(11, 46, 79, 0.85), transparent);
+            z-index: 5;
+        }
+
+        .lightbox-caption {
+            color: white;
+            text-align: center;
+            margin-top: 12px;
+        }
+
+        .lightbox-caption h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+        }
+
+        .lightbox-caption p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 4px;
+        }
+
+        /* Counter Animation */
+        .counter {
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        /* Form Styles */
+        input, textarea, select {
+            transition: all 0.3s ease;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(30, 136, 229, 0.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .counter {
+                font-size: 2rem;
+            }
+
+            .floating-whatsapp {
+                bottom: 70px;
+                right: 15px;
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+
+            .floating-call {
+                bottom: 130px;
+                right: 15px;
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+
+            .floating-top {
+                bottom: 10px;
+                right: 15px;
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</Fragment>
+
+
+    <!-- Navigation -->
+    <nav class="w-full bg-white/50 backdrop-blur-md border-b border-white/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-2">
+                    <img src="/assets/jdconsultant/images/jd-logo.svg" alt="JD Consultant logo" class="w-9 h-9 rounded-xl object-contain shadow-lg shadow-blue-900/20">
+                    <div>
+                        <p class="font-display text-lg font-bold text-gray-900 tracking-tight">JD Consultant</p>
+                        <p class="text-[11px] font-medium text-gray-500 tracking-wide">Financial Advisor</p>
+                    </div>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="font-display text-sm font-medium tracking-wide text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="#about" class="font-display text-sm font-medium tracking-wide text-gray-700 hover:text-blue-600 transition">About</a>
+                    <a href="#services" class="font-display text-sm font-medium tracking-wide text-gray-700 hover:text-blue-600 transition">Services</a>
+                    <a href="#gallery" class="font-display text-sm font-medium tracking-wide text-gray-700 hover:text-blue-600 transition">Gallery</a>
+                    <a href="#contact" class="font-display text-sm font-medium tracking-wide text-gray-700 hover:text-blue-600 transition">Contact</a>
+                    <button class="font-display text-sm gradient-bg text-white px-5 py-2 rounded-xl hover-lift shadow-md shadow-blue-900/10" onclick="scrollToContact()">Book Now</button>
+                </div>
+
+                <button class="md:hidden text-gray-700 text-2xl" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden pb-4 space-y-2">
+                <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600">Services</a>
+                <a href="#gallery" class="block py-2 text-gray-700 hover:text-blue-600">Gallery</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600">Contact</a>
+                <button class="gradient-bg text-white px-6 py-2 rounded-lg w-full" onclick="scrollToContact()">Book Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative py-14 lg:py-20 mesh-bg text-white overflow-hidden noise-overlay">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-white opacity-5 rounded-full -mr-48 -mt-48"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-white opacity-5 rounded-full -ml-40 -mb-40"></div>
+        <div class="absolute inset-0 opacity-[0.04]" style="background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px); background-size: 48px 48px;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
+                <!-- Left Content -->
+                <div class="space-y-6 animate-slide-in-left">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            <i class="fas fa-trophy text-yellow-300"></i>15+ Years of Excellence &middot; 7x MDRT
+                        </div>
+                        <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white px-4 py-2 rounded-full text-sm font-semibold">
+                            <i class="fas fa-location-dot text-cyan-300"></i>Insurance Agent in Bhuj
+                        </div>
+                    </div>
+
+                    <h1 class="font-display text-5xl lg:text-6xl font-extrabold leading-[1.05]">
+                        Secure Your Family.
+                        <br>Protect What Matters.
+                        <br><span class="bg-gradient-to-r from-cyan-300 via-sky-200 to-amber-200 bg-clip-text text-transparent">Build Your Wealth.</span>
+                    </h1>
+
+                    <p class="text-lg text-blue-100/90 leading-relaxed max-w-lg">
+                        Your trusted insurance agent in Bhuj — helping families and businesses find the right Mediclaim, Life, Health &amp; General Insurance, plus Mutual Funds, for more than 15 years.
+                    </p>
+
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="eyebrow bg-white/10 border border-white/15 text-white px-3 py-1.5 rounded-full text-xs"><i class="fas fa-shield-heart text-cyan-300"></i> Life Insurance</span>
+                        <span class="eyebrow bg-white/10 border border-white/15 text-white px-3 py-1.5 rounded-full text-xs"><i class="fas fa-user-doctor text-cyan-300"></i> Health Insurance</span>
+                        <span class="eyebrow bg-white/10 border border-white/15 text-white px-3 py-1.5 rounded-full text-xs"><i class="fas fa-car-burst text-cyan-300"></i> General Insurance</span>
+                        <span class="eyebrow bg-white/10 border border-white/15 text-white px-3 py-1.5 rounded-full text-xs"><i class="fas fa-chart-line text-cyan-300"></i> Mutual Funds</span>
+                    </div>
+
+                    <div class="grid grid-cols-3 gap-3 pt-2">
+                        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-3 text-center hover-lift">
+                            <div class="w-9 h-9 mx-auto mb-1.5 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-lg flex items-center justify-center shadow-lg shadow-yellow-500/30">
+                                <i class="fas fa-star text-sm"></i>
+                            </div>
+                            <p class="font-bold text-white text-sm leading-tight">15+ Years</p>
+                            <p class="text-xs text-blue-100/80">Experience</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-3 text-center hover-lift">
+                            <div class="w-9 h-9 mx-auto mb-1.5 bg-gradient-to-br from-red-400 to-red-600 rounded-lg flex items-center justify-center shadow-lg shadow-red-500/30">
+                                <i class="fas fa-trophy text-sm"></i>
+                            </div>
+                            <p class="font-bold text-white text-sm leading-tight">7x MDRT</p>
+                            <p class="text-xs text-blue-100/80">Award Winner</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur border border-white/20 rounded-xl px-3 py-3 text-center hover-lift">
+                            <div class="w-9 h-9 mx-auto mb-1.5 bg-gradient-to-br from-blue-400 to-blue-600 rounded-lg flex items-center justify-center shadow-lg shadow-blue-500/30">
+                                <i class="fas fa-medal text-sm"></i>
+                            </div>
+                            <p class="font-bold text-white text-sm leading-tight">2x Double MDRT</p>
+                            <p class="text-xs text-blue-100/80">Distinction</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <button onclick="callNow()" class="bg-white text-[#0B2E4F] font-semibold px-8 py-3 rounded-xl hover-lift flex items-center justify-center gap-2 shadow-xl shadow-black/10">
+                            <i class="fas fa-phone"></i> Call Now
+                        </button>
+                        <button onclick="scrollToContact()" class="border-2 border-white/70 text-white font-semibold px-8 py-3 rounded-xl hover:bg-white/10 transition">
+                            <i class="fas fa-calendar mr-2"></i> Book Consultation
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Content - Image -->
+                <div class="relative animate-slide-in-right">
+                    <div class="image-frame">
+                        <img src="/assets/jdconsultant/images/mainphoto.jpg" alt="Mr. Bhargav Thacker - Insurance Agent and Financial Consultant in Bhuj">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">About Mr. Bhargav Thacker</h2>
+                <p class="text-blue-600 font-semibold text-sm tracking-wide uppercase">Insurance Agent &amp; Financial Advisor in Bhuj, Kutch</p>
+                <div class="w-20 h-1 gradient-bg mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="scroll-animate">
+                    <div class="space-y-6">
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            Mr. Bhargav Thacker has been serving clients in Bhuj and across Kutch since 2010 and has built a strong reputation as a trusted insurance agent, known for honest advice, ethical financial planning and long-term customer relationships.
+                        </p>
+
+                        <p class="text-lg text-gray-700 leading-relaxed">
+                            His expertise includes Life Insurance, Health Insurance, General Insurance and Mutual Fund investments — including specialised offerings from Bajaj Life Insurance and Care Health Insurance. He believes financial planning should be simple, transparent and personalized for every family.
+                        </p>
+
+                        <div class="space-y-4 pt-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center text-white flex-shrink-0 mt-1">
+                                    <i class="fas fa-check text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">15+ Years Experience</h3>
+                                    <p class="text-gray-600">Trusted by 1000+ families for financial planning</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center text-white flex-shrink-0 mt-1">
+                                    <i class="fas fa-heart text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">Ethical Approach</h3>
+                                    <p class="text-gray-600">Honest advice and transparent practices</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-lg flex items-center justify-center text-white flex-shrink-0 mt-1">
+                                    <i class="fas fa-globe text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-900 mb-1">International Exposure</h3>
+                                    <p class="text-gray-600">Attended international conferences globally</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-animate">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 border border-blue-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-8">Areas of Expertise</h3>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-xl hover-lift surface-card">
+                                <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-shield-alt text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Life Insurance</h4>
+                                    <p class="text-sm text-gray-600">Family protection & wealth creation</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-xl hover-lift surface-card">
+                                <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-clinic-medical text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Health Insurance</h4>
+                                    <p class="text-sm text-gray-600">Mediclaim & critical illness coverage</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-xl hover-lift surface-card">
+                                <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-car-burst text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">General Insurance</h4>
+                                    <p class="text-sm text-gray-600">Motor, home, travel & fire coverage</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-4 p-4 bg-white rounded-xl hover-lift surface-card">
+                                <div class="w-12 h-12 gradient-bg rounded-xl flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-chart-line text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Mutual Funds</h4>
+                                    <p class="text-sm text-gray-600">SIP, lump sum & retirement planning</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="py-20 lg:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Achievements & Recognition</h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Achievement Card 1 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-white rounded-2xl p-8 h-full flex flex-col items-center text-center">
+                        <div class="w-20 h-20 gradient-bg rounded-full flex items-center justify-center text-white mb-6">
+                            <i class="fas fa-calendar-alt text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Since 2010</h3>
+                        <p class="text-gray-600 mb-4">Insurance Advisor & Financial Consultant</p>
+                        <p class="text-sm text-gray-500">Serving families with dedication and integrity</p>
+                    </div>
+                </div>
+
+                <!-- Achievement Card 2 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-white rounded-2xl p-8 h-full flex flex-col items-center text-center">
+                        <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-full flex items-center justify-center text-white mb-6">
+                            <i class="fas fa-star text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">7x MDRT</h3>
+                        <p class="text-gray-600 mb-4">Million Dollar Round Table</p>
+                        <p class="text-sm text-gray-500">Top 1% of insurance and financial professionals globally</p>
+                    </div>
+                </div>
+
+                <!-- Achievement Card 3 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-white rounded-2xl p-8 h-full flex flex-col items-center text-center">
+                        <div class="w-20 h-20 bg-gradient-to-br from-red-400 to-red-600 rounded-full flex items-center justify-center text-white mb-6">
+                            <i class="fas fa-medal text-3xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">2x Double MDRT</h3>
+                        <p class="text-gray-600 mb-4">Elite Professional Recognition</p>
+                        <p class="text-sm text-gray-500">Only top 0.1% achieve this distinction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- International Exposure -->
+            <div class="mt-16 scroll-animate">
+                <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-12 text-white">
+                    <h3 class="text-3xl font-bold mb-6 flex items-center gap-3">
+                        <i class="fas fa-globe text-4xl"></i> International Exposure & Conferences
+                    </h3>
+                    <p class="mb-8 text-lg">Delegate and speaker at international conferences. Visited multiple countries to enhance expertise and bring global best practices to clients.</p>
+
+                    <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="bg-white/20 backdrop-blur rounded-lg p-4 text-center">
+                            <i class="fas fa-kangaroo text-3xl mb-2"></i>
+                            <p class="font-semibold">Australia</p>
+                        </div>
+                        <div class="bg-white/20 backdrop-blur rounded-lg p-4 text-center">
+                            <i class="fas fa-beer text-3xl mb-2"></i>
+                            <p class="font-semibold">Germany</p>
+                        </div>
+                        <div class="bg-white/20 backdrop-blur rounded-lg p-4 text-center">
+                            <i class="fas fa-chess-piece text-3xl mb-2"></i>
+                            <p class="font-semibold">Switzerland</p>
+                        </div>
+                        <div class="bg-white/20 backdrop-blur rounded-lg p-4 text-center">
+                            <i class="fas fa-crown text-3xl mb-2"></i>
+                            <p class="font-semibold">United Kingdom</p>
+                        </div>
+                    </div>
+
+                    <p class="mt-6 text-sm opacity-90">+ Multiple countries across Asia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mediclaim Excellence Section -->
+    <section class="py-20 lg:py-32 bg-gradient-to-br from-[#0B2E4F] via-[#0F4C81] to-[#1E88E5] text-white relative overflow-hidden noise-overlay">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-[#1E88E5] opacity-25 rounded-full -mr-48 -mt-48 blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-[#0F4C81] opacity-30 rounded-full -ml-40 -mb-40 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-14 scroll-animate">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    <i class="fas fa-file-medical text-cyan-300"></i> Health Insurance Specialist
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 bg-gradient-to-r from-cyan-300 via-sky-200 to-blue-300 bg-clip-text text-transparent">We Are Masters of Mediclaim</h2>
+                <p class="text-lg text-blue-100/90 max-w-2xl mx-auto">
+                    Mediclaim isn't just one of our services — it's where we go the extra mile. From choosing the right cover to standing by you at claim time, families trust us to get it right.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-3 gap-6 mb-12">
+                <div class="scroll-animate hover-lift">
+                    <div class="blue-glow bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-8 text-center">
+                        <i class="fas fa-people-roof text-3xl text-cyan-300 mb-3"></i>
+                        <p class="stat-number font-display text-white">1500+</p>
+                        <p class="text-blue-100/90 font-medium mt-1">Families Insured with Us</p>
+                    </div>
+                </div>
+                <div class="scroll-animate hover-lift">
+                    <div class="blue-glow bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-8 text-center">
+                        <i class="fas fa-hand-holding-medical text-3xl text-cyan-300 mb-3"></i>
+                        <p class="stat-number font-display text-white">₹2 Cr+</p>
+                        <p class="text-blue-100/90 font-medium mt-1">Worth of Claims Passed</p>
+                    </div>
+                </div>
+                <div class="scroll-animate hover-lift">
+                    <div class="blue-glow bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-8 text-center">
+                        <i class="fas fa-check-double text-3xl text-cyan-300 mb-3"></i>
+                        <p class="stat-number font-display text-white">140+</p>
+                        <p class="text-blue-100/90 font-medium mt-1">Claims Successfully Settled</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center scroll-animate">
+                <p class="text-blue-100/80 max-w-3xl mx-auto mb-6">
+                    Behind every number is a family that got the treatment they needed without worrying about the bill. When it's time to file a claim, we don't disappear — we handle the paperwork, follow up with the hospital and insurer, and make sure you get what you're entitled to.
+                </p>
+                <button onclick="scrollToContact()" class="bg-white text-[#0B2E4F] font-semibold px-8 py-3 rounded-xl hover-lift inline-flex items-center gap-2 shadow-xl shadow-black/10 animate-pulse-ring">
+                    <i class="fas fa-shield-heart"></i> Get Your Mediclaim Cover
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="py-20 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Career Timeline</h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full gradient-bg top-0"></div>
+
+                <div class="space-y-12">
+                    <!-- Timeline Item 1 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2 md:text-right pr-0 md:pr-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2010</h3>
+                                <p class="text-gray-600 mt-2">Started Financial Advisory Career</p>
+                            </div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2"></div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2"></div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2 md:text-left pl-0 md:pl-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2013</h3>
+                                <p class="text-gray-600 mt-2">Achieved First MDRT Recognition</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2 md:text-right pr-0 md:pr-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2015</h3>
+                                <p class="text-gray-600 mt-2">Attended International Conferences</p>
+                            </div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2"></div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2"></div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2 md:text-left pl-0 md:pl-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2018</h3>
+                                <p class="text-gray-600 mt-2">Expanded Financial Planning Services</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 5 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2 md:text-right pr-0 md:pr-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2022</h3>
+                                <p class="text-gray-600 mt-2">Achieved Double MDRT Status</p>
+                            </div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2"></div>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 6 -->
+                    <div class="scroll-animate">
+                        <div class="md:flex items-center gap-8">
+                            <div class="md:w-1/2"></div>
+                            <div class="hidden md:flex w-6 h-6 gradient-bg rounded-full absolute left-1/2 transform -translate-x-1/2 ring-4 ring-white"></div>
+                            <div class="md:w-1/2 md:text-left pl-0 md:pl-8">
+                                <h3 class="text-2xl font-bold text-gray-900">2026</h3>
+                                <p class="text-gray-600 mt-2">Trusted Financial Advisor for Life</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 lg:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <span class="eyebrow text-blue-600">What We Offer</span>
+                <h2 class="text-4xl lg:text-5xl font-bold mt-3 mb-4 gradient-text">Professional Services</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Comprehensive financial solutions tailored to your family's unique needs</p>
+                <div class="accent-bar gradient-bg mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service Card 1: Life Insurance -->
+                <div class="scroll-animate hover-lift">
+                    <div class="surface-card top-accent top-accent-blue rounded-2xl overflow-hidden h-full flex flex-col">
+                        <div class="h-28 flex items-center justify-center bg-gradient-to-br from-[#0B2E4F] to-[#1E88E5] relative overflow-hidden">
+                            <i class="fas fa-heart text-6xl text-white opacity-20"></i>
+                        </div>
+
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Life Insurance</h3>
+                            <p class="text-gray-600 mb-5 text-sm">Secure your family's financial future with comprehensive coverage</p>
+
+                            <div class="mb-5">
+                                <h4 class="font-semibold text-gray-900 mb-3 text-xs uppercase tracking-wide text-gray-500">Insurance Partners</h4>
+                                <div class="space-y-2">
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>LIC</p>
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>Bajaj Allianz Life</p>
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>Bajaj Life Insurance</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-4 border-t">
+                                <h4 class="font-semibold text-gray-900 mb-1 text-xs uppercase tracking-wide text-gray-500">Key Features</h4>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-shield-alt text-blue-600 mr-2"></i>Family Protection</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-book text-blue-600 mr-2"></i>Child Education</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-chair text-blue-600 mr-2"></i>Retirement Planning</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-coins text-blue-600 mr-2"></i>Wealth Creation</p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6">
+                            <button onclick="scrollToContact()" class="w-full gradient-bg text-white font-semibold py-2.5 rounded-xl hover-lift text-sm">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 2: Health Insurance -->
+                <div class="scroll-animate hover-lift">
+                    <div class="surface-card top-accent top-accent-green rounded-2xl overflow-hidden h-full flex flex-col">
+                        <div class="h-28 flex items-center justify-center bg-gradient-to-br from-emerald-600 to-teal-500 relative overflow-hidden">
+                            <i class="fas fa-clinic-medical text-6xl text-white opacity-20"></i>
+                        </div>
+
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Health Insurance</h3>
+                            <p class="text-gray-600 mb-5 text-sm">Comprehensive health coverage to protect you and your family</p>
+
+                            <div class="mb-5">
+                                <h4 class="font-semibold text-gray-900 mb-3 text-xs uppercase tracking-wide text-gray-500">Insurance Partner</h4>
+                                <div class="space-y-2">
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>Care Health Insurance</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-4 border-t">
+                                <h4 class="font-semibold text-gray-900 mb-1 text-xs uppercase tracking-wide text-gray-500">Key Features</h4>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-file-medical text-blue-600 mr-2"></i>Mediclaim Coverage</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-hospital text-blue-600 mr-2"></i>Cashless Hospitals</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-heartbeat text-blue-600 mr-2"></i>Critical Illness</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-people-carry text-blue-600 mr-2"></i>Family Floater</p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6">
+                            <button onclick="scrollToContact()" class="w-full gradient-bg text-white font-semibold py-2.5 rounded-xl hover-lift text-sm">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 3: General Insurance -->
+                <div class="scroll-animate hover-lift">
+                    <div class="surface-card top-accent top-accent-orange rounded-2xl overflow-hidden h-full flex flex-col">
+                        <div class="h-28 flex items-center justify-center bg-gradient-to-br from-amber-500 to-orange-600 relative overflow-hidden">
+                            <i class="fas fa-car-burst text-6xl text-white opacity-20"></i>
+                        </div>
+
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">General Insurance</h3>
+                            <p class="text-gray-600 mb-5 text-sm">Protect your vehicle, home, travel and business against everyday risks</p>
+
+                            <div class="mb-5">
+                                <h4 class="font-semibold text-gray-900 mb-3 text-xs uppercase tracking-wide text-gray-500">Coverage Options</h4>
+                                <div class="space-y-2">
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>All Leading General Insurers</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-4 border-t">
+                                <h4 class="font-semibold text-gray-900 mb-1 text-xs uppercase tracking-wide text-gray-500">Key Features</h4>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-car text-blue-600 mr-2"></i>Motor Insurance</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-house-fire text-blue-600 mr-2"></i>Home &amp; Fire Cover</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-plane text-blue-600 mr-2"></i>Travel Insurance</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-briefcase text-blue-600 mr-2"></i>Business &amp; Shop Cover</p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6">
+                            <button onclick="scrollToContact()" class="w-full gradient-bg text-white font-semibold py-2.5 rounded-xl hover-lift text-sm">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Card 4: Mutual Funds -->
+                <div class="scroll-animate hover-lift">
+                    <div class="surface-card top-accent top-accent-purple rounded-2xl overflow-hidden h-full flex flex-col">
+                        <div class="h-28 flex items-center justify-center bg-gradient-to-br from-indigo-600 to-purple-600 relative overflow-hidden">
+                            <i class="fas fa-chart-line text-6xl text-white opacity-20"></i>
+                        </div>
+
+                        <div class="p-6 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Mutual Funds</h3>
+                            <p class="text-gray-600 mb-5 text-sm">Diversified investment options for wealth creation and financial goals</p>
+
+                            <div class="mb-5">
+                                <h4 class="font-semibold text-gray-900 mb-3 text-xs uppercase tracking-wide text-gray-500">Investment Options</h4>
+                                <div class="space-y-2">
+                                    <p class="text-gray-700 text-sm font-medium"><i class="fas fa-check-circle text-emerald-500 mr-2"></i>All Leading AMCs</p>
+                                </div>
+                            </div>
+
+                            <div class="space-y-2 pt-4 border-t">
+                                <h4 class="font-semibold text-gray-900 mb-1 text-xs uppercase tracking-wide text-gray-500">Key Features</h4>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-water text-blue-600 mr-2"></i>SIP (Systematic)</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-money-bill text-blue-600 mr-2"></i>Lump Sum</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-chair text-blue-600 mr-2"></i>Retirement Planning</p>
+                                <p class="text-gray-600 text-sm"><i class="fas fa-bullseye text-blue-600 mr-2"></i>Goal Based Investing</p>
+                            </div>
+                        </div>
+
+                        <div class="px-6 pb-6">
+                            <button onclick="scrollToContact()" class="w-full gradient-bg text-white font-semibold py-2.5 rounded-xl hover-lift text-sm">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Why Choose JD Consultant</h2>
+                <p class="text-lg text-gray-600">Trusted by 1000+ families for honest, ethical financial planning</p>
+                <div class="w-20 h-1 gradient-bg mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-calendar-check text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">15+ Years Experience</h3>
+                        <p class="text-sm text-gray-600">Proven track record in financial advisory</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-star text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">7 MDRT Awards</h3>
+                        <p class="text-sm text-gray-600">Top 1% global professional recognition</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-medal text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">2x Double MDRT</h3>
+                        <p class="text-sm text-gray-600">Elite distinction achieved</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-globe text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">International Exposure</h3>
+                        <p class="text-sm text-gray-600">Global conference attendee</p>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-user-check text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Personal Planning</h3>
+                        <p class="text-sm text-gray-600">Customized solutions for each family</p>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-headset text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Claim Assistance</h3>
+                        <p class="text-sm text-gray-600">Quick & hassle-free support</p>
+                    </div>
+                </div>
+
+                <!-- Feature 7 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-lightbulb text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Honest Advice</h3>
+                        <p class="text-sm text-gray-600">Ethical & transparent guidance</p>
+                    </div>
+                </div>
+
+                <!-- Feature 8 -->
+                <div class="scroll-animate hover-lift">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 text-center border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mx-auto mb-4">
+                            <i class="fas fa-handshake text-2xl"></i>
+                        </div>
+                        <h3 class="font-bold text-gray-900 mb-2">Trusted Relationships</h3>
+                        <p class="text-sm text-gray-600">Long-term client partnerships</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="py-20 lg:py-32 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Stat 1 -->
+                <div class="text-center scroll-animate">
+                    <div class="counter text-5xl lg:text-6xl font-bold mb-2" data-target="15">0</div>
+                    <p class="text-lg opacity-90">Years Experience</p>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="text-center scroll-animate">
+                    <div class="counter text-5xl lg:text-6xl font-bold mb-2" data-target="7">0</div>
+                    <p class="text-lg opacity-90">MDRT Awards</p>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="text-center scroll-animate">
+                    <div class="counter text-5xl lg:text-6xl font-bold mb-2" data-target="2">0</div>
+                    <p class="text-lg opacity-90">Double MDRT</p>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="text-center scroll-animate">
+                    <div class="counter text-5xl lg:text-6xl font-bold mb-2" data-target="1000">0</div>
+                    <p class="text-lg opacity-90">Happy Families</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Photo Gallery</h2>
+                <p class="text-lg text-gray-600">MDRT Awards, International Conferences & Client Meetings</p>
+                <div class="w-20 h-1 gradient-bg mx-auto mt-4"></div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid scroll-animate">
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/main.jpeg', 'MDRT Award Ceremony', 'Honored with the Bajaj Allianz Life MDRT sash')">
+                    <img src="/assets/jdconsultant/images/main.jpeg" alt="Bhargav Thacker receiving MDRT recognition from Bajaj Allianz Life" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">MDRT Award Ceremony</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/image5.jpeg', 'Care Health Insurance – Prague', 'Annual Council 2024, Prague')">
+                    <img src="/assets/jdconsultant/images/image5.jpeg" alt="Care Health Insurance Annual Council 2024 award ceremony in Prague" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">International Conference – Prague</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/image7.jpeg', 'Care Health Insurance Council', 'Speaking on stage at the Annual Council 2024, Prague')">
+                    <img src="/assets/jdconsultant/images/image7.jpeg" alt="Speaking at the Care Health Insurance Annual Council 2024 in Prague" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Speaking at Annual Council, Prague</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/award2.jpeg', 'Bajaj Life Insurance Award', 'Sampark Connect — Building Futures Together')">
+                    <img src="/assets/jdconsultant/images/award2.jpeg" alt="Receiving a Bajaj Life Insurance Sampark Connect award on stage" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Bajaj Life Insurance Award</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/image6.jpeg', 'Service Leader of the Year', 'Health Insurance Excellence Award')">
+                    <img src="/assets/jdconsultant/images/image6.jpeg" alt="Receiving the Service Leader of the Year trophy at a health insurance awards night" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Service Leader of the Year</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/image9.jpeg', 'Director Club Award', 'Elite Director Club recognition')">
+                    <img src="/assets/jdconsultant/images/image9.jpeg" alt="Receiving the Director Club trophy on stage with fellow honorees" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Director Club Award</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/image3.jpeg', 'Seminar & Speaking Engagement', 'Financial planning seminar, Hotel iLark')">
+                    <img src="/assets/jdconsultant/images/image3.jpeg" alt="Speaking at a financial planning seminar at Hotel iLark" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Seminar & Speaking Engagement</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/awards.jpeg', 'Awards & Recognition Wall', 'A collection of trophies and certificates earned over 15+ years')">
+                    <img src="/assets/jdconsultant/images/awards.jpeg" alt="Wall and cabinet of trophies, medals and certificates earned over the years" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Awards & Recognition Wall</div>
+                </div>
+
+                <div class="gallery-item" onclick="openLightbox('/assets/jdconsultant/images/bharghav.jpg', 'Bhargav Thacker', 'Founder, JD Consultant')">
+                    <img src="/assets/jdconsultant/images/bharghav.jpg" alt="Portrait of Bhargav Thacker, founder of JD Consultant" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                    <div class="gallery-caption">Bhargav Thacker</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 lg:py-32 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Frequently Asked Questions</h2>
+                <div class="w-20 h-1 gradient-bg mx-auto"></div>
+            </div>
+
+            <div class="space-y-4 scroll-animate">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">Why should I buy Life Insurance?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Life insurance provides financial protection for your family in case of unexpected death. It helps secure your family's future, covers outstanding debts, ensures children's education, and creates a wealth corpus for long-term goals.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">What is Mediclaim?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Mediclaim is a health insurance policy that covers medical expenses incurred during hospitalization, outpatient treatments, and other healthcare services. It reimburses medical bills and provides cashless treatment at network hospitals.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">Why invest in Mutual Funds?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Mutual funds offer diversified investment options with professional fund management. They provide growth potential, tax benefits, liquidity, and are suitable for various financial goals like retirement, child education, and wealth creation.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">What is MDRT?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>MDRT (Million Dollar Round Table) is a prestigious international organization of financial professionals. Membership recognizes elite producers who meet rigorous standards of production, ethics, and service. It represents the top 1% of the industry.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">How do I start SIP (Systematic Investment Plan)?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>SIP allows you to invest a fixed amount regularly in mutual funds. Contact us for a consultation where we'll help you select suitable funds based on your goals, risk profile, and investment horizon. We handle all documentation and ongoing support.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 6 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">Do you provide claim support?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Yes, we provide comprehensive claim assistance. Our team guides you through the entire claim process, helps with documentation, follows up with insurance companies, and ensures quick resolution. We're available for support throughout the claim period.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 7 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">What does General Insurance cover?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>General Insurance covers non-life risks such as motor vehicles, home and fire damage, travel, and business or shop assets. It protects you financially against accidents, theft, natural calamities, and liability claims. We work with leading general insurers to find the right cover for you.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 8 -->
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <h3 class="font-semibold text-lg">Which specific insurers do you deal with?</h3>
+                        <i class="fas fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>We are an authorized partner for LIC, Bajaj Allianz Life, Bajaj Life Insurance, and Care Health Insurance, along with leading general insurers and all major mutual fund AMCs — giving you access to a wide range of trusted, well-rated products.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 lg:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-4xl lg:text-5xl font-bold mb-4 gradient-text">Get In Touch</h2>
+                <p class="text-lg text-gray-600">Ready to plan your financial future?</p>
+                <div class="w-20 h-1 gradient-bg mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <!-- Contact Info Cards -->
+                <div class="scroll-animate">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 h-full border border-blue-100">
+                        <div class="w-16 h-16 gradient-bg rounded-full flex items-center justify-center text-white mb-4">
+                            <i class="fas fa-phone text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Phone</h3>
+                        <p class="text-gray-600 mb-4">Call us for immediate assistance</p>
+                        <div class="flex flex-col gap-1">
+                            <a href="tel:+919825357168" class="text-blue-600 font-semibold hover:text-blue-800">+91 98253 57168</a>
+                            <a href="tel:+919426137524" class="text-blue-600 font-semibold hover:text-blue-800">+91 94261 37524</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-animate">
+                    <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 h-full border border-green-100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-full flex items-center justify-center text-white mb-4">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">WhatsApp</h3>
+                        <p class="text-gray-600 mb-4">Quick messages and support</p>
+                        <div class="flex flex-col gap-1">
+                            <a href="https://wa.me/919825357168" target="_blank" class="text-green-600 font-semibold hover:text-green-800">+91 98253 57168</a>
+                            <a href="https://wa.me/919426137524" target="_blank" class="text-green-600 font-semibold hover:text-green-800">+91 94261 37524</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scroll-animate">
+                    <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 h-full border border-purple-100">
+                        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-600 rounded-full flex items-center justify-center text-white mb-4">
+                            <i class="fas fa-envelope text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Email</h3>
+                        <p class="text-gray-600 mb-4">Send us a detailed message</p>
+                        <div class="flex flex-col gap-1">
+                            <a href="mailto:Bhargav.thacker22@gmail.com" class="text-purple-600 font-semibold hover:text-purple-800">Bhargav.thacker22@gmail.com</a>
+                            <a href="mailto:Jdconsultant3559@gmail.com" class="text-purple-600 font-semibold hover:text-purple-800">Jdconsultant3559@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-2xl mx-auto">
+                <!-- Office Info & Map -->
+                <div class="scroll-animate space-y-6">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 border border-blue-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">Office Details</h3>
+
+                        <div class="space-y-6">
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-full flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Address</h4>
+                                    <p class="text-gray-600">Shree Hari Arcade, Office No. 2, Ravalvadi, Opp. Mistri Boarding, Bhuj - Kachchh, Gujarat</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-full flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Working Hours</h4>
+                                    <p class="text-gray-600">Mon - Fri: 10:00 AM - 6:00 PM</p>
+                                    <p class="text-gray-600">Sat: 10:00 AM - 3:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="flex gap-4">
+                                <div class="w-12 h-12 gradient-bg rounded-full flex items-center justify-center text-white flex-shrink-0">
+                                    <i class="fas fa-calendar-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900 mb-1">Consultation</h4>
+                                    <p class="text-gray-600">By appointment only</p>
+                                    <p class="text-gray-600">Also available via video call</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="bg-gray-200 rounded-2xl overflow-hidden h-64 flex items-center justify-center">
+                        <svg class="w-full h-full" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <rect fill="#e5e7eb" width="400" height="300"/>
+                            <circle cx="200" cy="150" r="40" fill="#0F4C81" opacity="0.2"/>
+                            <circle cx="200" cy="150" r="35" fill="#1E88E5" opacity="0.3"/>
+                            <path d="M 200 115 L 215 150 L 200 185 L 185 150 Z" fill="#0F4C81"/>
+                            <text x="200" y="210" text-anchor="middle" font-size="14" fill="#999" font-family="Arial">Office Location Map</text>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="gradient-bg text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <img src="/assets/jdconsultant/images/jd-logo.svg" alt="JD Consultant logo" class="w-12 h-12 rounded-full object-contain bg-white/20 p-0.5">
+                        <div>
+                            <h3 class="text-lg font-bold">JD Consultant</h3>
+                            <p class="text-xs opacity-75">Financial Advisor</p>
+                        </div>
+                    </div>
+                    <p class="text-sm opacity-90">Trusted Financial Consultant Since 2010. Expert guidance in insurance, mutual funds, and wealth management.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="opacity-75 hover:opacity-100 transition">Home</a></li>
+                        <li><a href="#about" class="opacity-75 hover:opacity-100 transition">About</a></li>
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">Services</a></li>
+                        <li><a href="#gallery" class="opacity-75 hover:opacity-100 transition">Gallery</a></li>
+                        <li><a href="#contact" class="opacity-75 hover:opacity-100 transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">Life Insurance</a></li>
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">Health Insurance</a></li>
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">General Insurance</a></li>
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">Mutual Funds</a></li>
+                        <li><a href="#services" class="opacity-75 hover:opacity-100 transition">Financial Planning</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social -->
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Follow Us</h4>
+                    <div class="flex gap-3">
+                        <a href="https://www.youtube.com/@bhargavthackerlic5182?si=JpuxH8GDBxxzckx1" target="_blank" rel="noopener" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                        <a href="https://www.instagram.com/thackerbhargavchandrkant?utm_source=qr&igsh=cGpmemlydmpqMjgy" target="_blank" rel="noopener" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61588529516424&rdid=9QdVWbOMoIbA5X0y&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Bhs2XJVvB%2F" target="_blank" rel="noopener" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 text-center text-sm opacity-75">
+                <p>&copy; 2026 JD Consultant. All rights reserved. | Trusted Financial Advisor Since 2010</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="if(event.target === this) closeLightbox()">
+        <div class="lightbox-content">
+            <div class="lightbox-close" onclick="closeLightbox()"><i class="fas fa-times"></i></div>
+            <img id="lightboxImg" class="lightbox-img" src="" alt="">
+            <div class="lightbox-caption">
+                <h3 id="lightboxTitle"></h3>
+                <p id="lightboxCaption"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Buttons -->
+    <button class="floating-btn floating-whatsapp animate-pulse-ring" onclick="openWhatsApp()" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </button>
+
+    <button class="floating-btn floating-call" onclick="callNow()" title="Call Now">
+        <i class="fas fa-phone"></i>
+    </button>
+
+    <button class="floating-btn floating-top" id="floatingTop" onclick="scrollToTop()" title="Back to Top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script is:inline>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Sticky Navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('sticky');
+            } else {
+                nav.classList.remove('sticky');
+            }
+
+            // Show/Hide floating top button
+            const floatingTop = document.getElementById('floatingTop');
+            if (window.scrollY > 300) {
+                floatingTop.classList.add('show');
+            } else {
+                floatingTop.classList.remove('show');
+            }
+        });
+
+        // Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-animate').forEach(el => observer.observe(el));
+
+        // Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter');
+            const speed = 2000; // 2 seconds
+
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const increment = target / (speed / 100);
+                let current = 0;
+
+                const updateCount = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current) + '+';
+                        setTimeout(updateCount, 100);
+                    } else {
+                        counter.textContent = target + '+';
+                    }
+                };
+
+                updateCount();
+            });
+        }
+
+        // Trigger counter animation when section comes into view
+        const statsSection = document.querySelector('[style*="gradient-bg"]');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.dataset.animated) {
+                    animateCounters();
+                    entry.target.dataset.animated = 'true';
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSectionElement = document.querySelector('.py-20.lg\\:py-32.gradient-bg');
+        if (statsSectionElement) {
+            statsObserver.observe(statsSectionElement);
+        }
+
+        // Lightbox
+        function openLightbox(src, title, caption) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightboxImg');
+            img.src = src;
+            img.alt = title || '';
+            document.getElementById('lightboxTitle').textContent = title || '';
+            document.getElementById('lightboxCaption').textContent = caption || '';
+            lightbox.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Keyboard support for lightbox
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // Accordion
+        function toggleAccordion(header) {
+            const item = header.parentElement;
+            const content = item.querySelector('.accordion-content');
+
+            // Close other items
+            document.querySelectorAll('.accordion-item').forEach(el => {
+                if (el !== item) {
+                    el.querySelector('.accordion-header').classList.remove('active');
+                    el.querySelector('.accordion-content').classList.remove('active');
+                }
+            });
+
+            // Toggle current item
+            header.classList.toggle('active');
+            content.classList.toggle('active');
+        }
+
+        // Floating Buttons
+        function callNow() {
+            window.location.href = 'tel:+919825357168';
+        }
+
+        function openWhatsApp() {
+            const message = "Hi! I'm interested in your financial services.";
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/919825357168?text=${encodedMessage}`, '_blank');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth' });
+                        document.getElementById('mobileMenu').classList.add('hidden');
+                    }
+                }
+            });
+        });
+
+        // Initial animations
+        window.addEventListener('load', () => {
+            document.querySelectorAll('[class*="animate-"]').forEach(el => {
+                if (!el.classList.contains('scroll-animate')) {
+                    el.style.opacity = '1';
+                }
+            });
+        });
+    </script>
+
+    <!-- Schema.org Markup -->
+    <script is:inline type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": ["LocalBusiness", "InsuranceAgency", "FinancialService"],
+                "@id": "https://bhuj.kutchonline.com/jdconsultant.html#business",
+                "name": "JD Consultant",
+                "description": "Trusted Insurance Agent and Financial Consultant in Bhuj since 2010. Expert in Mediclaim, Life Insurance, Health Insurance, General Insurance, and Mutual Funds. Authorized partner for Bajaj Life Insurance and Care Health Insurance.",
+                "url": "https://bhuj.kutchonline.com/jdconsultant.html",
+                "telephone": "+91-9825357168",
+                "email": "Bhargav.thacker22@gmail.com",
+                "image": "https://bhuj.kutchonline.com/assets/jdconsultant/images/main.jpeg",
+                "priceRange": "$$",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Shree Hari Arcade, Office No. 2, Ravalvadi Relocation Site, Near Raghuvanshi Chokdi, Opp. Mistry Boarding",
+                    "addressLocality": "Bhuj",
+                    "addressRegion": "Gujarat",
+                    "postalCode": "370001",
+                    "addressCountry": "IN"
+                },
+                "areaServed": [
+                    { "@type": "City", "name": "Bhuj" },
+                    { "@type": "AdministrativeArea", "name": "Kutch" },
+                    { "@type": "State", "name": "Gujarat" }
+                ],
+                "sameAs": [
+                    "https://www.youtube.com/@bhargavthackerlic5182",
+                    "https://www.instagram.com/thackerbhargavchandrkant",
+                    "https://www.facebook.com/profile.php?id=61588529516424",
+                    "https://linkedin.com/company/jdconsultant"
+                ],
+                "founder": {
+                    "@type": "Person",
+                    "name": "Bhargav Thacker",
+                    "jobTitle": "Financial Consultant & Insurance Agent"
+                },
+                "knowsAbout": ["Mediclaim", "Life Insurance", "Health Insurance", "General Insurance", "Mutual Funds", "Financial Planning", "Bajaj Life Insurance", "Care Health Insurance"],
+                "makesOffer": [
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mediclaim / Health Insurance Advisory" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Life Insurance Advisory" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "General Insurance Advisory" } },
+                    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mutual Fund Investment Advisory" } }
+                ],
+                "awards": [
+                    "7x MDRT Award Winner",
+                    "2x Double MDRT Award"
+                ]
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Who is a reliable Insurance Agent in Bhuj?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "JD Consultant, led by Bhargav Thacker (7x MDRT), is a trusted Insurance Agent in Bhuj serving 1500+ families with Life, Health, General Insurance and Mutual Funds since 2010."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Where can I find Mediclaim near me in Bhuj?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "JD Consultant specializes in Mediclaim and health insurance in Bhuj, with 1500+ families insured and 140+ claims successfully settled worth over 2 Cr+. Visit our office near Raghuvanshi Chokdi, Bhuj or call +91 98253 57168."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "What insurance services does JD Consultant offer in Bhuj?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "JD Consultant offers Mediclaim/Health Insurance, Life Insurance, General Insurance (motor, home, travel, business) and Mutual Fund investment advisory to clients in Bhuj and across Kutch, Gujarat."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+<script is:inline type="text/javascript">
+  var cId =  "308597";
+
+  (function(d, t) {
+    var s = document.createElement("script");
+    s.type = "text/javascript";
+    s.async = true;
+    s.src = (document.location.protocol == "https:" ? "https://cdn0.cuelinks.com/js/" : "http://cdn0.cuelinks.com/js/") + "cuelinksv2.js";
+    document.getElementsByTagName("body")[0].appendChild(s);
+  }());
+</script>
+</ClientLayout>

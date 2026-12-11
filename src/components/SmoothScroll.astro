@@ -1,0 +1,38 @@
+---
+import 'lenis/dist/lenis.css';
+---
+
+<script>
+  import Lenis from 'lenis';
+
+  type LenisWindow = typeof window & {
+    __bhujOnlineLenis?: Lenis;
+  };
+
+  const lenisWindow = window as LenisWindow;
+
+  // Keep a single instance if this component is ever mounted again by client
+  // navigation or another shared layout.
+  lenisWindow.__bhujOnlineLenis?.destroy();
+
+  const lenis = new Lenis({
+    autoRaf: true,
+    autoToggle: true,
+    anchors: true,
+    allowNestedScroll: true,
+    stopInertiaOnNavigate: true,
+  });
+
+  lenisWindow.__bhujOnlineLenis = lenis;
+
+  const handlePageHide = (event: PageTransitionEvent) => {
+    // A page kept in the back-forward cache resumes the existing instance.
+    if (event.persisted) return;
+
+    lenis.destroy();
+    delete lenisWindow.__bhujOnlineLenis;
+    window.removeEventListener('pagehide', handlePageHide);
+  };
+
+  window.addEventListener('pagehide', handlePageHide);
+</script>

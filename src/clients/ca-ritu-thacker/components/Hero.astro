@@ -1,0 +1,346 @@
+---
+import { PRACTICE, buildWhatsAppUrl } from '../data/practice';
+import { upcomingDueDates, daysUntil, relativeLabel } from '../data/due-dates';
+import Icons from './Icons.astro';
+
+const askUrl = buildWhatsAppUrl(
+  `Hello ${PRACTICE.name}, I found your page on bhuj.kutchonline.com and have a question.`
+);
+
+// First paint uses the build date; the script below recomputes in the browser.
+const now = new Date();
+const dueDates = upcomingDueDates(now, 5);
+const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+---
+
+<section id="top" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="ledger" aria-hidden="true"></div>
+      <h1 class="hero-name">
+        <span>CA Ritu</span>
+        <span>Punit Thacker</span>
+      </h1>
+      <p class="hero-role">
+        Chartered Accountant and proprietor of {PRACTICE.firm}, Sanskarnagar, Bhuj.
+      </p>
+      <p class="hero-lead">
+        Income tax, GST, audits, project finance and certificates for families,
+        traders and businesses across Kutch. You deal with her directly, from the
+        first question to the final filing.
+      </p>
+
+      <div class="hero-actions">
+        <a href={askUrl} target="_blank" rel="noopener noreferrer" class="btn btn-ink">
+          <Icons name="whatsapp" size={19} class="wa-dot" />
+          <span>Ask on WhatsApp</span>
+        </a>
+        <a href={PRACTICE.phoneHref} class="btn btn-line tabular">
+          <Icons name="phone" size={18} />
+          <span>Call {PRACTICE.phoneDisplay}</span>
+        </a>
+      </div>
+
+      <a href={PRACTICE.directionsUrl} target="_blank" rel="noopener noreferrer" class="hero-address">
+        <Icons name="map-pin" size={17} />
+        <span>{PRACTICE.fullAddress}</span>
+        <span class="hero-address-cta">Get directions</span>
+      </a>
+    </div>
+
+    <aside id="due-dates" class="due-card" aria-labelledby="due-title">
+      <div class="due-head">
+        <h2 id="due-title">Coming up</h2>
+        <p>Next tax and GST due dates</p>
+      </div>
+      <ol class="due-list" id="due-list">
+        {dueDates.map((item) => {
+          const days = daysUntil(item.date, now);
+          return (
+            <li class:list={['due-row', { 'is-soon': days <= 3 }]}>
+              <time class="due-date tabular" datetime={item.date.toISOString().slice(0, 10)}>
+                {fmt(item.date)}
+              </time>
+              <span class="due-what">
+                <strong>{item.title}</strong>
+                <span>{item.detail}</span>
+              </span>
+              <span class="due-when">{relativeLabel(days)}</span>
+            </li>
+          );
+        })}
+      </ol>
+      <p class="due-note">
+        Regular statutory dates. The government sometimes extends them, so confirm
+        with the office before you file.
+      </p>
+      <a
+        href={buildWhatsAppUrl(`Hello ${PRACTICE.name}, I need help with an upcoming tax or GST due date.`)}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="due-cta"
+      >
+        <Icons name="whatsapp" size={16} />
+        <span>Get help before a due date</span>
+      </a>
+    </aside>
+  </div>
+</section>
+
+<script>
+  import { upcomingDueDates, daysUntil, relativeLabel } from '../data/due-dates';
+
+  const list = document.getElementById('due-list');
+  if (list) {
+    const now = new Date();
+    const fmt = (d: Date) => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+    const pad = (n: number) => String(n).padStart(2, '0');
+    const iso = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+
+    const rows = upcomingDueDates(now, 5).map((item) => {
+      const days = daysUntil(item.date, now);
+      const li = document.createElement('li');
+      li.className = days <= 3 ? 'due-row is-soon' : 'due-row';
+
+      const time = document.createElement('time');
+      time.className = 'due-date tabular';
+      time.dateTime = iso(item.date);
+      time.textContent = fmt(item.date);
+
+      const what = document.createElement('span');
+      what.className = 'due-what';
+      const title = document.createElement('strong');
+      title.textContent = item.title;
+      const detail = document.createElement('span');
+      detail.textContent = item.detail;
+      what.append(title, detail);
+
+      const when = document.createElement('span');
+      when.className = 'due-when';
+      when.textContent = relativeLabel(days);
+
+      li.append(time, what, when);
+      return li;
+    });
+
+    list.replaceChildren(...rows);
+  }
+</script>
+
+<style>
+  .hero {
+    /* "Punit Thacker" renders ~8.2em wide; on narrow phones the line is
+       capped by viewport width so the name never wraps to a third line. */
+    --line: min(clamp(2.6rem, 4.6vw, 3.6rem), calc((100vw - 3.75rem) / 7.6));
+    padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(3rem, 7vw, 5rem);
+    background: var(--surface);
+  }
+
+  .hero-grid {
+    display: grid;
+    gap: clamp(2.5rem, 5vw, 4rem);
+    align-items: start;
+  }
+
+  @media (min-width: 980px) {
+    .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+  }
+
+  /* Ruled ledger page behind the name: blue rules + red double margin. */
+  .hero-copy {
+    position: relative;
+    padding-left: clamp(1.25rem, 3.5vw, 2.25rem);
+  }
+
+  .ledger {
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: calc(var(--line) * 2 + var(--line) * 0.04);
+    pointer-events: none;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0 calc(var(--line) - 1.5px),
+      #b6c5e0 calc(var(--line) - 1.5px) var(--line)
+    );
+    background-position: 0 calc(var(--line) * 0.04);
+    transform-origin: left center;
+    animation: rule-in 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .hero-copy::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 5px;
+    border-left: 1.5px solid var(--madder);
+    border-right: 1.5px solid var(--madder);
+    opacity: 0.85;
+  }
+
+  @keyframes rule-in {
+    from { transform: scaleX(0); opacity: 0; }
+    to { transform: scaleX(1); opacity: 1; }
+  }
+
+  .hero-name {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size: calc(var(--line) * 0.86);
+    line-height: var(--line);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    padding-top: calc(var(--line) * 0.04);
+  }
+
+  .hero-name span { display: block; }
+
+  .hero-role {
+    margin-top: calc(var(--line) * 0.55);
+    font-size: clamp(1.06rem, 1.7vw, 1.22rem);
+    font-weight: 650;
+    max-width: 44ch;
+  }
+
+  .hero-lead {
+    margin-top: 0.8rem;
+    max-width: 54ch;
+    color: var(--ink-soft);
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+  }
+
+  .hero-address {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem 0.6rem;
+    min-height: 44px;
+    margin-top: 1.4rem;
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+
+  .hero-address-cta {
+    color: var(--ink);
+    font-weight: 650;
+    text-decoration: underline;
+    text-decoration-color: var(--madder);
+    text-underline-offset: 4px;
+  }
+
+  .hero-address:hover .hero-address-cta { text-decoration-thickness: 2px; }
+
+  /* Due dates panel */
+  .due-card {
+    border-radius: calc(var(--radius) + 6px);
+    background: var(--surface);
+    box-shadow: var(--raised);
+    padding: 1.6rem 1.5rem 1.35rem;
+  }
+
+  .due-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--soft-line);
+    box-shadow: 0 1px 0 var(--nm-light);
+  }
+
+  .due-head h2 { font-size: 1.3rem; }
+  .due-head p { font-size: 0.9rem; color: var(--ink-soft); }
+
+  .due-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .due-list :global(.due-row) {
+    display: grid;
+    grid-template-columns: 4.6rem minmax(0, 1fr) auto;
+    gap: 0.9rem;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid var(--soft-line);
+    box-shadow: 0 1px 0 var(--nm-light);
+  }
+
+  .due-list :global(.due-row:last-child) { border-bottom: 0; box-shadow: none; }
+
+  /* Each date sits in a pressed-in chip */
+  .due-list :global(.due-date) {
+    display: grid;
+    place-items: center;
+    min-height: 2.6rem;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--inset-sm);
+    font-weight: 750;
+    font-stretch: 112%;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .due-list :global(.due-what) {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.35;
+  }
+
+  .due-list :global(.due-what strong) { font-weight: 650; }
+
+  .due-list :global(.due-what span) {
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+  }
+
+  .due-list :global(.due-when) {
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+
+  .due-list :global(.is-soon .due-date),
+  .due-list :global(.is-soon .due-when) {
+    color: var(--madder);
+    font-weight: 700;
+  }
+
+  .due-note {
+    margin-top: 0.9rem;
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+  }
+
+  .due-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    margin-top: 0.4rem;
+    font-weight: 650;
+    font-size: 0.95rem;
+    text-decoration: underline;
+    text-decoration-color: var(--rule-strong);
+    text-underline-offset: 4px;
+  }
+
+  .due-cta:hover { text-decoration-color: var(--ink); }
+  .due-cta :global(svg) { color: var(--whatsapp); }
+
+  @media (max-width: 479px) {
+    .due-list :global(.due-row) { grid-template-columns: 4.2rem minmax(0, 1fr); }
+    .due-list :global(.due-when) { grid-column: 2; margin-top: -0.6rem; }
+  }
+</style>

@@ -1,0 +1,226 @@
+---
+import { PRACTICE } from '../data/practice';
+import Icons from './Icons.astro';
+
+const links = [
+  { href: '#services', label: 'Services' },
+  { href: '#due-dates', label: 'Due dates' },
+  { href: '#about', label: 'About' },
+  { href: '#contact', label: 'Contact' },
+];
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">CA</span>
+      <span class="brand-text">
+        <strong>{PRACTICE.firm}</strong>
+        <small>Chartered Accountants, Bhuj</small>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Sections">
+      {links.map((l) => <a href={l.href}>{l.label}</a>)}
+    </nav>
+
+    <div class="header-actions">
+      <a href={PRACTICE.phoneHref} class="pill pill-line" aria-label={`Call ${PRACTICE.phoneDisplay}`}>
+        <Icons name="phone" size={16} />
+        <span>Call</span>
+      </a>
+      <a href={PRACTICE.whatsappBaseUrl} target="_blank" rel="noopener noreferrer" class="pill pill-ink">
+        <Icons name="whatsapp" size={16} class="wa-dot" />
+        <span>WhatsApp</span>
+      </a>
+      <button type="button" class="menu-btn" popovertarget="mobile-nav" aria-label="Open menu">
+        <Icons name="menu" size={20} />
+      </button>
+    </div>
+  </div>
+
+  <div id="mobile-nav" popover="auto" class="mobile-nav">
+    <nav aria-label="Sections">
+      {links.map((l) => <a href={l.href} class="mobile-link">{l.label}</a>)}
+    </nav>
+  </div>
+</header>
+
+<script>
+  const drawer = document.getElementById('mobile-nav');
+  document.querySelectorAll('.mobile-link').forEach((link) => {
+    link.addEventListener('click', () => drawer?.hidePopover?.());
+  });
+</script>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(230, 235, 243, 0.94);
+    backdrop-filter: saturate(1.4) blur(10px);
+    box-shadow: 0 6px 16px -8px var(--nm-dark), 0 -1px 0 var(--nm-light) inset;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    min-height: 68px;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    min-height: 48px;
+    text-decoration: none;
+    min-width: 0;
+  }
+
+  .brand-mark {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--ink);
+    font-weight: 800;
+    font-stretch: var(--wide);
+    font-size: 0.92rem;
+    box-shadow: var(--raised-sm), inset 3px 0 0 var(--madder);
+  }
+
+  .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    min-width: 0;
+  }
+
+  .brand-text strong {
+    font-size: 1rem;
+    font-weight: 750;
+    font-stretch: 112%;
+    white-space: nowrap;
+  }
+
+  .brand-text small {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+
+  .brand-text strong,
+  .brand-text small {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  @media (max-width: 379px) {
+    .header-inner { gap: 0.6rem; }
+    .brand { gap: 0.5rem; }
+    .brand-mark { width: 38px; height: 38px; font-size: 0.82rem; }
+    .brand-text strong { font-size: 0.86rem; font-stretch: 100%; }
+    .brand-text small { font-size: 0.75rem; }
+  }
+
+  .main-nav {
+    display: none;
+    margin-left: auto;
+    gap: 0.25rem;
+  }
+
+  .main-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 0.8rem;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-weight: 550;
+    font-size: 0.97rem;
+    color: var(--ink-soft);
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+
+  .main-nav a:hover { color: var(--ink); box-shadow: var(--inset-sm); }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+  }
+
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    padding: 0.5rem 0.95rem;
+    border-radius: var(--radius-sm);
+    font-weight: 650;
+    font-size: 0.95rem;
+    text-decoration: none;
+    border: 0;
+    box-shadow: var(--raised-sm);
+    transition: box-shadow 0.15s ease;
+  }
+
+  .pill:active { box-shadow: var(--inset-sm); }
+  .pill-line { background: var(--surface); }
+  .pill-ink { background: linear-gradient(145deg, #222e68, var(--ink-deep)); color: #fff; }
+  .pill-ink :global(.wa-dot) { color: #5fd18f; }
+
+  .menu-btn {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-sm);
+    border: 0;
+    background: var(--surface);
+    box-shadow: var(--raised-sm);
+    cursor: pointer;
+  }
+
+  .menu-btn:active { box-shadow: var(--inset-sm); }
+
+  .mobile-nav {
+    margin: 76px 0 0 auto;
+    width: min(260px, calc(100vw - 2rem));
+    padding: 0.75rem;
+    border: 0;
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--raised);
+    inset: 0 1rem auto auto;
+  }
+
+  .mobile-nav nav { display: grid; gap: 0.5rem; }
+
+  .mobile-link {
+    padding: 0.85rem 1rem;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--raised-sm);
+  }
+
+  .mobile-link:active { box-shadow: var(--inset-sm); }
+
+  /* Below 900px the fixed bottom bar carries Call and WhatsApp. */
+  @media (max-width: 899px) {
+    .pill { display: none; }
+  }
+
+  @media (min-width: 960px) {
+    .main-nav { display: flex; }
+    .header-actions { margin-left: 0.5rem; }
+    .menu-btn { display: none; }
+  }
+</style>

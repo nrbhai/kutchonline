@@ -1,0 +1,74 @@
+---
+import { PRACTICE } from '../data/practice';
+---
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-firm">{PRACTICE.firm}</p>
+      <p class="footer-meta">
+        {PRACTICE.name}, Chartered Accountant<br />
+        {PRACTICE.fullAddress}
+      </p>
+    </div>
+    <div class="footer-links">
+      <a href={PRACTICE.phoneHref} class="tabular">{PRACTICE.phoneDisplay}</a>
+      <a href={PRACTICE.instagramUrl} target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="/ca-in-bhuj.html/">More CAs on bhuj.kutchonline.com</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>&copy; {new Date().getFullYear()} {PRACTICE.firm}</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--ink-deep);
+    color: #c9d0ea;
+    padding-block: 2.5rem 1.5rem;
+    font-size: 0.93rem;
+  }
+
+  .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.5rem 3rem;
+  }
+
+  .footer-firm {
+    color: #fff;
+    font-weight: 750;
+    font-stretch: var(--wide);
+    font-size: 1.1rem;
+  }
+
+  .footer-meta { margin-top: 0.4rem; line-height: 1.6; }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    align-items: flex-start;
+  }
+
+  .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: rgba(201, 213, 234, 0.45);
+    text-underline-offset: 4px;
+  }
+
+  .footer-links a:hover { text-decoration-color: #fff; }
+
+  .footer-bottom {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(201, 213, 234, 0.2);
+    font-size: 0.85rem;
+  }
+</style>

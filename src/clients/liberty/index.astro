@@ -1,0 +1,283 @@
+---
+// Liberty Computers - a client webpage built on the "walk-through rooms" design
+// (Astro + GSAP ScrollTrigger + Lenis, real CSS 3D rooms). Scroll walks you
+// sideways from room to room; reduced-motion users get the rooms stacked.
+// All business facts come from data/site.ts - edit there, not here.
+import ClientLayout from '../../layouts/ClientLayout.astro';
+import './styles/global.css';
+import './styles/rooms.css';
+import Hud from './components/Hud.astro';
+import Room from './components/Room.astro';
+import Frame from './components/Frame.astro';
+import pLaptopDesk from './assets/photos/laptop-desk.jpg';
+import pDesktop from './assets/photos/desktop-setup.jpg';
+import pPrinter from './assets/photos/office-printer.webp';
+import pCctv from './assets/photos/cctv-cameras.webp';
+import pRepair from './assets/photos/laptop-repair.webp';
+import pBoard from './assets/photos/motherboard.webp';
+import pDrive from './assets/photos/hard-drive.webp';
+import pDrives from './assets/photos/hard-drives-open.webp';
+import { site, services, brands, values } from './data/site';
+
+const svc = Object.fromEntries(services.map((s) => [s.key, s]));
+const wa = (t: string) => site.whatsapp + encodeURIComponent(t);
+const title = `${site.name}, Bhuj | Computer, Laptop, Printer & CCTV Sales and Service`;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ComputerStore',
+  name: site.name,
+  url: site.url,
+  telephone: site.phone,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: `${site.address.street}, ${site.address.landmark}`,
+    addressLocality: site.address.city,
+    addressRegion: 'Gujarat',
+    addressCountry: site.address.country,
+  },
+  areaServed: ['Bhuj', 'Kutch'],
+  makesOffer: services.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.title } })),
+};
+---
+<ClientLayout title={title} description={site.description} canonical={site.url} themeColor="#0f0d0c" favicon="/assets/liberty-favicon.svg" smoothScroll={false}>
+  <Fragment slot="head">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={site.description} />
+    <meta property="og:url" content={site.url} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <script is:inline>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('is-3d');</script>
+  </Fragment>
+
+  <Hud />
+
+  <main class="stage" data-stage>
+    <div class="world" data-world>
+
+      <!-- 01 RECEPTION -->
+      <Room id="reception" index={0} name="Reception" wall="#efe4d2" ink="#1b1714" floor="wood" first>
+        <Fragment slot="wall">
+          <div class="r-reception">
+            <p class="small-caps" data-paint>Ghanshyam Nagar · Bhuj, Kutch</p>
+            <h1 class="sr-only">{site.name} — {site.tagline}</h1>
+            <div class="sign__plate" data-sign>
+              <div class="sign">
+                <span class="sign__row" data-text="Liberty">Liberty</span>
+                <span class="sign__row sign__row--sub" data-text="Computers">Computers</span>
+              </div>
+            </div>
+            <p class="digital-line" data-paint><strong>Sales · Service · Support.</strong><span>Computers, laptops, printers, CCTV and UPS — bought, fixed and looked after in one place.</span></p>
+            <a class="open-sign" href={site.phoneHref} data-paint><i></i>Call {site.phone}</a>
+            <p class="hand walk-in">scroll to walk in <span>→</span></p>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 02 COMPUTERS & LAPTOPS -->
+      <Room id="showroom" index={1} name="Computers & Laptops" wall="#e9b949" ink="#1b1714" floor="wood" prevWall="#efe4d2">
+        <Fragment slot="side">
+          <div class="poster tape" style="--r:0deg;"><h3>Built to your budget</h3>Desktops assembled for home, office, school or gaming.</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="r-split r-split--rev">
+            <div class="frames">
+              <Frame src={pLaptopDesk} slides={[pDesktop]} alt="Laptop and desktop computers" label="Desktops · Laptops" w={56} r={0} />
+            </div>
+            <div class="ta-r">
+              <p class="small-caps" data-paint>Computer &amp; Laptop Sales</p>
+              <h2 class="paint paint-xl" data-paint>
+                <span class="paint-line">Buy right.</span>
+                <span class="paint-line lt">Buy once.</span>
+              </h2>
+              <p class="hand" data-paint>New desktops built to your budget and laptops for study, office or gaming — with upgrades and service after the sale.</p>
+              <ul class="brand-board" data-hang>
+                {brands.map((b) => <li>{b}</li>)}
+              </ul>
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 03 PRINTERS & UPS -->
+      <Room id="printers" index={2} name="Printers & UPS" wall="#a9c3ad" ink="#14231a" floor="carpet" prevWall="#e9b949">
+        <Fragment slot="side">
+          <div class="poster" style="--r:0deg;"><h3>Ink &amp; toner</h3>Cartridges, refills and paper for the printer you already own.</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="r-split">
+            <div>
+              <p class="small-caps" data-paint>{svc.printer.title} · {svc.ups.title}</p>
+              <h2 class="paint paint-lg" data-paint>
+                <span class="paint-line">Print it.</span>
+                <span class="paint-line hl">Power it.</span>
+              </h2>
+              <p class="hand" data-paint>{svc.printer.text} {svc.ups.text}</p>
+              <a class="wall-btn" href={wa(`${svc.printer.title} / ${svc.ups.title}`)} target="_blank" rel="noopener">Ask about printers &amp; UPS →</a>
+            </div>
+            <div class="frames">
+              <Frame src={pPrinter} alt="Office printer" label="Printers · UPS · Batteries" w={58} r={0} />
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 04 CCTV ROOM -->
+      <Room id="security" index={3} name="CCTV Room" wall="#1f1d1b" ink="#f1e9dc" floor="concrete" prevWall="#a9c3ad">
+        <Fragment slot="side">
+          <div class="poster dark" style="--r:0deg;"><h3>Live on your phone</h3>Watch your shop or home from anywhere.</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="cctv-cam" aria-hidden="true">
+            <svg viewBox="0 0 160 90"><rect x="0" y="0" width="16" height="50" fill="#555" /><rect x="10" y="20" width="40" height="10" fill="#666" />
+              <g class="cam-head"><rect x="40" y="8" width="110" height="38" rx="8" fill="#f1e9dc" /><circle cx="140" cy="27" r="10" fill="#171412" /><circle cx="140" cy="27" r="4" fill="#e85d2f" class="rec" /></g></svg>
+          </div>
+          <div class="r-split">
+            <div>
+              <p class="small-caps" style="color:#61f29a" data-paint>● Recording 24/7 · {svc.cctv.title}</p>
+              <h2 class="paint paint-lg" data-paint>
+                <span class="paint-line">Eyes on</span>
+                <span class="paint-line hl">what matters.</span>
+              </h2>
+              <p class="hand" data-paint>{svc.cctv.text}</p>
+              <a class="wall-btn" href={wa(svc.cctv.title)} target="_blank" rel="noopener">Secure my space →</a>
+            </div>
+            <div class="frames">
+              <Frame src={pCctv} alt="CCTV security cameras" label="Dome · Bullet · PTZ · Wi-Fi" w={58} r={0} dark />
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 05 REPAIR LAB -->
+      <Room id="repair" index={4} name="Repair Lab" wall="#e2683a" ink="#1b1210" floor="concrete" prevWall="#1f1d1b">
+        <Fragment slot="side">
+          <div class="poster tape" style="--r:0deg;"><h3>Honest checks</h3>We tell you what is wrong — in plain words — before we fix it.</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="r-split">
+            <div>
+              <p class="small-caps" data-paint>Laptop &amp; PC Repair Lab</p>
+              <h2 class="paint paint-xl" data-paint>
+                <span class="paint-line">We fix</span>
+                <span class="paint-line lt">it.</span>
+              </h2>
+              <p class="hand" data-paint>Screens, keyboards, batteries, motherboards, slow systems and software faults — desktops, laptops and printers.</p>
+              <a class="wall-btn" href={wa('a repair')} target="_blank" rel="noopener">Book a repair →</a>
+            </div>
+            <div class="frames">
+              <Frame src={pRepair} slides={[pBoard]} alt="Laptop being checked for repair" label="Repair bench" w={58} r={0} dark />
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 06 DATA & ANTIVIRUS -->
+      <Room id="data" index={5} name="Data & Antivirus" wall="#26325e" ink="#f1e9dc" floor="tile" prevWall="#e2683a">
+        <Fragment slot="side">
+          <div class="poster dark" style="--r:0deg;"><h3>Antivirus</h3>Genuine licences, virus removal and Windows setup.</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="r-split r-split--rev">
+            <div class="frames">
+              <Frame src={pDrive} slides={[pDrives]} alt="Hard drive opened for data recovery" label="Recovery · Protection" w={58} r={0} dark />
+            </div>
+            <div class="ta-r">
+              <p class="small-caps" data-paint>{svc.data.title} · Antivirus</p>
+              <h2 class="paint paint-xl" data-paint>
+                <span class="paint-line">Get it</span>
+                <span class="paint-line hl">back.</span>
+              </h2>
+              <p class="hand" data-paint>{svc.data.text} Then keep it safe with genuine antivirus.</p>
+              <a class="wall-btn" href={wa(svc.data.title)} target="_blank" rel="noopener">Recover my data →</a>
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+      <!-- 07 FRONT DOOR -->
+      <Room id="contact" index={6} name="Front Door" wall="#e85d2f" ink="#1b1210" floor="tile" prevWall="#26325e" last>
+        <Fragment slot="side">
+          <div class="poster" style="--r:0deg;"><h3>Why Liberty</h3>{values.map((v) => <>✓ {v.title}<br /></>)}</div>
+        </Fragment>
+        <Fragment slot="wall">
+          <div class="r-split">
+            <div>
+              <p class="small-caps" data-paint>{site.name}</p>
+              <h2 class="paint paint-xl" data-paint>
+                <span class="paint-line">Let’s</span>
+                <span class="paint-line lt">talk.</span>
+              </h2>
+              <div class="contact-btns">
+                <a class="wall-btn" href={site.phoneHref}>☎ {site.phone}</a>
+                <a class="wall-btn" href={site.whatsapp} target="_blank" rel="noopener">WhatsApp us →</a>
+              </div>
+            </div>
+            <div class="poster plaque" style="--r:0deg" data-hang>
+              <h3>Visit the shop</h3>
+              {site.address.street},<br />{site.address.landmark},<br />{site.address.city}, {site.address.region}
+              <hr />
+              <div class="plaque__row"><span>Phone</span><b>{site.phone}</b></div>
+              <a class="map-link" href={site.mapLink} target="_blank" rel="noopener">Get directions →</a>
+            </div>
+          </div>
+        </Fragment>
+      </Room>
+
+    </div>
+  </main>
+
+  <footer class="foot">
+    © {new Date().getFullYear()} {site.name} · {site.address.street}, {site.address.city} · Listed on <a href="/" style="text-decoration:underline">bhuj.kutchonline.com</a>
+  </footer>
+
+  <script>
+    import './scripts/animations.ts';
+  </script>
+</ClientLayout>
+
+<style is:global>
+  .r-reception { text-align: center; align-items: center; display: flex; flex-direction: column; gap: calc(1.6 * var(--u)); margin-top: -6%; }
+  .open-sign { display: inline-flex; align-items: center; gap: calc(1 * var(--u)); margin-top: calc(1.5 * var(--u)); padding: calc(1 * var(--u)) calc(2 * var(--u)); border-radius: 99px; background: #1b1714; color: #ffd27a; font: 800 clamp(11px, calc(1.7 * var(--u)), 18px)/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase; box-shadow: 0 0 24px rgba(255, 190, 90, .35); }
+  .open-sign i { width: calc(1.2 * var(--u)); height: calc(1.2 * var(--u)); min-width: 8px; min-height: 8px; border-radius: 50%; background: #3cf08c; box-shadow: 0 0 10px #3cf08c; animation: blink 1.4s infinite; }
+  .walk-in { position: absolute; right: 0; bottom: 34%; transform: rotate(-4deg); }
+  .walk-in span { display: inline-block; animation: nudge 1.4s infinite; }
+  @keyframes nudge { 50% { transform: translateX(10px); } }
+  @keyframes blink { 50% { opacity: .3; } }
+
+  .r-split { display: grid; grid-template-columns: 1fr 1.1fr; gap: calc(6 * var(--u)); align-items: center; margin-top: -6%; }
+  .r-split--rev { grid-template-columns: 1.1fr 1fr; }
+  .ta-r { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: calc(1.6 * var(--u)); }
+  .r-split > div:first-child { display: flex; flex-direction: column; gap: calc(1.6 * var(--u)); align-items: flex-start; }
+
+  .cctv-cam { position: absolute; right: 3%; top: 0; width: min(calc(18 * var(--u)), 180px); transform-origin: 6% 30%; }
+  .cctv-cam .cam-head { transform-origin: 30px 27px; animation: pan 6s ease-in-out infinite; }
+  .cctv-cam .rec { animation: blink 1s infinite; }
+  @keyframes pan { 0%, 100% { transform: rotate(14deg); } 50% { transform: rotate(-10deg); } }
+
+  .brand-board { list-style: none; display: flex; flex-wrap: wrap; gap: calc(1.2 * var(--u)); padding: calc(2.6 * var(--u)); background: #1b1714; border-radius: calc(1 * var(--u)); box-shadow: 0 calc(1.6 * var(--u)) calc(3 * var(--u)) rgba(0,0,0,.3); }
+  .brand-board li { font: 400 clamp(14px, calc(2.8 * var(--u)), 34px)/1 var(--font-wall); text-transform: uppercase; color: #e9b949; border: 2px solid rgba(233,185,73,.45); padding: calc(1 * var(--u)) calc(1.6 * var(--u)); border-radius: calc(.6 * var(--u)); }
+
+  .contact-btns { display: flex; flex-wrap: wrap; gap: calc(1.4 * var(--u)); margin-top: calc(2.6 * var(--u)); }
+  .contact-btns .wall-btn { background: #1b1210; color: #fbf3e6; }
+  .plaque hr { border: 0; border-top: 1px solid rgba(0,0,0,.15); margin: calc(1.4 * var(--u)) 0; }
+  .plaque__row { display: flex; justify-content: space-between; gap: calc(2 * var(--u)); padding: calc(.4 * var(--u)) 0; }
+  .map-link { display: inline-block; margin-top: calc(1.4 * var(--u)); font-weight: 800; color: #e85d2f; }
+
+  .foot { background: #0f0d0c; color: rgba(241,233,220,.55); text-align: center; padding: 28px 16px; font-size: 13px; }
+
+  .frames { position: relative; display: flex; align-items: flex-end; justify-content: center; }
+  .r-split .paint { margin: calc(.6 * var(--u)) 0; }
+  .r-split .wall-btn { margin-top: calc(2 * var(--u)); }
+  .r-split .brand-board { margin-top: calc(2 * var(--u)); justify-content: flex-end; }
+  .pt-front .poster { width: 84%; }
+
+  @media (max-width: 760px) {
+    .r-split, .r-split--rev { grid-template-columns: 1fr; gap: calc(3 * var(--u)); margin-top: -10%; }
+    .ta-r { text-align: left; align-items: flex-start; }
+    .r-reception { margin-top: -12%; }
+    .walk-in { display: none; }
+    .frames .frame { --fw: 64 !important; }
+    .r-split .brand-board { justify-content: flex-start; }
+  }
+</style>

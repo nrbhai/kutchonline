@@ -1,0 +1,597 @@
+/* =========================================================
+   3D ROOMS — the stage is pinned; the world slides sideways.
+   Back walls live at z = 0 (crisp 1:1 text); everything else
+   extends toward the camera.
+   ========================================================= */
+.stage {
+  position: relative; height: 100vh; overflow: hidden;
+  perspective: var(--p); perspective-origin: 50% 50%;
+  background: #0f0d0c;
+}
+.world {
+  position: absolute;
+  left: calc((100vw - var(--W0)) / 2);
+  top: calc((100vh - var(--H0)) / 2);
+  width: var(--W0); height: var(--H0);
+  transform-style: preserve-3d;
+}
+.room {
+  position: absolute; top: 0;
+  left: calc(var(--i) * var(--W0));
+  width: var(--W0); height: var(--H0);
+  transform-style: preserve-3d;
+}
+.plane { position: absolute; }
+
+/* ---------- back wall (z = 0) ---------- */
+.back {
+  inset: 0;
+  background-color: var(--wall);
+  background-image:
+    radial-gradient(120% 90% at 50% 0%, rgba(255,255,255,.16), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  overflow: hidden;
+}
+.wallfront { position: absolute; inset: 0; transform: translateZ(1px); transform-style: preserve-3d; }
+.back__content, .back__content .r-split, .back__content .frames, .back__content .r-reception { transform-style: preserve-3d; }
+.back__light {
+  position: absolute; left: 12.5%; top: 0; width: 75%; height: 85%;
+  background: radial-gradient(closest-side, rgba(255, 242, 215, .34), transparent);
+  pointer-events: none;
+}
+.skirting { position: absolute; left: 0; right: 0; bottom: 0; height: calc(4 * var(--u)); background: rgba(0,0,0,.2); border-top: 2px solid rgba(255,255,255,.14); }
+.back__content {
+  position: absolute; inset: 12% 8% 14%;
+  display: flex; flex-direction: column; justify-content: center;
+  color: var(--ink);
+}
+.room-tag {
+  position: absolute; top: calc(4.5 * var(--u)); left: 50%; transform: translateX(-50%);
+  font: 700 calc(1.7 * var(--u))/1 var(--font-body); letter-spacing: .3em; text-transform: uppercase;
+  color: var(--ink); opacity: .6; white-space: nowrap;
+  padding: calc(1 * var(--u)) calc(1.8 * var(--u)); border: 1.5px solid currentColor; border-radius: 99px;
+}
+
+/* ---------- floor & ceiling (come toward viewer) ---------- */
+.floor {
+  left: 0; bottom: 0; width: 100%; height: var(--D);
+  transform-origin: 50% 100%; transform: rotateX(-90deg);
+}
+.floor::after {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(70% 60% at 50% 80%, rgba(255,230,190,.2), transparent 70%),
+              linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,.25));
+}
+.floor-wood .floor {
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.16) 0 2px, transparent 2px 25%),
+    url('../assets/cutouts/wood-walnut.jpg') 0 0 / 50% 34% repeat;
+}
+.floor-tile .floor {
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.14) 2px, transparent 2px) 0 0 / 10% 20%,
+    linear-gradient(0deg, rgba(0,0,0,.14) 2px, transparent 2px) 0 0 / 10% 20%,
+    #d9d3c8;
+}
+.floor-concrete .floor {
+  background:
+    radial-gradient(circle at 30% 40%, rgba(255,255,255,.06), transparent 40%),
+    linear-gradient(90deg, rgba(255,255,255,.05) 2px, transparent 2px) 0 0 / 25% 100%,
+    #3a3633;
+}
+.floor-carpet .floor { background: repeating-linear-gradient(45deg, rgba(0,0,0,.08) 0 6px, transparent 6px 12px), #7c2f1e; }
+
+.ceiling {
+  left: 0; top: 0; width: 100%; height: var(--D);
+  transform-origin: 50% 0; transform: rotateX(90deg);
+  background: linear-gradient(to top, #2a2522, #3b3430);
+}
+.lamp {
+  position: absolute; left: 50%; top: 45%; width: 26%; height: 22%;
+  transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(closest-side, #fff8e6, #ffd9a0 45%, rgba(255,200,120,0) 100%);
+  box-shadow: 0 0 80px 30px rgba(255, 210, 140, .22);
+}
+
+/* ---------- partitions (side walls with a doorway) ----------
+   Element's left end = front (near viewer), right end = back wall. */
+.partition {
+  position: absolute; top: 0; left: calc(var(--D) * -1);
+  width: var(--D); height: 100%;
+  transform-origin: 100% 50%; transform: rotateY(90deg);
+  transform-style: preserve-3d;
+}
+.partition--end { left: calc(100% - var(--D)); }
+.pt {
+  position: absolute; top: 0; height: 100%;
+  background-color: color-mix(in srgb, var(--wall) 78%, #000);
+  background-image: linear-gradient(90deg, rgba(255,255,255,.05), rgba(0,0,0,0) 60%, rgba(0,0,0,.22));
+}
+.pt-front  { left: 0;   width: 36%; display: grid; place-items: center; transform-style: preserve-3d; }
+.pt-lintel { left: 36%; width: 40%; height: 22%; }
+.pt-back   { left: 76%; width: 24%; }
+.pt-full   { left: 0;   width: 100%; }
+.pt-front > * { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+
+/* ---------- standees: flat props standing on the floor ---------- */
+.standee {
+  position: absolute; bottom: 0;
+  transform: translateZ(calc(var(--D) * (1 + var(--z, -0.5)))) scale(var(--s, .6));
+  transform-origin: 50% 100%;
+}
+.standee::after {
+  content: ''; position: absolute; left: 6%; right: 6%; bottom: -2%; height: 5%;
+  background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); z-index: -1;
+}
+
+/* =========================================================
+   TYPE ON THE WALLS
+   ========================================================= */
+
+/* Raised wall lettering — thick letters standing off the wall */
+.paint {
+  font-family: var(--font-wall);
+  font-weight: 800;
+  font-variation-settings: 'opsz' 96;
+  line-height: .92;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-shadow:
+    0.012em 0.012em 0 color-mix(in srgb, currentColor 72%, #000),
+    0.024em 0.024em 0 color-mix(in srgb, currentColor 66%, #000),
+    0.036em 0.036em 0 color-mix(in srgb, currentColor 60%, #000),
+    calc(0.06em + var(--sx, 0) * 0.04em) 0.09em 0.06em rgba(0,0,0,.28),
+    calc(0.1em + var(--sx, 0) * 0.08em) 0.16em 0.18em rgba(0,0,0,.18);
+}
+.paint-xl { font-size: calc(15 * var(--u)); }
+.paint-lg { font-size: calc(11.5 * var(--u)); }
+.paint-md { font-size: calc(6.4 * var(--u)); }
+.paint .hl { color: var(--accent); }
+.paint .lt { color: #fbf3e6; }
+.paint-line { display: block; }
+
+.hand { /* supporting line under a headline */
+  font: 600 calc(2.6 * var(--u))/1.35 var(--font-body);
+  letter-spacing: -0.005em; color: var(--ink); opacity: .82; max-width: 34em;
+}
+.small-caps { font: 800 calc(1.6 * var(--u))/1.2 var(--font-body); letter-spacing: .28em; text-transform: uppercase; }
+
+/* ---------- The embossed / extruded brand sign ---------- */
+.sign {
+  font-family: var(--font-sign);
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  display: flex; flex-direction: column; align-items: center; gap: .08em;
+}
+.sign__row {
+  position: relative; display: block;
+  font-size: calc(10.5 * var(--u));
+  color: #e85d2f;
+  /* solid extrusion (letter depth) + soft shadow cast on the wall; --sx moves with the light */
+  text-shadow:
+    0.006em 0.008em 0 #d4511f, 0.012em 0.016em 0 #c94b1c, 0.018em 0.024em 0 #be451a,
+    0.024em 0.032em 0 #b23f17, 0.030em 0.040em 0 #a63a15, 0.036em 0.048em 0 #9a3413,
+    0.042em 0.056em 0 #8d2f11, 0.048em 0.064em 0 #7f2a0f,
+    calc(0.07em + var(--sx, 0) * 0.08em) 0.12em 0.06em rgba(40, 18, 8, .35),
+    calc(0.12em + var(--sx, 0) * 0.16em) 0.22em 0.22em rgba(40, 18, 8, .22),
+    calc(0.2em + var(--sx, 0) * 0.24em) 0.34em 0.5em rgba(40, 18, 8, .14);
+}
+/* lit acrylic face: gradient highlight laid exactly over the letter face */
+.sign__row::after {
+  content: attr(data-text);
+  position: absolute; inset: 0;
+  background: linear-gradient(175deg, #ffb48f 0%, #ff7a45 34%, #e85d2f 60%, #c94a20 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  text-shadow: none;
+}
+.sign__row--sub {
+  font-size: calc(6.6 * var(--u));
+  letter-spacing: .14em;
+  color: #2a2522;
+  text-shadow:
+    0.008em 0.01em 0 #1f1b18, 0.016em 0.02em 0 #1a1714, 0.024em 0.03em 0 #151210, 0.032em 0.04em 0 #110e0c,
+    calc(0.06em + var(--sx, 0) * 0.08em) 0.1em 0.06em rgba(0,0,0,.3),
+    calc(0.12em + var(--sx, 0) * 0.16em) 0.2em 0.3em rgba(0,0,0,.16);
+}
+.sign__row--sub::after { background: linear-gradient(175deg, #6b625a 0%, #3a332e 45%, #211d1a 100%); -webkit-background-clip: text; background-clip: text; }
+/* brushed-steel standoff screws at each end of the sign */
+.sign__plate { position: relative; padding: calc(2 * var(--u)) calc(4 * var(--u)); }
+.sign__plate::before, .sign__plate::after {
+  content: ''; position: absolute; top: 50%; width: calc(1.6 * var(--u)); height: calc(1.6 * var(--u)); border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff, #b9b2a8 45%, #6f6860);
+  box-shadow: 2px 3px 4px rgba(0,0,0,.3);
+}
+.sign__plate::before { left: 0; } .sign__plate::after { right: 0; }
+
+/* posters / plaques */
+.poster {
+  background: #fbf7f0; color: #171412;
+  padding: calc(2.4 * var(--u)) calc(2.6 * var(--u)); border-radius: calc(.6 * var(--u));
+  box-shadow: 0 calc(1.4 * var(--u)) calc(2.6 * var(--u)) rgba(0,0,0,.26), inset 0 0 0 calc(.5 * var(--u)) #fff, inset 0 0 0 calc(.65 * var(--u)) rgba(0,0,0,.1);
+  font: 500 calc(1.85 * var(--u))/1.4 var(--font-body);
+  transform: rotate(var(--r, 0deg));
+}
+.poster h3 { font: 800 calc(3.2 * var(--u))/1.05 var(--font-wall); letter-spacing: -0.015em; margin-bottom: calc(1 * var(--u)); }
+.poster .price { display: inline-block; margin-top: calc(1.2 * var(--u)); background: var(--accent); color: #fff; font-weight: 800; padding: calc(.5 * var(--u)) calc(1.4 * var(--u)); border-radius: 99px; }
+.poster.dark { background: #1d1a18; color: #f1e9dc; box-shadow: 0 calc(1.4 * var(--u)) calc(2.6 * var(--u)) rgba(0,0,0,.4), inset 0 0 0 calc(.5 * var(--u)) #2a2623; }
+.pt-front .poster { width: 84% !important; font-size: calc(1.5 * var(--u)); padding: calc(2 * var(--u)); }
+.pt-front .poster h3 { font-size: calc(2.6 * var(--u)); }
+
+.tape { position: relative; }
+.tape::before {
+  content: ''; position: absolute; top: calc(-1.4 * var(--u)); left: 50%; width: calc(9 * var(--u)); height: calc(2.6 * var(--u));
+  transform: translateX(-50%) rotate(-3deg); background: rgba(255, 240, 200, .75);
+}
+
+.wall-btn {
+  display: inline-flex; align-items: center; gap: calc(1.2 * var(--u));
+  background: var(--ink); color: var(--wall);
+  font: 800 calc(2 * var(--u))/1 var(--font-body);
+  padding: calc(1.8 * var(--u)) calc(2.8 * var(--u)); border-radius: 99px;
+  box-shadow: 0 calc(.8 * var(--u)) calc(1.6 * var(--u)) rgba(0,0,0,.25);
+  transition: transform .35s var(--ease), background .3s, color .3s;
+}
+.wall-btn:hover { transform: translateY(-3px) scale(1.03); background: var(--accent); color: #fff; }
+
+/* =========================================================
+   HUD
+   ========================================================= */
+.hud { position: fixed; inset: 0; z-index: 50; pointer-events: none; color: #f1e9dc; }
+.hud__top {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 18px clamp(16px, 3vw, 40px);
+}
+.hud__top > *, .hud__bottom { pointer-events: auto; }
+.logo { display: flex; align-items: center; gap: 10px; font: 800 17px/1 var(--font-body); }
+.logo__mark { width: 38px; height: 38px; border-radius: 10px; background: var(--accent); color: #fff; display: grid; place-items: center; font: 800 18px/1 var(--font-sign); }
+.logo small { display: block; font-size: 10px; letter-spacing: .24em; text-transform: uppercase; opacity: .65; margin-top: 4px; font-weight: 700; }
+.hud__room { font: 700 12px/1 var(--font-body); letter-spacing: .24em; text-transform: uppercase; opacity: .85; display: flex; gap: 10px; align-items: center; }
+.hud__room b { color: var(--accent); }
+.hud__cta { display: inline-flex; align-items: center; gap: 8px; background: #25d366; color: #0f2a17; font: 800 14px/1 var(--font-body); padding: 12px 18px; border-radius: 99px; transition: transform .3s var(--ease); }
+.hud__cta:hover { transform: scale(1.05); }
+
+.hud__bottom {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 16px clamp(16px, 3vw, 40px) 20px;
+  display: flex; align-items: center; gap: 22px;
+}
+.hud__hint { font: 700 11px/1 var(--font-body); letter-spacing: .22em; text-transform: uppercase; opacity: .75; white-space: nowrap; display: flex; align-items: center; gap: 10px; }
+.hud__hint i { display: inline-block; width: 20px; height: 32px; border: 2px solid currentColor; border-radius: 12px; position: relative; }
+.hud__hint i::after { content: ''; position: absolute; left: 50%; top: 6px; width: 4px; height: 7px; margin-left: -2px; border-radius: 2px; background: currentColor; animation: wheel 1.6s infinite; }
+@keyframes wheel { 60% { transform: translateY(9px); opacity: 0; } 100% { opacity: 0; } }
+.map { flex: 1; display: flex; align-items: center; gap: 6px; position: relative; }
+.map__bar { position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: rgba(241,233,220,.18); }
+.map__fill { position: absolute; left: 0; top: 50%; height: 2px; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+.map__dot { position: relative; flex: 1; display: flex; justify-content: center; }
+.map__dot button { width: 12px; height: 12px; border-radius: 50%; background: #3a3532; border: 2px solid #f1e9dc; transition: transform .3s var(--ease), background .3s; }
+.map__dot button:hover, .map__dot.is-active button { background: var(--accent); border-color: var(--accent); transform: scale(1.35); }
+.map__dot span { position: absolute; bottom: 22px; font: 700 11px/1 var(--font-body); letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; opacity: 0; transform: translateY(6px); transition: .3s var(--ease); }
+.map__dot:hover span, .map__dot.is-active span { opacity: 1; transform: none; }
+
+@media (max-width: 760px) {
+  .hud__room, .hud__hint, .map__dot span { display: none; }
+  .hud__cta { padding: 10px 14px; font-size: 13px; }
+  .logo small { display: none; }
+  .back__content { inset: 10% 7% 12%; }
+}
+
+/* =========================================================
+   FALLBACK (reduced motion): rooms stacked vertically
+   ========================================================= */
+html:not(.is-3d) { --u: 1vmin; }
+html:not(.is-3d) .stage { height: auto; perspective: none; overflow: visible; }
+html:not(.is-3d) .world { position: static; width: auto; height: auto; }
+html:not(.is-3d) .room { position: relative; left: 0; width: 100%; min-height: 100vh; height: auto; }
+html:not(.is-3d) .room .ceiling, html:not(.is-3d) .room .floor, html:not(.is-3d) .room .partition, html:not(.is-3d) .room .standee { display: none; }
+html:not(.is-3d) .room .back { position: relative; min-height: 100vh; }
+html:not(.is-3d) .room .back__content { position: relative; inset: auto; padding: 14vh 7vw; }
+html:not(.is-3d) .map, html:not(.is-3d) .hud__hint { display: none; }
+
+/* =========================================================
+   FRAMED PHOTOS — real 3D boxes standing off the wall
+   ========================================================= */
+.frame-wrap { position: relative; margin: 0; transform-style: preserve-3d; }
+.frame {
+  --d: calc(3.6 * var(--u));            /* frame thickness / stand-off */
+  --fc: #3a2a1e; --fc2: #1d140d;
+  position: relative; width: calc(var(--fw) * var(--u));
+  padding: calc(1.2 * var(--u));
+  background: linear-gradient(145deg, var(--fc), var(--fc2));
+  transform-style: preserve-3d;
+  transform: translateZ(var(--d)) rotate(var(--r));
+}
+.frame--dark { --fc: #2f2f33; --fc2: #0e0e10; }
+.frame__edge { position: absolute; background: var(--fc2); }
+.frame__edge--t { left: 0; bottom: 100%; width: 100%; height: var(--d); transform-origin: 50% 100%; transform: rotateX(90deg); background: color-mix(in srgb, var(--fc) 80%, #fff); }
+.frame__edge--b { left: 0; top: 100%; width: 100%; height: var(--d); transform-origin: 50% 0; transform: rotateX(-90deg); background: color-mix(in srgb, var(--fc2) 70%, #000); }
+.frame__edge--l { top: 0; right: 100%; width: var(--d); height: 100%; transform-origin: 100% 50%; transform: rotateY(-90deg); background: var(--fc); }
+.frame__edge--r { top: 0; left: 100%; width: var(--d); height: 100%; transform-origin: 0 50%; transform: rotateY(90deg); background: color-mix(in srgb, var(--fc2) 85%, #000); }
+.frame__cast { /* soft shadow the frame throws onto the wall */
+  position: absolute; inset: 2% -1% -4% 3%;
+  transform: translateZ(calc(var(--d) * -1 + 1px)) translate(calc(1.4 * var(--u) + var(--sx, 0) * 2 * var(--u)), calc(2.2 * var(--u)));
+  background: rgba(20, 10, 5, .3); box-shadow: 0 0 calc(2.4 * var(--u)) calc(1 * var(--u)) rgba(20, 10, 5, .3); border-radius: calc(1 * var(--u));
+}
+.frame__mat { position: relative; background: #f6f1e7; padding: calc(1.4 * var(--u)); box-shadow: inset 0 0 calc(1 * var(--u)) rgba(0,0,0,.22), inset 0 calc(.4 * var(--u)) calc(.6 * var(--u)) rgba(0,0,0,.18); }
+.frame__mat img { display: block; width: 100%; height: auto; box-shadow: 0 0 0 1px rgba(0,0,0,.18), 0 calc(.3 * var(--u)) calc(.6 * var(--u)) rgba(0,0,0,.2); }
+.frame__glass { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, rgba(255,255,255,.16) 0%, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 70%, rgba(255,255,255,.07) 100%); }
+.frame__glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(90% 55% at 50% 0%, rgba(255,236,200,.3), transparent 70%); mix-blend-mode: screen; }
+.frame__light {
+  position: absolute; left: 50%; top: calc(-2.6 * var(--u)); width: 40%; height: calc(1.3 * var(--u));
+  transform: translateX(-50%) translateZ(calc(1.5 * var(--u))); border-radius: 99px;
+  background: linear-gradient(#f0d58e, #9b7a35);
+  box-shadow: 0 calc(.4 * var(--u)) calc(.8 * var(--u)) rgba(0,0,0,.4);
+}
+.frame__light::after { content: ''; position: absolute; left: -30%; right: -30%; top: 100%; height: calc(16 * var(--u)); background: radial-gradient(60% 100% at 50% 0%, rgba(255,232,180,.3), transparent 70%); pointer-events: none; }
+.frame__plate {
+  position: absolute; left: 50%; bottom: calc(-4 * var(--u)); transform: translateX(-50%);
+  white-space: nowrap; font: 700 calc(1.4 * var(--u))/1 var(--font-body); letter-spacing: .14em; text-transform: uppercase;
+  color: #3b2c12; padding: calc(.8 * var(--u)) calc(1.6 * var(--u)); border-radius: calc(.3 * var(--u));
+  background: linear-gradient(#f3dc9c, #c9a24f); box-shadow: 0 calc(.3 * var(--u)) calc(.6 * var(--u)) rgba(0,0,0,.35);
+}
+
+/* =========================================================
+   LOGO SIGN — stacked layers = real thickness
+   ========================================================= */
+.logo-sign {
+  --ld: calc(.4 * var(--u));           /* depth per layer */
+  position: relative; width: calc(var(--lw) * var(--u)); aspect-ratio: 1606 / 465;
+  transform-style: preserve-3d;
+}
+.logo-sign__face, .logo-sign__layer, .logo-sign__shadow { position: absolute; inset: 0; width: 100%; height: 100%; }
+.logo-sign__layer { background: center / 100% 100% no-repeat; transform: translateZ(calc((var(--l) + 1) * var(--ld))); filter: brightness(.38) saturate(1.2); }
+.logo-sign__face { transform: translateZ(calc((var(--layers) + 1) * var(--ld))); filter: drop-shadow(0 0 1px rgba(255,255,255,.35)) saturate(1.08); }
+.logo-sign__shadow {
+  background: center / 100% 100% no-repeat;
+  transform: translate(calc(1.6 * var(--u) + var(--sx, 0) * 2.4 * var(--u)), calc(2.4 * var(--u)));
+  filter: brightness(0) blur(calc(1.1 * var(--u))); opacity: .3;
+}
+
+/* =========================================================
+   RECEPTION WORKSTATION
+   ========================================================= */
+.ws { width: calc(var(--wsw, 46) * var(--u) / var(--s, .6)); left: 50%; margin-left: calc(var(--wsw, 46) * var(--u) / var(--s, .6) / -2); }
+.ws__items { position: relative; height: calc(var(--wsw, 46) * var(--u) * .3 / var(--s, .6)); display: flex; align-items: flex-end; justify-content: center; gap: 6%; }
+.ws__monitor { width: 34%; display: flex; flex-direction: column; align-items: center; }
+.ws__screen { width: 100%; aspect-ratio: 16/10; background: #111; border-radius: 6px; padding: 3.5%; box-shadow: 0 6px 14px rgba(0,0,0,.35); overflow: hidden; }
+.ws__screen img, .ws__lid img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 2px; }
+.ws__neck { width: 9%; height: 14%; min-height: 10px; background: linear-gradient(90deg, #2a2a2e, #4a4a50); }
+.ws__foot { width: 42%; height: 5px; border-radius: 4px 4px 0 0; background: #3a3a40; }
+.ws__laptop { width: 30%; display: flex; flex-direction: column; align-items: center; }
+.ws__lid { width: 86%; aspect-ratio: 16/10.5; background: #1c1c20; border-radius: 6px 6px 0 0; padding: 3%; overflow: hidden; }
+.ws__base { width: 100%; height: 8px; border-radius: 0 0 8px 8px; background: linear-gradient(#c9ccd2, #8e9299); }
+.ws__bell { position: absolute; right: 8%; bottom: 0; width: 6%; aspect-ratio: 2/1; border-radius: 99px 99px 0 0; background: linear-gradient(#f0cf75, #b98d2c); }
+.ws__counter { position: relative; }
+.ws__top { display: block; height: 10px; border-radius: 6px 6px 0 0; background: var(--accent); }
+.ws__panel { background: linear-gradient(#24201c, #191512); padding: 6% 8%; display: flex; flex-direction: column; align-items: center; gap: 6px; box-shadow: inset 0 0 0 10px #1f1b18; }
+.ws__panel strong { font: 800 calc(var(--wsw, 46) * var(--u) * .075 / var(--s, .6))/1 var(--font-wall); color: #f1e9dc; letter-spacing: .04em; }
+.ws__panel small { font: 800 calc(var(--wsw, 46) * var(--u) * .03 / var(--s, .6))/1 var(--font-body); color: var(--accent); letter-spacing: .3em; }
+
+/* neon sign */
+.neon-sign {
+  font: 700 calc(4.6 * var(--u))/1 var(--font-sign); letter-spacing: .02em; color: #fff4f0;
+  text-shadow: 0 0 4px #fff, 0 0 12px #ff6a3d, 0 0 28px #ff4a1a, 0 0 54px rgba(255,74,26,.7);
+  animation: neon 5s infinite;
+}
+.neon-sign--green { text-shadow: 0 0 4px #fff, 0 0 12px #3cf08c, 0 0 28px #1fd474, 0 0 54px rgba(31,212,116,.6); }
+@keyframes neon { 0%, 18%, 22%, 60%, 64%, 100% { opacity: 1; } 20%, 62% { opacity: .55; } }
+html:not(.is-3d) .wallfront { transform: none; }
+
+/* =========================================================
+   REAL 3D TABLES with photographic wood + real cut-out objects
+   ========================================================= */
+.table {
+  --tw: 60; --th: 26; --td: 16;
+  position: absolute; bottom: 0;
+  width: calc(var(--tw) * var(--u)); height: calc(var(--th) * var(--u));
+  margin-left: calc(var(--tw) * var(--u) / -2);
+  transform-style: preserve-3d;
+  transform: translateZ(calc(var(--D) * (1 + var(--z))));
+}
+.table--walnut { --wood: #6b4527; --woodEdge: #4a2e19; }
+.table--oak    { --wood: #c9a77c; --woodEdge: #9c7a52; }
+.table--dark   { --wood: #26221f; --woodEdge: #151210; --tex: none; }
+/* top surface lies flat, going back into the room */
+.table__top {
+  position: absolute; left: 0; top: 0; width: 100%; height: calc(var(--td) * var(--u));
+  transform-origin: 50% 0; transform: rotateX(-90deg) translateZ(1px);
+  background: var(--tex, none) center / 100% 100% no-repeat, var(--wood);
+  box-shadow: inset 0 0 calc(2 * var(--u)) rgba(0,0,0,.25);
+}
+.table__top::after { /* light pool from the ceiling lamp */
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(60% 120% at 50% 100%, rgba(255,240,215,.22), transparent 70%);
+}
+/* front edge (slab thickness) */
+.table__edge {
+  position: absolute; left: 0; top: 0; width: 100%; height: calc(1.6 * var(--u));
+  background: var(--tex, none) center 30% / 100% 900% no-repeat, var(--woodEdge);
+  box-shadow: inset 0 -2px 3px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.18);
+  filter: brightness(.82);
+}
+.table__leg {
+  position: absolute; top: calc(1.6 * var(--u)); bottom: 0; width: calc(1.6 * var(--u));
+  background: linear-gradient(90deg, #1b1b1d, #3c3c40 45%, #141416);
+}
+.table__leg--fl { left: 4%; } .table__leg--fr { right: 4%; }
+.table__leg--bl { left: 4%; transform: translateZ(calc(var(--td) * var(--u) * -0.9)); filter: brightness(.6); }
+.table__leg--br { right: 4%; transform: translateZ(calc(var(--td) * var(--u) * -0.9)); filter: brightness(.6); }
+.table--panel .table__leg { display: none; }
+.table__panel { /* counter-style solid front */
+  position: absolute; left: 0; right: 0; top: calc(1.6 * var(--u)); bottom: 0;
+  background: linear-gradient(#24201c, #15120f); box-shadow: inset 0 0 0 calc(.8 * var(--u)) #1d1916;
+}
+.table__floorshadow {
+  position: absolute; left: -6%; right: -6%; bottom: 0; height: calc(var(--td) * var(--u) * 1.3);
+  transform-origin: 50% 100%; transform: rotateX(-90deg) translateZ(1px) translateY(calc(var(--td) * var(--u) * -0.15));
+  background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent);
+}
+/* objects stand on the top surface, half-way back */
+.table__items { position: absolute; left: 0; top: 0; width: 100%; height: 0; transform-style: preserve-3d; }
+.thing {
+  position: absolute; bottom: 0; width: calc(var(--iw) * var(--u));
+  margin-left: calc(var(--iw) * var(--u) / -2);
+  transform: translateZ(calc(var(--td) * var(--u) * (-0.5 + var(--dz, 0))));
+  transform-origin: 50% 100%;
+}
+.thing img { display: block; width: 100%; height: auto; filter: drop-shadow(0 calc(.6 * var(--u)) calc(.6 * var(--u)) rgba(0,0,0,.35)); }
+.thing::after { /* contact shadow on the table */
+  content: ''; position: absolute; left: 8%; right: 8%; bottom: calc(-.6 * var(--u)); height: calc(1.4 * var(--u));
+  background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); z-index: -1;
+}
+
+/* Tech-signage type: Montserrat, uppercase, extra bold */
+.paint { text-transform: uppercase; letter-spacing: -0.01em; font-weight: 800; line-height: .95; }
+.paint-xl { font-size: calc(11.5 * var(--u)); }
+.paint-lg { font-size: calc(9 * var(--u)); }
+.poster h3 { text-transform: uppercase; letter-spacing: .01em; }
+
+.table__panel { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(.8 * var(--u)); }
+.table__panel strong { font: 800 calc(3.4 * var(--u))/1 var(--font-wall); color: #f1e9dc; letter-spacing: .12em; }
+.table__panel small { font: 700 calc(1.3 * var(--u))/1 var(--font-body); color: var(--accent); letter-spacing: .34em; }
+
+/* =========================================================
+   THICK WALLS — each partition is built from solid boxes.
+   Partition-local axes: x = depth (0 = front, 100% = back wall),
+   y = height, z = wall thickness (+z faces THIS room, −z the neighbour)
+   ========================================================= */
+.room { --T: calc(5.5 * var(--u)); --trim: #ece7de; }
+.wb { position: absolute; top: 0; height: 100%; transform-style: preserve-3d; }
+.wb--front  { left: 0;   width: 36%; }
+.wb--lintel { left: 36%; width: 40%; height: 22%; }
+.wb--back   { left: 76%; width: 24%; }
+.wb--full   { left: 0;   width: 100%; }
+.wf { position: absolute; display: block; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.wf--in, .wf--out {
+  inset: 0;
+  background-image:
+    linear-gradient(to top, rgba(0,0,0,.22) 0, rgba(0,0,0,.22) calc(3.6 * var(--u)), rgba(255,255,255,.12) calc(3.6 * var(--u)), transparent calc(3.9 * var(--u))),
+    linear-gradient(90deg, rgba(255,255,255,.07), transparent 45%, rgba(0,0,0,.2)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.wf--in  { transform: translateZ(calc(var(--T) / 2)); background-color: color-mix(in srgb, var(--wall) 88%, #000); }
+.wf--out { transform: rotateY(180deg) translateZ(calc(var(--T) / 2)); background-color: color-mix(in srgb, var(--wallPrev) 88%, #000); }
+.partition--end .wf--in  { background-color: color-mix(in srgb, var(--wallNext) 88%, #000); }
+.partition--end .wf--out { background-color: color-mix(in srgb, var(--wall) 88%, #000); }
+/* cap = the wall's cut end facing you; jamb = door-frame side; under = lintel soffit */
+.wf--cap  { left: 0;    top: 0; width: var(--T); height: 100%; margin-left: calc(var(--T) / -2); transform: rotateY(-90deg);
+  background: linear-gradient(90deg, #f6f2ea, var(--trim) 60%, #d9d3c8); box-shadow: inset 0 calc(-3.6 * var(--u)) 0 rgba(0,0,0,.18); }
+.wf--jamb { left: 100%; top: 0; width: var(--T); height: 100%; margin-left: calc(var(--T) / -2); transform: rotateY(90deg);
+  background: linear-gradient(90deg, #cfc8bc, var(--trim) 40%, #bfb8ac); }
+.wf--top  { left: 0; top: 0; width: 100%; height: var(--T); margin-top: calc(var(--T) / -2); transform: rotateX(90deg); background: #cfc9bf; }
+.wf--under{ left: 0; top: 100%; width: 100%; height: var(--T); margin-top: calc(var(--T) / -2); transform: rotateX(-90deg);
+  background: linear-gradient(#bcb5a9, var(--trim)); }
+.wb--back .wf--cap { background: linear-gradient(90deg, #d9d3c8, var(--trim) 50%, #cbc4b8); }
+.wf__poster { position: absolute; inset: 0; display: grid; place-items: center; }
+/* side-wall posters sit on the narrow pillar beside each doorway: keep them
+   small enough to stay inside it (long words like CARTRIDGES must not push past the edge) */
+.wf__poster .poster {
+  width: 72% !important; max-height: 70%; overflow: hidden;
+  padding: calc(1.5 * var(--u)) calc(1.6 * var(--u));
+  font-size: calc(1.35 * var(--u)); line-height: 1.35;
+}
+.wf__poster .poster h3 { font-size: calc(1.85 * var(--u)); line-height: 1.05; margin-bottom: calc(.8 * var(--u)); hyphens: manual; }
+@media (max-width: 760px) {
+  .wf__poster .poster { width: 80% !important; padding: calc(1 * var(--u)); }
+  .wf__poster .poster h3 { font-size: calc(1.5 * var(--u)); }
+}
+.wf__poster .poster.tape::before { width: calc(6 * var(--u)); height: calc(1.8 * var(--u)); top: calc(-1 * var(--u)); }
+
+/* ---------- glass door in each opening ---------- */
+.door {
+  position: absolute; left: 36%; width: 40%; top: 22%; bottom: 0;
+  transform-origin: 100% 50%;
+  transform: rotateY(calc(var(--open, 0) * 82deg));
+  transform-style: preserve-3d;
+}
+.door__glass {
+  position: absolute; inset: 0;
+  border: calc(1 * var(--u)) solid #8d9197;
+  border-bottom-width: calc(2.4 * var(--u));
+  border-radius: 2px;
+  background:
+    linear-gradient(118deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,.05) 22%, rgba(185,220,232,.10) 46%, rgba(255,255,255,.22) 54%, rgba(255,255,255,.03) 66%, rgba(170,205,222,.14) 100%);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.35), inset 0 0 calc(3 * var(--u)) rgba(160,200,215,.25), 0 0 0 1px rgba(0,0,0,.25);
+}
+.door__label {
+  position: absolute; left: 0; right: 0; top: 18%; text-align: center;
+  font: 700 calc(1.5 * var(--u))/1.3 var(--font-body); letter-spacing: .22em; text-transform: uppercase;
+  color: rgba(255,255,255,.75); text-shadow: 0 0 1px rgba(0,0,0,.25);
+}
+.door__band { position: absolute; left: calc(1 * var(--u)); right: calc(1 * var(--u)); top: 52%; height: 7%;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.42) 0 3px, rgba(255,255,255,.28) 3px 6px); }
+.door__handle {
+  position: absolute; left: 12%; top: 38%; height: 26%; width: calc(.9 * var(--u)); border-radius: 99px;
+  background: linear-gradient(90deg, #6f737a, #f3f4f6 45%, #9da1a7);
+  transform: translateZ(calc(1.6 * var(--u)));
+  box-shadow: 0 0 0 1px rgba(0,0,0,.2);
+}
+
+/* ---------- realistic light: white ceiling, recessed downlights, wall scallops ---------- */
+.ceiling { background: linear-gradient(to top, #f3f0ea, #d9d4cb) !important; }
+.ceiling .lamp { width: 8%; height: 14%; top: 50%; box-shadow: 0 0 calc(4 * var(--u)) calc(1.5 * var(--u)) rgba(255,236,200,.55);
+  background: radial-gradient(closest-side, #fffef8, #fff3d6 55%, #d8cfbf 72%, #bfb6a6 100%); }
+.lamp--a { left: 28% !important; } .lamp--b { left: 72% !important; }
+.back { box-shadow: inset 0 0 calc(6 * var(--u)) rgba(0,0,0,.28), inset 0 calc(4 * var(--u)) calc(6 * var(--u)) rgba(0,0,0,.12); }
+.back__cone { position: absolute; top: 0; width: 34%; height: 78%; pointer-events: none;
+  background: radial-gradient(48% 100% at 50% 0%, rgba(255,246,226,.42), rgba(255,246,226,.12) 45%, transparent 75%); }
+.back__cone--a { left: 11%; } .back__cone--b { left: 55%; }
+.floor::before { content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  box-shadow: inset 0 calc(-3 * var(--u)) calc(4 * var(--u)) rgba(0,0,0,.35); }
+.floor::after { background:
+  linear-gradient(to top, rgba(255,255,255,.10), transparent 35%),
+  radial-gradient(60% 45% at 30% 85%, rgba(255,240,215,.16), transparent 70%),
+  radial-gradient(60% 45% at 70% 85%, rgba(255,240,215,.16), transparent 70%),
+  linear-gradient(to bottom, rgba(0,0,0,0) 40%, rgba(0,0,0,.18)) !important; }
+.stage::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 60%, rgba(0,0,0,.38)); }
+.hud__top { background: linear-gradient(rgba(12,10,9,.62), rgba(12,10,9,0)); padding-bottom: 34px !important; }
+
+.door__label { backface-visibility: hidden; -webkit-backface-visibility: hidden; transform: translateZ(1px); }
+.door__label--back { transform: rotateY(180deg) translateZ(1px); }
+
+/* reception: digital tagline */
+.digital-line { font-family: var(--font-digital); text-align: center; color: #12304f; max-width: 60em; display: flex; flex-direction: column; gap: calc(.9 * var(--u)); margin-top: calc(.6 * var(--u)); }
+.digital-line strong { font-weight: 800; font-size: calc(3.1 * var(--u)); letter-spacing: .06em; text-transform: uppercase; color: #0f2c52;
+  text-shadow: 0 0 calc(1.2 * var(--u)) rgba(80,160,255,.28); }
+.digital-line span { font-weight: 500; font-size: calc(1.75 * var(--u)); letter-spacing: .04em; line-height: 1.5; color: #2a3a4c; }
+/* reception desk wording */
+.table__panel .table__words { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: calc(.6 * var(--u)) calc(1.4 * var(--u));
+  font: 800 calc(2.05 * var(--u))/1.2 var(--font-wall); letter-spacing: .1em; text-transform: uppercase; color: #f1e9dc; padding: 0 calc(2 * var(--u)); white-space: nowrap; flex-wrap: nowrap; }
+.table__panel .table__words .sep { font-style: normal; color: var(--accent); font-weight: 400; }
+.table__panel { box-shadow: inset 0 0 0 calc(.8 * var(--u)) #1d1916, inset 0 calc(1.2 * var(--u)) calc(2 * var(--u)) rgba(0,0,0,.4); }
+
+/* ---------- grounded objects ---------- */
+.thing { transform-style: preserve-3d; }
+.thing::after { display: none; }
+.thing img { filter: none; position: relative; }
+.thing__shadow { /* soft shadow lying flat on the table top, under & behind the object */
+  position: absolute; left: 4%; right: 4%; bottom: 0; height: calc(var(--iw) * var(--u) * .45);
+  transform-origin: 50% 100%; transform: rotateX(90deg) translateZ(1px);
+  background: radial-gradient(50% 45% at 50% 70%, rgba(0,0,0,.55), rgba(0,0,0,.18) 55%, transparent 75%);
+}
+.thing--flat { transform: translateZ(calc(var(--td) * var(--u) * (-0.5 + var(--dz, 0)))) rotateX(64deg) rotateZ(var(--rot)) translateZ(1.5px); transform-origin: 50% 100%; }
+.thing--flat img { filter: drop-shadow(0 calc(.3 * var(--u)) calc(.4 * var(--u)) rgba(0,0,0,.35)); }
+/* deeper table tops so objects have room to sit */
+.table__items .thing:not(.thing--flat) { transform: translateZ(calc(var(--td) * var(--u) * (-0.5 + var(--dz, 0)))); }
+
+/* frame slideshow (cross-fade) */
+.frame__mat--slides { display: grid; }
+.frame__mat--slides .slide { grid-area: 1 / 1; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; animation: slide calc(var(--n) * 5s) infinite; animation-delay: calc(var(--k) * 5s); opacity: 0; }
+.frame__mat--slides .slide--first { opacity: 1; }
+@keyframes slide { 0% { opacity: 0; } 4% { opacity: 1; } 30% { opacity: 1; } 36% { opacity: 0; } 100% { opacity: 0; } }
+
+/* objects standing on the floor */
+.flooritem { position: absolute; bottom: 0; width: calc(var(--fw2) * var(--u)); height: calc(var(--fh) * var(--u));
+  margin-left: calc(var(--fw2) * var(--u) / -2); transform-style: preserve-3d;
+  transform: translateZ(calc(var(--D) * (1 + var(--z)))); }
+.flooritem img { display: block; width: 100%; height: 100%; position: relative; }
+.flooritem__shadow { position: absolute; left: -10%; right: -10%; bottom: 0; height: calc(var(--fw2) * var(--u) * .9);
+  transform-origin: 50% 100%; transform: rotateX(90deg) translateZ(1px);
+  background: radial-gradient(50% 50% at 50% 60%, rgba(0,0,0,.55), transparent 75%); }
+
+/* brand board with logos */
+.brand-board li.logo-tile { background: #fff; border-color: rgba(255,255,255,.6); padding: calc(.8 * var(--u)) calc(1.2 * var(--u)); display: grid; place-items: center; }
+.brand-board li.logo-tile img { height: calc(3 * var(--u)); width: auto; max-width: calc(12 * var(--u)); object-fit: contain; display: block; }

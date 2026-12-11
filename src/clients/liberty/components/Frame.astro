@@ -1,0 +1,28 @@
+---
+/** A framed photo or illustration standing off the wall as a real 3D box, lit by a picture light.
+ *  SVG illustrations are passed through as-is; raster photos get responsive sizes.
+ *  Pass `slides` to make the frame cycle through several images (cross-fade). */
+import { Image } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+interface Props { src: ImageMetadata; alt: string; label?: string; w?: number; r?: number; dark?: boolean; slides?: ImageMetadata[]; }
+const { src, alt, label, w = 30, r = 0, dark = false, slides = [] } = Astro.props;
+const all = [src, ...slides];
+---
+<figure class="frame-wrap" data-hang>
+  <div class={`frame ${dark ? 'frame--dark' : ''}`} style={`--fw:${w}; --r:${r}deg;`}>
+    <span class="frame__cast" aria-hidden="true"></span>
+    <span class="frame__edge frame__edge--t" aria-hidden="true"></span>
+    <span class="frame__edge frame__edge--b" aria-hidden="true"></span>
+    <span class="frame__edge frame__edge--l" aria-hidden="true"></span>
+    <span class="frame__edge frame__edge--r" aria-hidden="true"></span>
+    <span class="frame__light" aria-hidden="true"></span>
+    <div class={`frame__mat ${all.length > 1 ? 'frame__mat--slides' : ''}`} style={`--n:${all.length};`}>
+      {all.map((img, i) => img.format === 'svg'
+        ? <img src={img.src} alt={i === 0 ? alt : ''} width={img.width} height={img.height} decoding="async" style={`--k:${i};`} class={i > 0 ? 'slide' : 'slide slide--first'} />
+        : <Image src={img} alt={i === 0 ? alt : ''} widths={[600, 900, 1200]} sizes="(max-width: 760px) 80vw, 45vw" loading="eager" decoding="async" style={`--k:${i};`} class={i > 0 ? 'slide' : 'slide slide--first'} />)}
+      <span class="frame__glow" aria-hidden="true"></span>
+      <span class="frame__glass" aria-hidden="true"></span>
+    </div>
+    {label && <figcaption class="frame__plate">{label}</figcaption>}
+  </div>
+</figure>
