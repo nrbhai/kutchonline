@@ -158,6 +158,13 @@ a.gem-card:active {
   object-fit: cover;
 }
 
+/* Places without a verified photo yet keep a plain panel instead of showing another place's picture */
+.gem-media--empty {
+  aspect-ratio: 16 / 11;
+  background: var(--bg, #e4e8ee);
+  box-shadow: inset 4px 4px 10px rgba(28, 36, 51, 0.12), inset -4px -4px 10px rgba(255, 255, 255, 0.7);
+}
+
 .gem-tag {
   position: absolute;
   top: 12px;

@@ -33,11 +33,11 @@ import { gemHref } from "../../lib/places.js";
             id={`region-${region.id}`}
           >
             {regionGems.map((gem) => {
-              const [src, alt] = gemImages[gem.id];
+              const [src, alt] = gemImages[gem.id] ?? [];
               return (
                 <a class="gem-card" href={gemHref(gem)}>
-                  <div class="gem-media">
-                    <img src={encodeURI(src)} alt={alt} loading="lazy" decoding="async" width="640" height="440" />
+                  <div class={src ? "gem-media" : "gem-media gem-media--empty"}>
+                    {src && <img src={encodeURI(src)} alt={alt} loading="lazy" decoding="async" width="640" height="440" />}
                     <span class="gem-tag">{gem.category}</span>
                   </div>
                   <div class="gem-body">

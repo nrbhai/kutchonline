@@ -65,7 +65,7 @@ function folderGallery(folder, name) {
     .readdirSync(dir)
     .filter((file) => file.endsWith(".webp"))
     .sort()
-    .map((file, i) => ({ src: `/images/${folder}/${file}`, alt: `${name}, photo ${i + 1}` }));
+    .map((file) => ({ src: `/images/${folder}/${file}` }));
 }
 
 // Up to four other gems from the same region, starting after this one
@@ -173,6 +173,6 @@ export function placeTitle(place) {
   const tagline = rest.join(" — ").trim();
   return {
     name: rawName.replace(/\s+/g, " ").trim(),
-    tagline: /Tourist Attraction|MyKutch/i.test(tagline) ? "" : tagline
+    tagline: /Tourist Attraction/i.test(tagline) ? "" : tagline
   };
 }
