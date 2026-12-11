@@ -292,6 +292,40 @@
         "top_rated": "",
         "address": "109, Balram Complex, Station Road",
         "place_id": ""
+      },
+      {
+        "name": "Jigar Joshi",
+        "phone": "9879757772",
+        "area": "Bhuj",
+        "tags": [
+          "Professional accounting",
+          "income tax and GST consulting in Bhuj and Kutch",
+          "with over 20 years of experience."
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "G7, Maruti Plot, Sanskar Nagar, Bhuj Kutch",
+        "place_id": ""
+      },
+      {
+        "name": "Marutinandan Associates",
+        "phone": "7096444402",
+        "area": "Bhuj",
+        "tags": [
+          "Accounting",
+          "Income Tax",
+          "GST",
+          "TDS",
+          "Tax Audit"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "212,Meri Raja Ram Complex, Hospital Road, Bhuj Kutch",
+        "place_id": ""
       }
     ]
   },
@@ -989,7 +1023,7 @@
     "id": "art-crafts",
     "name": "Art & Crafts",
     "icon": "🎨",
-    "gu_name": "Art & Crafts",
+    "gu_name": "આર્ટ અને ક્રાફ્ટ",
     "providers": [
       {
         "name": "Resin Art ( Jigna B Rudani )",
@@ -1476,7 +1510,7 @@
       {
         "name": "BMCB Bank",
         "phone": "7069016179",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -1526,6 +1560,27 @@
         "top_rated": "",
         "address": "Station Road, Bhuj",
         "place_id": ""
+      },
+      {
+        "name": "Adwait Dholakia",
+        "phone": "9925169123",
+        "area": "Bhuj",
+        "tags": [
+          "All Types Loan consultant & Investment Adviser",
+          "Home loan",
+          "property against loan",
+          "Car loan",
+          "Business loan",
+          "personal loan Mutual fund advisor",
+          "SiP",
+          "Mutual fund investment guide"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -1533,7 +1588,7 @@
     "id": "beauty-parlour",
     "name": "Beauty Parlour",
     "icon": "💄",
-    "gu_name": "Beauty Parlour",
+    "gu_name": "બ્યુટી પાર્લર",
     "providers": [
       {
         "name": "Sahiyar Beauty Parlour",
@@ -1547,9 +1602,9 @@
         ],
         "webpage": "",
         "badge": "",
-        "verified": "",
+        "verified": "Yes",
         "top_rated": "",
-        "address": "Chatthi Bari Ring Road, Near Jay Ambe Sherdi",
+        "address": "Opp. Gebansha Pir, Near Murlidhar Dairy, Near Rishwa Dosa, Chatthi Bari Ring Road,",
         "place_id": ""
       },
       {
@@ -1811,18 +1866,6 @@
         "place_id": ""
       },
       {
-        "name": "Leena Builders",
-        "phone": "9909891723",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Leena Builders, Shree Kshetrapal 2, 203, Opp. Commerce College Road, Mirzapar Road, Shivkrupa Nagar, Bhuj, Gujarat 370001, India",
-        "place_id": "ChIJ3XhdUpMdUTkRoVPIH1LLFJ4"
-      },
-      {
         "name": "Krishna Residency (Bhatia Land Developers and Consultants)",
         "phone": "9033401087",
         "area": "Bhuj",
@@ -2055,10 +2098,10 @@
           "INCOME TAX",
           "CONSULTANCY"
         ],
-        "webpage": "",
+        "webpage": "ca-ritu-thacker",
         "badge": "",
-        "verified": "",
-        "top_rated": "",
+        "verified": "Yes",
+        "top_rated": "Yes",
         "address": "211, JV Sqaure 2, Sanskarnagar, Bhuj-Kachchh",
         "place_id": ""
       },
@@ -2340,6 +2383,25 @@
         "verified": "",
         "top_rated": "",
         "address": "Shop No.2, Dhaval Commercial Center, Chatthi Bari Ring Road, Bhuj, Gujarat 370001",
+        "place_id": ""
+      },
+      {
+        "name": "Shree Sahjanand Enterprises",
+        "phone": "9375311853",
+        "area": "215, Shah Commercial centre Station Road",
+        "tags": [
+          "CCTV camera",
+          "All Type security system",
+          "current counting machine",
+          "computer",
+          "printer",
+          "laptop"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
         "place_id": ""
       }
     ]
@@ -2969,7 +3031,7 @@
     "id": "choreographers-dance",
     "name": "Choreographers / Dance",
     "icon": "💃",
-    "gu_name": "Choreographers / Dance",
+    "gu_name": "કોરિયોગ્રાફર / ડાન્સ",
     "providers": [
       {
         "name": "Hiten Dance Academy",
@@ -3063,18 +3125,6 @@
     "icon": "👷",
     "gu_name": "સિવિલ કોન્ટ્રાક્ટર",
     "providers": [
-      {
-        "name": "Leena Builders",
-        "phone": "9909891723",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Leena Builders, Shree Kshetrapal 2, 203, Opp. Commerce College Road, Mirzapar Road, Shivkrupa Nagar, Bhuj, Gujarat 370001, India",
-        "place_id": "ChIJ3XhdUpMdUTkRoVPIH1LLFJ4"
-      },
       {
         "name": "Dwarika Infra Projects Co.",
         "phone": "9825227738",
@@ -3318,7 +3368,7 @@
     "id": "cloud-kitchen",
     "name": "Cloud Kitchen",
     "icon": "🍳",
-    "gu_name": "Cloud Kitchen",
+    "gu_name": "ક્લાઉડ કિચન",
     "providers": [
       {
         "name": "Apnu Rasodu",
@@ -3457,6 +3507,38 @@
         "top_rated": "",
         "address": "Sanskar Nagar, Maruti Plot",
         "place_id": ""
+      },
+      {
+        "name": "Royal Cricket Academy",
+        "phone": "9099918008",
+        "area": "Bhuj",
+        "tags": [
+          "Cricket academy"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Royal cricket academy જયુબિલી ગ્રાઉન્ડ ભુજ",
+        "place_id": ""
+      },
+      {
+        "name": "Sports Consultant",
+        "phone": "9825714390",
+        "area": "Bhuj",
+        "tags": [
+          "Professional Sports Guidance",
+          "Coaching & Training",
+          "Tournament/Event Organization",
+          "Refereeing",
+          "and Various Sports Services Available."
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -3568,6 +3650,34 @@
         "verified": "",
         "top_rated": "",
         "address": "207, Uplipal Rd, Old Dhatia Falia, Bhuj, Gujarat 370001",
+        "place_id": ""
+      },
+      {
+        "name": "Softbit Computer Classes",
+        "phone": "9426253798",
+        "area": "Bhuj",
+        "tags": [
+          "Computer Class"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Softbit Computer Classes",
+        "phone": "9426788656",
+        "area": "Kera",
+        "tags": [
+          "Softbit Computer Class"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Kera",
         "place_id": ""
       }
     ]
@@ -3899,7 +4009,7 @@
         ],
         "webpage": "",
         "badge": "",
-        "verified": "",
+        "verified": "Yes",
         "top_rated": "",
         "address": "Opp. Hatkeswar Temple, Tapovan Apt. 1st Floor, Uplipal Road Bhuj",
         "place_id": "ChIJ_4U7bQAeUTkRWaPznoXNPBw"
@@ -3951,6 +4061,95 @@
         "top_rated": "",
         "address": "Hill View Residency, Plot No. 58, RTO Relocation Site, Madhapar, Bhuj, Gujarat 370020, India",
         "place_id": "ChIJu8ZoKB7hUDkR3UTS-Gh9ozI"
+      },
+      {
+        "name": "Manjri Computer Centre",
+        "phone": "9727959156",
+        "area": "Bhuj",
+        "tags": [
+          "Computer/printer/ups/cctv all product sales and service"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Ujjam Computer",
+        "phone": "9824230399",
+        "area": "Bhuj",
+        "tags": [
+          "Laptop Desktop Printer Referbish Laptop Desktop"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 4 shanti chamber statation Road Opp SBI Bank",
+        "place_id": ""
+      },
+      {
+        "name": "Ujjam Computer",
+        "phone": "9824230389",
+        "area": "Bhuj",
+        "tags": [
+          "Laptop Desktop Printer sales service"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 4 Shanti chamber statation Road",
+        "place_id": ""
+      },
+      {
+        "name": "Universe Computer Crae",
+        "phone": "7874544755",
+        "area": "Bhuj",
+        "tags": [
+          "Computer",
+          "CCTV",
+          "Laptop ETC"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "25,Asha complex, B/H Dilip auto agency,station road,",
+        "place_id": ""
+      },
+      {
+        "name": "Universe Computer Care",
+        "phone": "7874544755",
+        "area": "Bhuj",
+        "tags": [
+          "CCTV",
+          "Laptop",
+          "Desktop",
+          "UPS & many more IT product service provider"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "25,asha complex,B/H Dilip auto agency,Station road",
+        "place_id": ""
+      },
+      {
+        "name": "Vardhman Computer",
+        "phone": "9426042580",
+        "area": "Bhuj",
+        "tags": [
+          "COMPUTER SALES & SERVIES / LAP[TOP REPAIR /PRINTER / CCTV PRODUCTS"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO. 3 HINGLAJ WADI OPP SANTOSHI MAA TEMPLE V D HIGH SCHOOL ROAD BHUJ-KACHCHH",
+        "place_id": ""
       }
     ]
   },
@@ -4087,6 +4286,22 @@
         "top_rated": "",
         "address": "6MXF+X88, Punchmukha Hanuman Rd, Dharanagar Kodki, Old Dhatia Falia, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJAQGX6P7hUDkRpQEC8KaEePE"
+      },
+      {
+        "name": "Nandan Courier ( F J Enterprise )",
+        "phone": "9558553535",
+        "area": "Bhuj",
+        "tags": [
+          "courier",
+          "domestic",
+          "international"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 1, Near Bhuj Commercial Bank, New Station Road,",
+        "place_id": ""
       }
     ]
   },
@@ -4157,6 +4372,25 @@
         "top_rated": "",
         "address": "Shop No 20 Upper, Ground Floor, Shanti Chambers, Station Rd, Lal Tekri, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJ780gPQ_hUDkRK0s5H0RiDLc"
+      },
+      {
+        "name": "Irfan Khalifa",
+        "phone": "7779088311",
+        "area": "Nirona",
+        "tags": [
+          "Pan card",
+          "driving licence",
+          "ayushman catd",
+          "e-shram card",
+          "voter card",
+          "home based services and all types off pvc card printing and delivery"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Nirona",
+        "place_id": ""
       }
     ]
   },
@@ -4437,6 +4671,20 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Mukesh Giri Goswami Photo Club",
+        "phone": "9825758072",
+        "area": "Bhuj",
+        "tags": [
+          "Wooden and acrylic for name plate shop name lighting wala board laser work and customise gift"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Upli pal road hatkeshwar Mandir Nisha mein photo club",
+        "place_id": ""
       }
     ]
   },
@@ -4705,7 +4953,7 @@
     "id": "doctors-md-specialist",
     "name": "Doctors MD ( Specialist )",
     "icon": "🩺",
-    "gu_name": "Doctors MD ( Specialist )",
+    "gu_name": "ડૉક્ટર MD (સ્પેશિયાલિસ્ટ)",
     "providers": [
       {
         "name": "Dr Pankaj Bharadva Neuro and Spine Surgeon",
@@ -5098,7 +5346,7 @@
     "id": "ev-electric-vehicle",
     "name": "EV ( Electric Vehicle )",
     "icon": "🔌",
-    "gu_name": "EV ( Electric Vehicle )",
+    "gu_name": "ઇલેક્ટ્રિક વાહન (EV)",
     "providers": [
       {
         "name": "Pure EV (Subhlabh EV Private Limited)",
@@ -5263,6 +5511,20 @@
         "verified": "",
         "top_rated": "",
         "address": "Shah Commercial Centre, Station Road, Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Jayesh Electric Cp",
+        "phone": "9638935235",
+        "area": "Bhuj",
+        "tags": [
+          "All type of electric goods under one roof"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "4, Krishna chambers Near ICICI bank, station road",
         "place_id": ""
       }
     ]
@@ -5671,7 +5933,7 @@
     "id": "embroidery",
     "name": "Embroidery",
     "icon": "🧵",
-    "gu_name": "Embroidery",
+    "gu_name": "ભરતકામ",
     "providers": [
       {
         "name": "Hand Embroidery",
@@ -6219,6 +6481,66 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Mutual Fund Distributor / Post Office Agent",
+        "phone": "9998471036",
+        "area": "Bhuj",
+        "tags": [
+          "We provide Mutual Fund Distribution and Post Office Savings Services in Bhuj and nearby villages. Our Services: • Mutual Fund Investments – SIP & Lump Sum • Mutual Fund Portfolio Assistance • Post Office RD (Recurring Deposit) • Post Office MIS (Monthly Income Scheme) • Post Office FD (Fixed Deposit) • Guidance for various savings and investment schemes We aim to provide reliable service",
+          "proper guidance and convenient investment solutions to individuals and families. Contact: 9998471036 Location: Bhuj",
+          "Gujarat."
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Mutual Fund Distributor / Post Office Agent",
+        "phone": "9998471036",
+        "area": "Bhuj",
+        "tags": [
+          "We provide Mutual Fund Distribution and Post Office Savings Services in Bhuj and nearby villages. Our Services: • Mutual Fund Investments – SIP & Lump Sum • Mutual Fund Portfolio Assistance • Post Office RD (Recurring Deposit) • Post Office MIS (Monthly Income Scheme) • Post Office FD (Fixed Deposit) • Guidance for various savings and investment schemes We aim to provide reliable service",
+          "proper guidance and convenient investment solutions to individuals and families. Contact: 9998471036 Location: Bhuj",
+          "Gujarat."
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Paytm Pos Card Swipe Machine",
+        "phone": "8141474645",
+        "area": "Bhuj",
+        "tags": [
+          "Paytm ALL IN ONE EDC SWIPE MACHINE Model: A910 *Life Time Plan* 1:- Current Account / Saving Account + GST/Udhya Addhar 3499+18% = 4129/-Mdr:-1.65+GST No Rental Life Time Plan 99"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Kutch Gujarat",
+        "place_id": ""
+      },
+      {
+        "name": "Cst Capital",
+        "phone": "8469758369",
+        "area": "Bhuj",
+        "tags": [
+          "Home Loans & Other Loans"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "1ST FLOOR, NR SANKALP, OPP ANJALI HOTEL, NEW STATION ROAD, BHUJ KACHCHH 370001",
+        "place_id": ""
       }
     ]
   },
@@ -6469,8 +6791,8 @@
         "tags": [],
         "webpage": "",
         "badge": "",
-        "verified": "",
-        "top_rated": "",
+        "verified": "Yes",
+        "top_rated": "Yes",
         "address": "2, Prakashdeep Apprtment, Collage Road, Near, City Police Station Rd, Ghanshyam Nagar, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJjQdbfwEeUTkRDhoEBtcDo54"
       },
@@ -6587,7 +6909,7 @@
     "id": "gps-solutions-",
     "name": "GPS Solutions",
     "icon": "📍",
-    "gu_name": "GPS Solutions",
+    "gu_name": "GPS સોલ્યુશન્સ",
     "providers": [
       {
         "name": "Bhanu Tracker-gps Tracking System",
@@ -6685,7 +7007,7 @@
     "id": "garage-cars",
     "name": "Garage - Cars",
     "icon": "🔧",
-    "gu_name": "Garage - Cars",
+    "gu_name": "ગેરેજ - કાર",
     "providers": [
       {
         "name": "Umiya Motors",
@@ -6892,7 +7214,7 @@
     "id": "garage-trucks",
     "name": "Garage - Trucks",
     "icon": "🚛",
-    "gu_name": "Garage - Trucks",
+    "gu_name": "ગેરેજ - ટ્રક",
     "providers": [
       {
         "name": "Nilkanth Garage",
@@ -7505,7 +7827,7 @@
     "id": "handicraft",
     "name": "Handicraft",
     "icon": "🪡",
-    "gu_name": "Handicraft",
+    "gu_name": "હસ્તકલા",
     "providers": [
       {
         "name": "Hand Painted Fabric Art",
@@ -7785,7 +8107,7 @@
     "id": "home-decoration-items",
     "name": "Home Decoration Items",
     "icon": "🖼️",
-    "gu_name": "Home Decoration Items",
+    "gu_name": "ઘર સજાવટની વસ્તુઓ",
     "providers": [
       {
         "name": "Rua Candles",
@@ -9729,7 +10051,7 @@
     "id": "masons-kadia",
     "name": "Masons / Kadia",
     "icon": "🧱",
-    "gu_name": "Masons / Kadia",
+    "gu_name": "કડિયા / મિસ્ત્રી",
     "providers": [
       {
         "name": "Handyservices In",
@@ -10545,7 +10867,7 @@
     "id": "mudwork",
     "name": "Mudwork",
     "icon": "🏺",
-    "gu_name": "Mudwork",
+    "gu_name": "માટીકામ",
     "providers": [
       {
         "name": "Lippan Art Work",
@@ -10581,7 +10903,7 @@
       },
       {
         "name": "Mariyamben Siddhik",
-        "phone": "7567856744",
+        "phone": "7016623337",
         "area": "Bhuj",
         "tags": [
           "Fancy Pots",
@@ -10840,6 +11162,36 @@
         "verified": "",
         "top_rated": "",
         "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Adwait Dholakia",
+        "phone": "9925169123",
+        "area": "Bhuj",
+        "tags": [
+          "Mutual fund Advisor",
+          "Sip",
+          "Lump sum investment guidance"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "3rd floor Odhavdham Apartment",
+        "place_id": ""
+      },
+      {
+        "name": "Kaivalya Subhashchandra Vora",
+        "phone": "9825563818",
+        "area": "Bhuj",
+        "tags": [
+          "AMFI REGISTERED MUTUAL FUND DISTRIBUTOR"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "7 Hatkesh Chambers 2nd floor above dr.uday ganatra hospital chhathi bari road Bhuj",
         "place_id": ""
       }
     ]
@@ -11193,18 +11545,6 @@
     "icon": "👓",
     "gu_name": "ઓપ્ટિશિયન",
     "providers": [
-      {
-        "name": "Gangar Eyenation - Bhuj",
-        "phone": "8108170361",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 5 & 6,Shree Ravechi Building, Hospital Rd, Jalaram Society, Vijay Nagar, Bhuj, Gujarat 370001, India",
-        "place_id": "ChIJ_VfQy5bhUDkRG9jWDLWx9xk"
-      },
       {
         "name": "Shiv Optics",
         "phone": "9033340265",
@@ -12266,7 +12606,7 @@
     "id": "psychology-counsellor",
     "name": "Psychology counsellor",
     "icon": "🧠",
-    "gu_name": "Psychology counsellor",
+    "gu_name": "મનોવિજ્ઞાન કાઉન્સેલર",
     "providers": [
       {
         "name": "Dipti Manek",
@@ -12459,6 +12799,20 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Unnati RO",
+        "phone": "9638309636",
+        "area": "Bhuj",
+        "tags": [
+          "Water purifier sales and Service"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -12522,7 +12876,7 @@
     "id": "real-estate-agents",
     "name": "Real Estate Agents",
     "icon": "🏘️",
-    "gu_name": "Real Estate Agents",
+    "gu_name": "રિયલ એસ્ટેટ એજન્ટ",
     "providers": []
   },
   {
@@ -12638,6 +12992,21 @@
         "top_rated": "",
         "address": "Durga Electricals, Shop No. 7, Narnarayan Complex, 1, B, H Station Era, New Station Rd, Dharanagar Kodki, Old Dhatia Falia, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJKfvpFwDhUDkRId7CyMmKEt0"
+      },
+      {
+        "name": "Dev Sales & Service",
+        "phone": "9925854004",
+        "area": "Bhuj",
+        "tags": [
+          "Submersible and Self Priming Motor Rewinding Motor Sales",
+          "Motor Service"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Station Road, Near Joshi Petrol Pump, Bhuj Kutch",
+        "place_id": ""
       }
     ]
   },
@@ -13044,7 +13413,24 @@
     "name": "Sanatary",
     "icon": "🚿",
     "gu_name": "સેનિટરી",
-    "providers": []
+    "providers": [
+      {
+        "name": "Monarch Engineers",
+        "phone": "8200179410",
+        "area": "Bhuj",
+        "tags": [
+          "PVC Pipes",
+          "Fittings",
+          "Santary Ware"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      }
+    ]
   },
   {
     "id": "schools",
@@ -13227,6 +13613,20 @@
         "top_rated": "",
         "address": "Gada, Patiya, Jyoti Park, Bhuj, Gujarat 370020, India",
         "place_id": "ChIJ7Wo74SDhUDkR_CAI2Wq2Nyw"
+      },
+      {
+        "name": "Kidzy Play Nursery",
+        "phone": "9157459209",
+        "area": "Bhuj",
+        "tags": [
+          "1).First Day at Nursery 2️⃣ Welcome to Kidzy Play 3️⃣ Kids Playing with Toys 4️⃣ Alphabet Learning Activity 5️⃣ Number Learning Fun 6️⃣ Color Recognition Activity 7️⃣ Rhymes & Dance"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Kidzy Play Nursery, Panchayat Parivar society, old Ravalwadi, near water tank, bhuj-Kutch",
+        "place_id": ""
       }
     ]
   },
@@ -13311,7 +13711,7 @@
       {
         "name": "Wrteam IT Pvt. Ltd.",
         "phone": "9797945459",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13323,7 +13723,7 @@
       {
         "name": "Shree Softech",
         "phone": "8734895330",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13335,7 +13735,7 @@
       {
         "name": "Codelyhut Infotech",
         "phone": "8347736465",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13347,7 +13747,7 @@
       {
         "name": "Amna Technology",
         "phone": "7990913960",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13359,7 +13759,7 @@
       {
         "name": "Lpk Technosoft",
         "phone": "9726134340",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13371,7 +13771,7 @@
       {
         "name": "Teque7",
         "phone": "9725320777",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13383,7 +13783,7 @@
       {
         "name": "Optimatrix Solutions - Website Design Company",
         "phone": "7575058824",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13395,7 +13795,7 @@
       {
         "name": "Infinitie Technologies",
         "phone": "9974692496",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13407,7 +13807,7 @@
       {
         "name": "Jay Dwarkadhish IT Solution",
         "phone": "9978387450",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13419,7 +13819,7 @@
       {
         "name": "Metax Empire Pvt. Ltd.",
         "phone": "8866191952",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13431,7 +13831,7 @@
       {
         "name": "Arkay Apps",
         "phone": "6357605131",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13443,7 +13843,7 @@
       {
         "name": "Romin Interactive®",
         "phone": "9327227900",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13455,7 +13855,7 @@
       {
         "name": "Netcom",
         "phone": "9825730217",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13467,7 +13867,7 @@
       {
         "name": "Kms Techno Solutions",
         "phone": "7621903156",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13479,7 +13879,7 @@
       {
         "name": "Initweb",
         "phone": "8734961011",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13491,7 +13891,7 @@
       {
         "name": "Odhav Technologies Llp",
         "phone": "9586592853",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13503,7 +13903,7 @@
       {
         "name": "Bhagyalaxmi Software",
         "phone": "9428818796",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -13515,7 +13915,7 @@
       {
         "name": "Mysyva Infotech",
         "phone": "8401165880",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14742,7 +15142,7 @@
       {
         "name": "National Sanitation",
         "phone": "9825511228",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14754,7 +15154,7 @@
       {
         "name": "Karmyog Sanitation",
         "phone": "9428080222",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14766,7 +15166,7 @@
       {
         "name": "Kutch Sanitary Stores",
         "phone": "2832225884",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14778,7 +15178,7 @@
       {
         "name": "Karmyog Tiles and Sanitary Ware",
         "phone": "9426473160",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14790,7 +15190,7 @@
       {
         "name": "Labh Sanitary",
         "phone": "9824443607",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14802,7 +15202,7 @@
       {
         "name": "Ghanshyam Sanitary Ware",
         "phone": "9429564770",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14814,7 +15214,7 @@
       {
         "name": "Jaysan Sanitary",
         "phone": "8530024602",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14826,7 +15226,7 @@
       {
         "name": "Moltera Ceramic",
         "phone": "6359668301",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14838,7 +15238,7 @@
       {
         "name": "Aquel Exclusive Gallery - Kajal Enterprise",
         "phone": "9904331199",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14850,7 +15250,7 @@
       {
         "name": "Shri Ram Corporation Bhuj",
         "phone": "9998779598",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14862,7 +15262,7 @@
       {
         "name": "Kanaiya Sanitary",
         "phone": "8866241920",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -14874,7 +15274,7 @@
       {
         "name": "Bhavani Ceramic",
         "phone": "6355507952",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -15921,7 +16321,7 @@
     "providers": [
       {
         "name": "Hari Tech Solutions",
-        "phone": "9512234395",
+        "phone": "9825034580",
         "area": "Bhuj",
         "tags": [
           "Web Designing"
@@ -15992,6 +16392,22 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Yogi Websites",
+        "phone": "9833398688",
+        "area": "Bhuj",
+        "tags": [
+          "Website designing",
+          "Shopify store",
+          "ecommerce store with portal"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -16038,6 +16454,20 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Himalayan Meditation",
+        "phone": "7874785200",
+        "area": "Bhuj",
+        "tags": [
+          "meditation centre in bhuj"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -16045,7 +16475,7 @@
     "id": "acupuncture",
     "name": "Acupuncture",
     "icon": "💉",
-    "gu_name": "Acupuncture",
+    "gu_name": "એક્યુપંક્ચર",
     "providers": [
       {
         "name": "Pioneer Physiotherapy Clinic",
@@ -16113,7 +16543,7 @@
     "id": "audio-sound",
     "name": "Audio & Sound",
     "icon": "🔊",
-    "gu_name": "Audio & Sound",
+    "gu_name": "ઓડિયો અને સાઉન્ડ",
     "providers": [
       {
         "name": "Radioghar",
@@ -16150,6 +16580,18 @@
         "top_rated": "",
         "address": "37 Bhawanidham Old, Lotus Colony Rd, Opp. GK General Hospital, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJ4VhcPJHhUDkRefMRJkgf6fE"
+      },
+      {
+        "name": "Rocky Btr",
+        "phone": "9202900746",
+        "area": "Bhuj",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
       }
     ]
   },
@@ -16157,7 +16599,7 @@
     "id": "ayurveda-products",
     "name": "Ayurveda Products",
     "icon": "🌿",
-    "gu_name": "Ayurveda Products",
+    "gu_name": "આયુર્વેદ ઉત્પાદનો",
     "providers": [
       {
         "name": "Sanskruti Ayurvedam Agnikarma Therapy Centre | Dr. Deval Jethwa",
@@ -16261,7 +16703,7 @@
     "id": "battery",
     "name": "Battery",
     "icon": "🔋",
-    "gu_name": "Battery",
+    "gu_name": "બેટરી",
     "providers": [
       {
         "name": "Ketan Enterprise",
@@ -16488,7 +16930,7 @@
     "id": "beauty-products",
     "name": "Beauty products",
     "icon": "💄",
-    "gu_name": "Beauty products",
+    "gu_name": "બ્યુટી પ્રોડક્ટ્સ",
     "providers": [
       {
         "name": "Krishna Metro",
@@ -16671,7 +17113,7 @@
     "id": "bike-dealers",
     "name": "Bike Dealers",
     "icon": "🏍️",
-    "gu_name": "Bike Dealers",
+    "gu_name": "બાઇક ડીલર",
     "providers": [
       {
         "name": "Dharmasut Autolink Llp",
@@ -16775,7 +17217,7 @@
     "id": "box-cricket",
     "name": "Box Cricket",
     "icon": "🏏",
-    "gu_name": "Box Cricket",
+    "gu_name": "બોક્સ ક્રિકેટ",
     "providers": [
       {
         "name": "The Prince's Arena Box Club",
@@ -16841,10 +17283,13 @@
         "name": "Ashapura Box Cricket and Pickleball",
         "phone": "9537828367",
         "area": "Bhuj",
-        "tags": [],
+        "tags": [
+          "Box Cricket",
+          "Pickle Ball"
+        ],
         "webpage": "",
         "badge": "",
-        "verified": "",
+        "verified": "Yes",
         "top_rated": "",
         "address": "Mundra - Bhuj Rd, Near Nayra Petrol Pump, Opp. Kovai Nagar, Ganshyam Nagar, Silver City Twp, Bhuj, Gujarat 370015, India",
         "place_id": "ChIJcbnfDAAfUTkRR3ZFWAyamTM"
@@ -16860,18 +17305,6 @@
         "top_rated": "",
         "address": "Shop No 1, Shiv Paras Rd, Sukhpar, Madanpur, Bhuj, Gujarat 370040, India",
         "place_id": "ChIJB253KnofUTkRkL9cwfS9fXU"
-      },
-      {
-        "name": "City Sports Centre Nx",
-        "phone": "9712779327",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop Number 9, And 10, Ashapura Ring Rd, Opposite Gymkhana, Near Bhuj Nagar Palika, Ghanshyam Nagar, Bhuj, Gujarat 370001, India",
-        "place_id": "ChIJMxBvBFHhUDkRbGOKYSJXn5o"
       }
     ]
   },
@@ -16879,7 +17312,7 @@
     "id": "bus-rentals",
     "name": "Bus Rentals",
     "icon": "🚌",
-    "gu_name": "Bus Rentals",
+    "gu_name": "બસ ભાડે",
     "providers": [
       {
         "name": "Hari Krishna Tourism",
@@ -16942,7 +17375,7 @@
     "id": "car-brokers",
     "name": "Car Brokers",
     "icon": "🚗",
-    "gu_name": "Car Brokers",
+    "gu_name": "કાર બ્રોકર",
     "providers": [
       {
         "name": "Pradeep Shah Maheswari ( Swami Auto )",
@@ -17082,7 +17515,7 @@
     "id": "crackers",
     "name": "Crackers",
     "icon": "🎆",
-    "gu_name": "Crackers",
+    "gu_name": "ફટાકડા",
     "providers": [
       {
         "name": "Paresh Bhai Patang Wala",
@@ -17114,7 +17547,7 @@
     "id": "curtains",
     "name": "Curtains",
     "icon": "🪟",
-    "gu_name": "Curtains",
+    "gu_name": "પડદા",
     "providers": [
       {
         "name": "Shri Swaminarayan Curtains",
@@ -17158,7 +17591,7 @@
     "id": "dhramshala",
     "name": "Dhramshala",
     "icon": "🛕",
-    "gu_name": "Dhramshala",
+    "gu_name": "ધર્મશાળા",
     "providers": [
       {
         "name": "Sheth Dosabhai Lalchand Dharamshala - Dharamshala, Jain Dharamshala, Bhuj Dharamshala",
@@ -17298,7 +17731,7 @@
     "id": "drone-pilot",
     "name": "Drone Pilot",
     "icon": "🚁",
-    "gu_name": "Drone Pilot",
+    "gu_name": "ડ્રોન પાઇલટ",
     "providers": [
       {
         "name": "Drone Pilot",
@@ -17330,7 +17763,7 @@
     "id": "electronic-parts",
     "name": "Electronic Parts",
     "icon": "🔌",
-    "gu_name": "Electronic Parts",
+    "gu_name": "ઇલેક્ટ્રોનિક પાર્ટ્સ",
     "providers": [
       {
         "name": "High Tech Electrical Services || All Electrical & Mechanical Industrial Material Solutions at One Place",
@@ -17350,7 +17783,7 @@
     "id": "eye-specialist",
     "name": "Eye Specialist",
     "icon": "👁️",
-    "gu_name": "Eye Specialist",
+    "gu_name": "આંખના નિષ્ણાત",
     "providers": [
       {
         "name": "Kutch Eye Care - Dr. Dev Soni",
@@ -17514,7 +17947,7 @@
     "id": "furniture",
     "name": "Furniture",
     "icon": "🛋️",
-    "gu_name": "Furniture",
+    "gu_name": "ફર્નિચર",
     "providers": [
       {
         "name": "Ekta Trading",
@@ -17592,6 +18025,18 @@
         "top_rated": "",
         "address": "",
         "place_id": ""
+      },
+      {
+        "name": "Goodluck Matress",
+        "phone": "9913374213",
+        "area": "Bhuj",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "Yes",
+        "top_rated": "Yes",
+        "address": "",
+        "place_id": ""
       }
     ]
   },
@@ -17599,7 +18044,7 @@
     "id": "game-zone",
     "name": "Game Zone",
     "icon": "🎮",
-    "gu_name": "Game Zone",
+    "gu_name": "ગેમ ઝોન",
     "providers": [
       {
         "name": "Next Nine Pub and Gaming",
@@ -17727,7 +18172,7 @@
     "id": "gas-distribution-services",
     "name": "Gas Distribution Services",
     "icon": "🛢️",
-    "gu_name": "Gas Distribution Services",
+    "gu_name": "ગેસ વિતરણ સેવા",
     "providers": [
       {
         "name": "G K Indane",
@@ -17833,7 +18278,7 @@
     "id": "generators",
     "name": "Generators",
     "icon": "⚡",
-    "gu_name": "Generators",
+    "gu_name": "જનરેટર",
     "providers": [
       {
         "name": "Jyoti Generator",
@@ -17889,7 +18334,7 @@
     "id": "guest-house",
     "name": "Guest House",
     "icon": "🏡",
-    "gu_name": "Guest House",
+    "gu_name": "ગેસ્ટ હાઉસ",
     "providers": [
       {
         "name": "Stayguru Hari Om Residency",
@@ -17921,7 +18366,7 @@
     "id": "handicraft-embroidery",
     "name": "Handicraft & Embroidery",
     "icon": "🧵",
-    "gu_name": "Handicraft & Embroidery",
+    "gu_name": "હસ્તકલા અને ભરતકામ",
     "providers": [
       {
         "name": "Jay Art Embroidery",
@@ -18125,7 +18570,7 @@
     "id": "home-appliance-repairs",
     "name": "Home Appliance Repairs",
     "icon": "🛠️",
-    "gu_name": "Home Appliance Repairs",
+    "gu_name": "ઘરવપરાશ ઉપકરણ રિપેર",
     "providers": [
       {
         "name": "Shital Cooling",
@@ -18309,7 +18754,7 @@
     "id": "imitation-jewellery",
     "name": "Imitation Jewellery",
     "icon": "💍",
-    "gu_name": "Imitation Jewellery",
+    "gu_name": "ઇમિટેશન જ્વેલરી",
     "providers": [
       {
         "name": "Sweekar Nx Imitation Jewellery",
@@ -18401,7 +18846,7 @@
     "id": "immigration",
     "name": "Immigration",
     "icon": "🛂",
-    "gu_name": "Immigration",
+    "gu_name": "ઇમિગ્રેશન",
     "providers": [
       {
         "name": "Krishna Immigration",
@@ -18469,7 +18914,7 @@
     "id": "internet-broadband",
     "name": "Internet Broadband",
     "icon": "🌐",
-    "gu_name": "Internet Broadband",
+    "gu_name": "ઇન્ટરનેટ બ્રોડબેન્ડ",
     "providers": [
       {
         "name": "Hari Tech Solutions",
@@ -18563,7 +19008,7 @@
     "id": "job-agencies",
     "name": "Job Agencies",
     "icon": "🧑‍💼",
-    "gu_name": "Job Agencies",
+    "gu_name": "જોબ એજન્સી",
     "providers": [
       {
         "name": "Hare Krishna Job Placement",
@@ -18619,7 +19064,7 @@
     "id": "keymaker",
     "name": "Keymaker",
     "icon": "🔑",
-    "gu_name": "Keymaker",
+    "gu_name": "ચાવી બનાવનાર",
     "providers": [
       {
         "name": "Bablu Key Maker Bhuj",
@@ -18699,7 +19144,7 @@
     "id": "machine-automobile-oil",
     "name": "Machine & Automobile Oil",
     "icon": "🛢️",
-    "gu_name": "Machine & Automobile Oil",
+    "gu_name": "મશીન અને ઓટોમોબાઇલ ઓઇલ",
     "providers": [
       {
         "name": "Jsw Enterprise",
@@ -18743,7 +19188,7 @@
     "id": "machines-tools",
     "name": "Machines & Tools",
     "icon": "🛠️",
-    "gu_name": "Machines & Tools",
+    "gu_name": "મશીન અને ટૂલ્સ",
     "providers": [
       {
         "name": "V K Machinery & Tools Co.",
@@ -18847,7 +19292,7 @@
     "id": "masala",
     "name": "Masala",
     "icon": "🌶️",
-    "gu_name": "Masala",
+    "gu_name": "મસાલા",
     "providers": [
       {
         "name": "Harihar Masala",
@@ -18987,7 +19432,7 @@
     "id": "movers-packers",
     "name": "Movers & Packers",
     "icon": "📦",
-    "gu_name": "Movers & Packers",
+    "gu_name": "મૂવર્સ અને પેકર્સ",
     "providers": [
       {
         "name": "Bhardwaj Express Packers and Movers",
@@ -19019,7 +19464,7 @@
     "id": "musical-instruments",
     "name": "Musical Instruments",
     "icon": "🎸",
-    "gu_name": "Musical Instruments",
+    "gu_name": "વાદ્ય યંત્રો",
     "providers": [
       {
         "name": "Rajaram & Sons Music Mall",
@@ -19099,7 +19544,7 @@
     "id": "ngo",
     "name": "NGO",
     "icon": "🤝",
-    "gu_name": "NGO",
+    "gu_name": "એનજીઓ",
     "providers": [
       {
         "name": "Karigar Shala Trust",
@@ -19275,7 +19720,7 @@
     "id": "photo-printing",
     "name": "Photo Printing",
     "icon": "🖨️",
-    "gu_name": "Photo Printing",
+    "gu_name": "ફોટો પ્રિન્ટિંગ",
     "providers": [
       {
         "name": "Abhay Digital Lab || Printing Press , Customised Gifts , Gift Shop , Digital Photo Studio",
@@ -19343,7 +19788,7 @@
     "id": "plywood-sunmaica-store",
     "name": "Plywood & Sunmaica Store",
     "icon": "🪵",
-    "gu_name": "Plywood & Sunmaica Store",
+    "gu_name": "પ્લાયવુડ અને સનમાઇકા",
     "providers": [
       {
         "name": "Swastik Ply & Laminates",
@@ -19435,7 +19880,7 @@
     "id": "psychiatrist",
     "name": "Psychiatrist",
     "icon": "🧠",
-    "gu_name": "Psychiatrist",
+    "gu_name": "મનોચિકિત્સક",
     "providers": [
       {
         "name": "Neev Clinic' Best Psychiatry Hospital Kutch",
@@ -19515,7 +19960,7 @@
     "id": "resorts",
     "name": "Resorts",
     "icon": "🏖️",
-    "gu_name": "Resorts",
+    "gu_name": "રિસોર્ટ",
     "providers": [
       {
         "name": "Regenta Resort Bhuj by Royal Orchid",
@@ -19619,7 +20064,7 @@
     "id": "skin-specialist",
     "name": "Skin Specialist",
     "icon": "🧴",
-    "gu_name": "Skin Specialist",
+    "gu_name": "ચામડીના નિષ્ણાત",
     "providers": [
       {
         "name": "Hirani Skin Clinic",
@@ -19783,7 +20228,7 @@
     "id": "spa",
     "name": "Spa",
     "icon": "💆",
-    "gu_name": "Spa",
+    "gu_name": "સ્પા",
     "providers": [
       {
         "name": "Aqua Deck Spa",
@@ -19911,7 +20356,7 @@
     "id": "swimming-coach",
     "name": "Swimming Coach",
     "icon": "🏊",
-    "gu_name": "Swimming Coach",
+    "gu_name": "સ્વિમિંગ કોચ",
     "providers": [
       {
         "name": "Swimtastic Bhuj",
@@ -19931,7 +20376,7 @@
     "id": "swimming-pool",
     "name": "Swimming Pool",
     "icon": "🏊",
-    "gu_name": "Swimming Pool",
+    "gu_name": "સ્વિમિંગ પૂલ",
     "providers": [
       {
         "name": "Ryan Resort",
@@ -20095,7 +20540,7 @@
     "id": "taxi-cab-services",
     "name": "Taxi Cab Services",
     "icon": "🚕",
-    "gu_name": "Taxi Cab Services",
+    "gu_name": "ટેક્સી કેબ સેવા",
     "providers": [
       {
         "name": "Jay Dwarkadhish Travels",
@@ -20296,6 +20741,37 @@
         "top_rated": "",
         "address": "Valdas, Mahaveer Nagar Rd, Bhuj, Mirjapar Part, Gujarat 370040, India",
         "place_id": "ChIJIW-ZNocfUTkR2FB65vZcsEM"
+      },
+      {
+        "name": "Dhyan Cabs",
+        "phone": "9067763537",
+        "area": "Bhuj",
+        "tags": [
+          "One way texi",
+          "local tour",
+          "all india tour corporate texi service wedding cars"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bhuj",
+        "place_id": ""
+      },
+      {
+        "name": "Shivatva Cabs",
+        "phone": "9978501335",
+        "area": "Bhuj",
+        "tags": [
+          "Add Shivatva Cabs to the Bhuj taxi list: an owner-run AC Swift Dzire based in Madhapar",
+          "serving Kachchh and Gujarat. Founded in 2024 by Mehul Shekha. We handle BHJ airport"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Madhapar, Bhuj, Kachchh, Gujarat",
+        "place_id": ""
       }
     ]
   },
@@ -20303,7 +20779,7 @@
     "id": "tennis-coaching",
     "name": "Tennis Coaching",
     "icon": "🎾",
-    "gu_name": "Tennis Coaching",
+    "gu_name": "ટેનિસ કોચિંગ",
     "providers": [
       {
         "name": "Masters Tennis Academy",
@@ -20335,12 +20811,12 @@
     "id": "tiffin-services",
     "name": "Tiffin Services",
     "icon": "🍱",
-    "gu_name": "Tiffin Services",
+    "gu_name": "ટિફિન સેવા",
     "providers": [
       {
         "name": "Kalyaneswer Tifin Service",
         "phone": "8758265795",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -20352,7 +20828,7 @@
       {
         "name": "Annapurna Tiffin Box",
         "phone": "8780485200",
-        "area": "",
+        "area": "Bhuj",
         "tags": [],
         "webpage": "",
         "badge": "",
@@ -20367,7 +20843,7 @@
     "id": "tractors",
     "name": "Tractors",
     "icon": "🚜",
-    "gu_name": "Tractors",
+    "gu_name": "ટ્રેક્ટર",
     "providers": [
       {
         "name": "Eicher Tractors Dealerships - Shivshakti Tractors",
@@ -20507,7 +20983,7 @@
     "id": "trailers",
     "name": "Trailers",
     "icon": "🚛",
-    "gu_name": "Trailers",
+    "gu_name": "ટ્રેલર",
     "providers": [
       {
         "name": "Nilkanth Garage",
@@ -20611,7 +21087,7 @@
     "id": "transport",
     "name": "Transport",
     "icon": "🚚",
-    "gu_name": "Transport",
+    "gu_name": "ટ્રાન્સપોર્ટ",
     "providers": [
       {
         "name": "Radhe Krishna Tempo Sarvis",
@@ -20802,7 +21278,7 @@
     "id": "tyres",
     "name": "Tyres",
     "icon": "🛞",
-    "gu_name": "Tyres",
+    "gu_name": "ટાયર",
     "providers": [
       {
         "name": "Ketan Enterprise",
@@ -21054,7 +21530,7 @@
     "id": "wellness",
     "name": "Wellness",
     "icon": "🧘",
-    "gu_name": "Wellness",
+    "gu_name": "વેલનેસ",
     "providers": [
       {
         "name": "Savyam Wellness",
@@ -21115,6 +21591,20 @@
         "top_rated": "",
         "address": "2 Old S T Colony, Hinglaj Vadi Rd, Opp. Santoshi Maa Temple, Ghanshyam Nagar, Bhuj, Gujarat 370001, India",
         "place_id": "ChIJ00OkfI_hUDkRsDEAW4FTiDA"
+      },
+      {
+        "name": "Krishna Health Cantar",
+        "phone": "9574172566",
+        "area": "Morbi",
+        "tags": [
+          "All types health issue.. natural solution"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Sakat SANALA ,Nitin Nagar 58.momai bhuvan",
+        "place_id": ""
       }
     ]
   },
@@ -21122,7 +21612,7 @@
     "id": "wood",
     "name": "Wood",
     "icon": "🪵",
-    "gu_name": "Wood",
+    "gu_name": "લાકડું",
     "providers": [
       {
         "name": "Wood Wave",
@@ -21645,18 +22135,6 @@
         "place_id": "ChIJ7UWpe4zhUDkRSCcTnlkF3ZA"
       },
       {
-        "name": "Cherish Salon & Academy",
-        "phone": "078745 05559",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Second Floor, Laxmi Mall, 205-6, VD Road, Opp. Mahajan Wadi, Above Laxmi Bakery, Ghanshyam Nagar, Bhuj, Gujarat 370001, India",
-        "place_id": "ChIJCRKBiSSLMQwRjUi-rlKG1rQ"
-      },
-      {
         "name": "Sparkle Nail Beauty Tonning and Parlour",
         "phone": "082385 85081",
         "area": "Bhuj",
@@ -21679,18 +22157,6 @@
         "top_rated": "",
         "address": "Gokuldham Society Road, Gokuldham, Madhapar, Bhuj, Gujarat 370020, India",
         "place_id": "ChIJi_0EPgDhUDkRt6UWpZo8KYs"
-      },
-      {
-        "name": "Nails by Krushita",
-        "phone": "092136 38373",
-        "area": "Bhuj",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Tapan Complex, Odhav Bag 1 Rd, Junavas, Madhapar, Bhuj, Gujarat 370020, India",
-        "place_id": "ChIJIePmYVXhUDkR0oK34uH1z84"
       },
       {
         "name": "Krupali Nail & Beauty Studio",
@@ -21936,6 +22402,18 @@
     "icon": "⚽",
     "gu_name": "સ્પોર્ટ્સ સામગ્રી",
     "providers": [
+      {
+        "name": "City Sports Centre Nx",
+        "phone": "9712779327",
+        "area": "Bhuj",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop Number 9, And 10, Ashapura Ring Rd, Opposite Gymkhana, Near Bhuj Nagar Palika, Ghanshyam Nagar, Bhuj, Gujarat 370001, India",
+        "place_id": "ChIJMxBvBFHhUDkRbGOKYSJXn5o"
+      },
       {
         "name": "Shree Sahjanand Sports",
         "phone": "9316615387",

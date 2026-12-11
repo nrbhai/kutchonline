@@ -63,7 +63,7 @@ def to_proper_case(name_str):
     if not name_str:
         return ""
     # Acronyms list that should remain capitalized
-    acronyms = {"CA", "AC", "RO", "EV", "RTO", "GST", "MBBS", "MD", "III", "IV", "I", "II", "CCTV", "HDFC", "SBI", "BOB", "BOI", "BMCB", "ICICI", "IT", "GPS", "LED", "TV", "UPS", "PG", "R", "K"}
+    acronyms = {"CA", "AC", "RO", "EV", "RTO", "GST", "MBBS", "MD", "III", "IV", "I", "II", "CCTV", "IELTS", "HDFC", "SBI", "BOB", "BOI", "BMCB", "ICICI", "IT", "GPS", "LED", "TV", "UPS", "PG", "R", "K"}
     # Conjunctions list that should stay lowercase in the middle of sentences
     conjunctions = {"and", "or", "but", "for", "with", "at", "by", "of", "to", "in", "on", "a", "an", "the", "&"}
     
@@ -125,6 +125,27 @@ def find_target_category(csv_cat_name):
     return None
 
 # 3. Read and process CSV
+# CSV exports come in two layouts; read each field under either column name.
+COLUMN_ALIASES = {
+    "category": ("Category", "Business Type"),
+    "name": ("Name", "Business Name"),
+    "phone": ("Phone",),
+    "area": ("Area", "Locality", "City"),
+    "tag": ("Tag",),
+    "webpage": ("webpage", "Website"),
+    "address": ("Address",),
+    "place_id": ("PlaceID", "Place ID"),
+    "verified": ("Verified",),
+    "top_rated": ("Ratings", "Top Rated"),
+}
+
+def get_field(row, field):
+    for col in COLUMN_ALIASES[field]:
+        value = (row.get(col) or "").strip()
+        if value:
+            return value
+    return ""
+
 print(f"Reading listings from {csv_path}...")
 with open(csv_path, 'r', encoding='utf-8-sig') as f:
     reader = csv.DictReader(f)
@@ -135,9 +156,10 @@ total_mapped = 0
 unmapped_categories = set()
 created_categories = set()
 NEW_CATEGORY_ICONS = {"car wash": "🚿", "shipping": "🚢", "logistics": "🚚", "steel": "🔩", "internet": "🌐", "icecream": "🍦", "gym": "🏋️", "zumba": "💃", "shoes shop": "👟", "sports shop": "🏏", "preschool": "🧸", "cooking classes": "🍳", "car ac": "❄️", "borewell": "⛏️", "radiologist": "🩻", "container repairs": "📦", "crane & heavy equipment": "🏗️", "t-shirt print": "👕", "acting & drama": "🎭"}
+NEW_CATEGORY_ICONS.update({"auto parts": "⚙️", "home appliances": "🔌", "mobile shop & repairs": "📱", "paints": "🎨", "sweet shop & farsan": "🍬", "website development": "💻"})
 
 for idx, row in enumerate(csv_rows):
-    csv_cat = row.get('Category', '').strip()
+    csv_cat = get_field(row, 'category')
     if not csv_cat:
         continue
 
@@ -160,31 +182,31 @@ for idx, row in enumerate(csv_rows):
         continue
 
     # Parse tags
-    details = row.get('Tag', '').strip()
+    details = get_field(row, 'tag')
     tags = []
     if details:
         tags = [t.strip() for t in details.split(',') if t.strip()]
 
     # Standardize phone verification and ratings
-    verified = "Yes" if row.get('Verified', '').strip().lower() == 'yes' else ""
-    top_rated = "Yes" if row.get('Ratings', '').strip().lower() == 'yes' else ""
+    verified = "Yes" if get_field(row, 'verified').lower() == 'yes' else ""
+    top_rated = "Yes" if get_field(row, 'top_rated').lower() == 'yes' else ""
 
     # Format name in proper case
-    raw_name = row.get('Name', '').strip()
+    raw_name = get_field(row, 'name')
     proper_name = to_proper_case(raw_name)
 
     # Formulate provider dictionary
     provider = {
         "name": proper_name,
-        "phone": row.get('Phone', '').strip(),
-        "area": row.get('Area', '').strip() or row.get('Locality', '').strip(),
+        "phone": get_field(row, 'phone'),
+        "area": get_field(row, 'area') or CITY.title(),
         "tags": tags,
-        "webpage": row.get('webpage', '').strip(),
+        "webpage": get_field(row, 'webpage'),
         "badge": "",
         "verified": verified,
         "top_rated": top_rated,
-        "address": row.get('Address', '').strip(),
-        "place_id": row.get('PlaceID', '').strip()
+        "address": get_field(row, 'address'),
+        "place_id": get_field(row, 'place_id')
     }
     
     # Append to target category

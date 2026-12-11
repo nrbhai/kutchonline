@@ -15,7 +15,7 @@ assert total_categories == 239, f"Expected 239 categories, got {total_categories
 # 2. Check total listings
 total_providers = sum(len(cat.get('providers', [])) for cat in json_data)
 print(f"Total listings in data.json: {total_providers}")
-assert total_providers == 1601, f"Expected 1601 listings, got {total_providers}"
+assert total_providers == 1631, f"Expected 1631 listings, got {total_providers}"
 
 # 3. Check no duplicate category ids (would collide as Astro static routes)
 ids = [c['id'] for c in json_data]

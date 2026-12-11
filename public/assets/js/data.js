@@ -12,7 +12,7 @@ window.categories = [
     "name": "Accounting Services",
     "icon": "📊",
     "gu_name": "એકાઉન્ટિંગ સેવાઓ",
-    "count": 12
+    "count": 14
   },
   {
     "id": "advocate-lawyer",
@@ -46,7 +46,7 @@ window.categories = [
     "id": "art-crafts",
     "name": "Art & Crafts",
     "icon": "🎨",
-    "gu_name": "Art & Crafts",
+    "gu_name": "આર્ટ અને ક્રાફ્ટ",
     "count": 7
   },
   {
@@ -75,13 +75,13 @@ window.categories = [
     "name": "Banks",
     "icon": "🏦",
     "gu_name": "બેંકો",
-    "count": 6
+    "count": 7
   },
   {
     "id": "beauty-parlour",
     "name": "Beauty Parlour",
     "icon": "💄",
-    "gu_name": "Beauty Parlour",
+    "gu_name": "બ્યુટી પાર્લર",
     "count": 8
   },
   {
@@ -110,7 +110,7 @@ window.categories = [
     "name": "Builders - Developers",
     "icon": "🏗️",
     "gu_name": "બિલ્ડર્સ",
-    "count": 7
+    "count": 6
   },
   {
     "id": "ca",
@@ -124,7 +124,7 @@ window.categories = [
     "name": "CCTV Installation",
     "icon": "📹",
     "gu_name": "સીસીટીવી",
-    "count": 14
+    "count": 15
   },
   {
     "id": "cafes-tea-coffee",
@@ -172,7 +172,7 @@ window.categories = [
     "id": "choreographers-dance",
     "name": "Choreographers / Dance",
     "icon": "💃",
-    "gu_name": "Choreographers / Dance",
+    "gu_name": "કોરિયોગ્રાફર / ડાન્સ",
     "count": 7
   },
   {
@@ -180,7 +180,7 @@ window.categories = [
     "name": "Civil Contractor",
     "icon": "👷",
     "gu_name": "સિવિલ કોન્ટ્રાક્ટર",
-    "count": 3
+    "count": 2
   },
   {
     "id": "civil-engineers",
@@ -200,7 +200,7 @@ window.categories = [
     "id": "cloud-kitchen",
     "name": "Cloud Kitchen",
     "icon": "🍳",
-    "gu_name": "Cloud Kitchen",
+    "gu_name": "ક્લાઉડ કિચન",
     "count": 3
   },
   {
@@ -208,7 +208,7 @@ window.categories = [
     "name": "Coaching classes",
     "icon": "📚",
     "gu_name": "કોચિંગ ક્લાસ",
-    "count": 7
+    "count": 9
   },
   {
     "id": "cold-storage",
@@ -222,14 +222,14 @@ window.categories = [
     "name": "Computer Classes",
     "icon": "💻",
     "gu_name": "કમ્પ્યુટર ક્લાસ",
-    "count": 4
+    "count": 6
   },
   {
     "id": "computer-sales-repair",
     "name": "Computer Sales & Repair",
     "icon": "🖥️",
     "gu_name": "કમ્પ્યુટર રિપેર",
-    "count": 26
+    "count": 32
   },
   {
     "id": "construction-material",
@@ -243,14 +243,14 @@ window.categories = [
     "name": "Courier Services",
     "icon": "📦",
     "gu_name": "કુરિયર સેવા",
-    "count": 6
+    "count": 7
   },
   {
     "id": "cyber-cafe",
     "name": "Cyber Cafe",
     "icon": "🖥️",
     "gu_name": "સાયબર કાફે",
-    "count": 5
+    "count": 6
   },
   {
     "id": "cycle-store",
@@ -278,7 +278,7 @@ window.categories = [
     "name": "Decorators",
     "icon": "🎨",
     "gu_name": "ડેકોરેટર",
-    "count": 4
+    "count": 5
   },
   {
     "id": "dentist",
@@ -305,7 +305,7 @@ window.categories = [
     "id": "doctors-md-specialist",
     "name": "Doctors MD ( Specialist )",
     "icon": "🩺",
-    "gu_name": "Doctors MD ( Specialist )",
+    "gu_name": "ડૉક્ટર MD (સ્પેશિયાલિસ્ટ)",
     "count": 5
   },
   {
@@ -340,7 +340,7 @@ window.categories = [
     "id": "ev-electric-vehicle",
     "name": "EV ( Electric Vehicle )",
     "icon": "🔌",
-    "gu_name": "EV ( Electric Vehicle )",
+    "gu_name": "ઇલેક્ટ્રિક વાહન (EV)",
     "count": 4
   },
   {
@@ -348,7 +348,7 @@ window.categories = [
     "name": "Electric Stores",
     "icon": "💡",
     "gu_name": "ઇલેક્ટ્રિક સ્ટોર",
-    "count": 8
+    "count": 9
   },
   {
     "id": "electrician",
@@ -368,7 +368,7 @@ window.categories = [
     "id": "embroidery",
     "name": "Embroidery",
     "icon": "🧵",
-    "gu_name": "Embroidery",
+    "gu_name": "ભરતકામ",
     "count": 1
   },
   {
@@ -397,7 +397,7 @@ window.categories = [
     "name": "Financial Advisor",
     "icon": "💰",
     "gu_name": "નાણાકીય સલાહકાર",
-    "count": 12
+    "count": 16
   },
   {
     "id": "fire-safety",
@@ -431,21 +431,21 @@ window.categories = [
     "id": "gps-solutions-",
     "name": "GPS Solutions",
     "icon": "📍",
-    "gu_name": "GPS Solutions",
+    "gu_name": "GPS સોલ્યુશન્સ",
     "count": 5
   },
   {
     "id": "garage-cars",
     "name": "Garage - Cars",
     "icon": "🔧",
-    "gu_name": "Garage - Cars",
+    "gu_name": "ગેરેજ - કાર",
     "count": 16
   },
   {
     "id": "garage-trucks",
     "name": "Garage - Trucks",
     "icon": "🚛",
-    "gu_name": "Garage - Trucks",
+    "gu_name": "ગેરેજ - ટ્રક",
     "count": 1
   },
   {
@@ -501,7 +501,7 @@ window.categories = [
     "id": "handicraft",
     "name": "Handicraft",
     "icon": "🪡",
-    "gu_name": "Handicraft",
+    "gu_name": "હસ્તકલા",
     "count": 7
   },
   {
@@ -522,7 +522,7 @@ window.categories = [
     "id": "home-decoration-items",
     "name": "Home Decoration Items",
     "icon": "🖼️",
-    "gu_name": "Home Decoration Items",
+    "gu_name": "ઘર સજાવટની વસ્તુઓ",
     "count": 15
   },
   {
@@ -627,7 +627,7 @@ window.categories = [
     "id": "masons-kadia",
     "name": "Masons / Kadia",
     "icon": "🧱",
-    "gu_name": "Masons / Kadia",
+    "gu_name": "કડિયા / મિસ્ત્રી",
     "count": 5
   },
   {
@@ -676,7 +676,7 @@ window.categories = [
     "id": "mudwork",
     "name": "Mudwork",
     "icon": "🏺",
-    "gu_name": "Mudwork",
+    "gu_name": "માટીકામ",
     "count": 4
   },
   {
@@ -698,7 +698,7 @@ window.categories = [
     "name": "Mutual Fund Advisors",
     "icon": "📈",
     "gu_name": "મ્યુચ્યુઅલ ફંડ સલાહકાર",
-    "count": 6
+    "count": 8
   },
   {
     "id": "naturopathy-center",
@@ -740,7 +740,7 @@ window.categories = [
     "name": "Opticians",
     "icon": "👓",
     "gu_name": "ઓપ્ટિશિયન",
-    "count": 13
+    "count": 12
   },
   {
     "id": "pop-false-ceiling",
@@ -802,7 +802,7 @@ window.categories = [
     "id": "psychology-counsellor",
     "name": "Psychology counsellor",
     "icon": "🧠",
-    "gu_name": "Psychology counsellor",
+    "gu_name": "મનોવિજ્ઞાન કાઉન્સેલર",
     "count": 3
   },
   {
@@ -810,7 +810,7 @@ window.categories = [
     "name": "RO water purifier",
     "icon": "🚰",
     "gu_name": "આરઓ વોટર પ્યુરિફાયર",
-    "count": 12
+    "count": 13
   },
   {
     "id": "rto-agent",
@@ -831,7 +831,7 @@ window.categories = [
     "name": "Repairing ( Motor )",
     "icon": "⚙️",
     "gu_name": "મોટર રિપેર",
-    "count": 6
+    "count": 7
   },
   {
     "id": "restaurants",
@@ -848,11 +848,18 @@ window.categories = [
     "count": 3
   },
   {
+    "id": "sanatary",
+    "name": "Sanatary",
+    "icon": "🚿",
+    "gu_name": "સેનિટરી",
+    "count": 1
+  },
+  {
     "id": "schools",
     "name": "Schools",
     "icon": "🏫",
     "gu_name": "શાળાઓ",
-    "count": 14
+    "count": 15
   },
   {
     "id": "share-brokers-stock-market-",
@@ -1006,363 +1013,363 @@ window.categories = [
     "name": "Website Designers",
     "icon": "💻",
     "gu_name": "વેબસાઇટ ડિઝાઇનર",
-    "count": 6
+    "count": 7
   },
   {
     "id": "yoga-fitness-trainers",
     "name": "Yoga fitness trainers",
     "icon": "🧘",
     "gu_name": "યોગ ટ્રેનર",
-    "count": 3
+    "count": 4
   },
   {
     "id": "acupuncture",
     "name": "Acupuncture",
     "icon": "💉",
-    "gu_name": "Acupuncture",
+    "gu_name": "એક્યુપંક્ચર",
     "count": 5
   },
   {
     "id": "audio-sound",
     "name": "Audio & Sound",
     "icon": "🔊",
-    "gu_name": "Audio & Sound",
-    "count": 3
+    "gu_name": "ઓડિયો અને સાઉન્ડ",
+    "count": 4
   },
   {
     "id": "ayurveda-products",
     "name": "Ayurveda Products",
     "icon": "🌿",
-    "gu_name": "Ayurveda Products",
+    "gu_name": "આયુર્વેદ ઉત્પાદનો",
     "count": 8
   },
   {
     "id": "battery",
     "name": "Battery",
     "icon": "🔋",
-    "gu_name": "Battery",
+    "gu_name": "બેટરી",
     "count": 18
   },
   {
     "id": "beauty-products",
     "name": "Beauty products",
     "icon": "💄",
-    "gu_name": "Beauty products",
+    "gu_name": "બ્યુટી પ્રોડક્ટ્સ",
     "count": 14
   },
   {
     "id": "bike-dealers",
     "name": "Bike Dealers",
     "icon": "🏍️",
-    "gu_name": "Bike Dealers",
+    "gu_name": "બાઇક ડીલર",
     "count": 8
   },
   {
     "id": "box-cricket",
     "name": "Box Cricket",
     "icon": "🏏",
-    "gu_name": "Box Cricket",
-    "count": 8
+    "gu_name": "બોક્સ ક્રિકેટ",
+    "count": 7
   },
   {
     "id": "bus-rentals",
     "name": "Bus Rentals",
     "icon": "🚌",
-    "gu_name": "Bus Rentals",
+    "gu_name": "બસ ભાડે",
     "count": 4
   },
   {
     "id": "car-brokers",
     "name": "Car Brokers",
     "icon": "🚗",
-    "gu_name": "Car Brokers",
+    "gu_name": "કાર બ્રોકર",
     "count": 11
   },
   {
     "id": "crackers",
     "name": "Crackers",
     "icon": "🎆",
-    "gu_name": "Crackers",
+    "gu_name": "ફટાકડા",
     "count": 2
   },
   {
     "id": "curtains",
     "name": "Curtains",
     "icon": "🪟",
-    "gu_name": "Curtains",
+    "gu_name": "પડદા",
     "count": 3
   },
   {
     "id": "dhramshala",
     "name": "Dhramshala",
     "icon": "🛕",
-    "gu_name": "Dhramshala",
+    "gu_name": "ધર્મશાળા",
     "count": 11
   },
   {
     "id": "drone-pilot",
     "name": "Drone Pilot",
     "icon": "🚁",
-    "gu_name": "Drone Pilot",
+    "gu_name": "ડ્રોન પાઇલટ",
     "count": 2
   },
   {
     "id": "electronic-parts",
     "name": "Electronic Parts",
     "icon": "🔌",
-    "gu_name": "Electronic Parts",
+    "gu_name": "ઇલેક્ટ્રોનિક પાર્ટ્સ",
     "count": 1
   },
   {
     "id": "eye-specialist",
     "name": "Eye Specialist",
     "icon": "👁️",
-    "gu_name": "Eye Specialist",
+    "gu_name": "આંખના નિષ્ણાત",
     "count": 13
   },
   {
     "id": "furniture",
     "name": "Furniture",
     "icon": "🛋️",
-    "gu_name": "Furniture",
-    "count": 6
+    "gu_name": "ફર્નિચર",
+    "count": 7
   },
   {
     "id": "game-zone",
     "name": "Game Zone",
     "icon": "🎮",
-    "gu_name": "Game Zone",
+    "gu_name": "ગેમ ઝોન",
     "count": 10
   },
   {
     "id": "gas-distribution-services",
     "name": "Gas Distribution Services",
     "icon": "🛢️",
-    "gu_name": "Gas Distribution Services",
+    "gu_name": "ગેસ વિતરણ સેવા",
     "count": 8
   },
   {
     "id": "generators",
     "name": "Generators",
     "icon": "⚡",
-    "gu_name": "Generators",
+    "gu_name": "જનરેટર",
     "count": 4
   },
   {
     "id": "guest-house",
     "name": "Guest House",
     "icon": "🏡",
-    "gu_name": "Guest House",
+    "gu_name": "ગેસ્ટ હાઉસ",
     "count": 2
   },
   {
     "id": "handicraft-embroidery",
     "name": "Handicraft & Embroidery",
     "icon": "🧵",
-    "gu_name": "Handicraft & Embroidery",
+    "gu_name": "હસ્તકલા અને ભરતકામ",
     "count": 16
   },
   {
     "id": "home-appliance-repairs",
     "name": "Home Appliance Repairs",
     "icon": "🛠️",
-    "gu_name": "Home Appliance Repairs",
+    "gu_name": "ઘરવપરાશ ઉપકરણ રિપેર",
     "count": 11
   },
   {
     "id": "imitation-jewellery",
     "name": "Imitation Jewellery",
     "icon": "💍",
-    "gu_name": "Imitation Jewellery",
+    "gu_name": "ઇમિટેશન જ્વેલરી",
     "count": 7
   },
   {
     "id": "immigration",
     "name": "Immigration",
     "icon": "🛂",
-    "gu_name": "Immigration",
+    "gu_name": "ઇમિગ્રેશન",
     "count": 5
   },
   {
     "id": "internet-broadband",
     "name": "Internet Broadband",
     "icon": "🌐",
-    "gu_name": "Internet Broadband",
+    "gu_name": "ઇન્ટરનેટ બ્રોડબેન્ડ",
     "count": 7
   },
   {
     "id": "job-agencies",
     "name": "Job Agencies",
     "icon": "🧑‍💼",
-    "gu_name": "Job Agencies",
+    "gu_name": "જોબ એજન્સી",
     "count": 4
   },
   {
     "id": "keymaker",
     "name": "Keymaker",
     "icon": "🔑",
-    "gu_name": "Keymaker",
+    "gu_name": "ચાવી બનાવનાર",
     "count": 6
   },
   {
     "id": "machine-automobile-oil",
     "name": "Machine & Automobile Oil",
     "icon": "🛢️",
-    "gu_name": "Machine & Automobile Oil",
+    "gu_name": "મશીન અને ઓટોમોબાઇલ ઓઇલ",
     "count": 3
   },
   {
     "id": "machines-tools",
     "name": "Machines & Tools",
     "icon": "🛠️",
-    "gu_name": "Machines & Tools",
+    "gu_name": "મશીન અને ટૂલ્સ",
     "count": 8
   },
   {
     "id": "masala",
     "name": "Masala",
     "icon": "🌶️",
-    "gu_name": "Masala",
+    "gu_name": "મસાલા",
     "count": 11
   },
   {
     "id": "movers-packers",
     "name": "Movers & Packers",
     "icon": "📦",
-    "gu_name": "Movers & Packers",
+    "gu_name": "મૂવર્સ અને પેકર્સ",
     "count": 2
   },
   {
     "id": "musical-instruments",
     "name": "Musical Instruments",
     "icon": "🎸",
-    "gu_name": "Musical Instruments",
+    "gu_name": "વાદ્ય યંત્રો",
     "count": 6
   },
   {
     "id": "ngo",
     "name": "NGO",
     "icon": "🤝",
-    "gu_name": "NGO",
+    "gu_name": "એનજીઓ",
     "count": 14
   },
   {
     "id": "photo-printing",
     "name": "Photo Printing",
     "icon": "🖨️",
-    "gu_name": "Photo Printing",
+    "gu_name": "ફોટો પ્રિન્ટિંગ",
     "count": 5
   },
   {
     "id": "plywood-sunmaica-store",
     "name": "Plywood & Sunmaica Store",
     "icon": "🪵",
-    "gu_name": "Plywood & Sunmaica Store",
+    "gu_name": "પ્લાયવુડ અને સનમાઇકા",
     "count": 7
   },
   {
     "id": "psychiatrist",
     "name": "Psychiatrist",
     "icon": "🧠",
-    "gu_name": "Psychiatrist",
+    "gu_name": "મનોચિકિત્સક",
     "count": 6
   },
   {
     "id": "resorts",
     "name": "Resorts",
     "icon": "🏖️",
-    "gu_name": "Resorts",
+    "gu_name": "રિસોર્ટ",
     "count": 8
   },
   {
     "id": "skin-specialist",
     "name": "Skin Specialist",
     "icon": "🧴",
-    "gu_name": "Skin Specialist",
+    "gu_name": "ચામડીના નિષ્ણાત",
     "count": 13
   },
   {
     "id": "spa",
     "name": "Spa",
     "icon": "💆",
-    "gu_name": "Spa",
+    "gu_name": "સ્પા",
     "count": 10
   },
   {
     "id": "swimming-coach",
     "name": "Swimming Coach",
     "icon": "🏊",
-    "gu_name": "Swimming Coach",
+    "gu_name": "સ્વિમિંગ કોચ",
     "count": 1
   },
   {
     "id": "swimming-pool",
     "name": "Swimming Pool",
     "icon": "🏊",
-    "gu_name": "Swimming Pool",
+    "gu_name": "સ્વિમિંગ પૂલ",
     "count": 13
   },
   {
     "id": "taxi-cab-services",
     "name": "Taxi Cab Services",
     "icon": "🚕",
-    "gu_name": "Taxi Cab Services",
-    "count": 16
+    "gu_name": "ટેક્સી કેબ સેવા",
+    "count": 18
   },
   {
     "id": "tennis-coaching",
     "name": "Tennis Coaching",
     "icon": "🎾",
-    "gu_name": "Tennis Coaching",
+    "gu_name": "ટેનિસ કોચિંગ",
     "count": 2
   },
   {
     "id": "tiffin-services",
     "name": "Tiffin Services",
     "icon": "🍱",
-    "gu_name": "Tiffin Services",
+    "gu_name": "ટિફિન સેવા",
     "count": 2
   },
   {
     "id": "tractors",
     "name": "Tractors",
     "icon": "🚜",
-    "gu_name": "Tractors",
+    "gu_name": "ટ્રેક્ટર",
     "count": 11
   },
   {
     "id": "trailers",
     "name": "Trailers",
     "icon": "🚛",
-    "gu_name": "Trailers",
+    "gu_name": "ટ્રેલર",
     "count": 8
   },
   {
     "id": "transport",
     "name": "Transport",
     "icon": "🚚",
-    "gu_name": "Transport",
+    "gu_name": "ટ્રાન્સપોર્ટ",
     "count": 15
   },
   {
     "id": "tyres",
     "name": "Tyres",
     "icon": "🛞",
-    "gu_name": "Tyres",
+    "gu_name": "ટાયર",
     "count": 20
   },
   {
     "id": "wellness",
     "name": "Wellness",
     "icon": "🧘",
-    "gu_name": "Wellness",
-    "count": 5
+    "gu_name": "વેલનેસ",
+    "count": 6
   },
   {
     "id": "wood",
     "name": "Wood",
     "icon": "🪵",
-    "gu_name": "Wood",
+    "gu_name": "લાકડું",
     "count": 8
   },
   {
@@ -1412,7 +1419,7 @@ window.categories = [
     "name": "Nail Studio",
     "icon": "💅",
     "gu_name": "નેઇલ સ્ટુડિયો",
-    "count": 8
+    "count": 6
   },
   {
     "id": "pre-school",
@@ -1447,7 +1454,7 @@ window.categories = [
     "name": "Sports Equipments",
     "icon": "⚽",
     "gu_name": "સ્પોર્ટ્સ સામગ્રી",
-    "count": 1
+    "count": 2
   }
 ];
 

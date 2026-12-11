@@ -5,21 +5,21 @@ window.categories = [
     "name": "AC & Fridge Repair",
     "icon": "❄️",
     "gu_name": "એસી/ફ્રિજ રિપેર",
-    "count": 6
+    "count": 8
   },
   {
     "id": "accounting-services",
     "name": "Accounting Services",
     "icon": "📊",
     "gu_name": "એકાઉન્ટિંગ સેવાઓ",
-    "count": 11
+    "count": 7
   },
   {
     "id": "advocate-lawyer",
     "name": "Advocate / Lawyer",
     "icon": "⚖️",
     "gu_name": "વકીલ",
-    "count": 9
+    "count": 10
   },
   {
     "id": "agricultural-equipments",
@@ -54,20 +54,20 @@ window.categories = [
     "name": "Bakery",
     "icon": "🍞",
     "gu_name": "બેકરી",
-    "count": 11
+    "count": 8
   },
   {
     "id": "banks",
     "name": "Banks",
     "icon": "🏦",
     "gu_name": "બેંકો",
-    "count": 18
+    "count": 5
   },
   {
     "id": "beauty-parlour",
     "name": "Beauty Parlour",
     "icon": "💄",
-    "gu_name": "Beauty Parlour",
+    "gu_name": "બ્યુટી પાર્લર",
     "count": 4
   },
   {
@@ -89,21 +89,21 @@ window.categories = [
     "name": "Bridal Wear",
     "icon": "👰",
     "gu_name": "બ્રાઇડલ વેર",
-    "count": 9
+    "count": 10
   },
   {
     "id": "builders---developers",
     "name": "Builders - Developers",
     "icon": "🏗️",
     "gu_name": "બિલ્ડર્સ",
-    "count": 2
+    "count": 3
   },
   {
     "id": "cctv-installation",
     "name": "CCTV Installation",
     "icon": "📹",
     "gu_name": "સીસીટીવી",
-    "count": 4
+    "count": 3
   },
   {
     "id": "cafes-tea-coffee",
@@ -144,7 +144,7 @@ window.categories = [
     "id": "cloud-kitchen",
     "name": "Cloud Kitchen",
     "icon": "🍳",
-    "gu_name": "Cloud Kitchen",
+    "gu_name": "ક્લાઉડ કિચન",
     "count": 1
   },
   {
@@ -152,14 +152,14 @@ window.categories = [
     "name": "Computer Classes",
     "icon": "💻",
     "gu_name": "કમ્પ્યુટર ક્લાસ",
-    "count": 3
+    "count": 5
   },
   {
     "id": "computer-sales-repair",
     "name": "Computer Sales & Repair",
     "icon": "🖥️",
     "gu_name": "કમ્પ્યુટર રિપેર",
-    "count": 21
+    "count": 15
   },
   {
     "id": "construction-material",
@@ -180,7 +180,7 @@ window.categories = [
     "name": "Cyber Cafe",
     "icon": "🖥️",
     "gu_name": "સાયબર કાફે",
-    "count": 1
+    "count": 2
   },
   {
     "id": "cycle-store",
@@ -194,21 +194,21 @@ window.categories = [
     "name": "Decorators",
     "icon": "🎨",
     "gu_name": "ડેકોરેટર",
-    "count": 11
+    "count": 1
   },
   {
     "id": "dentist",
     "name": "Dentist",
     "icon": "🦷",
     "gu_name": "દંત ચિકિત્સક",
-    "count": 9
+    "count": 7
   },
   {
     "id": "digital-marketing",
     "name": "Digital Marketing",
     "icon": "📱",
     "gu_name": "ડિજિટલ માર્કેટિંગ",
-    "count": 2
+    "count": 3
   },
   {
     "id": "doctors-mbbs",
@@ -221,7 +221,7 @@ window.categories = [
     "id": "ev-electric-vehicle",
     "name": "EV ( Electric Vehicle )",
     "icon": "🔌",
-    "gu_name": "EV ( Electric Vehicle )",
+    "gu_name": "ઇલેક્ટ્રિક વાહન (EV)",
     "count": 4
   },
   {
@@ -229,35 +229,42 @@ window.categories = [
     "name": "Electric Stores",
     "icon": "💡",
     "gu_name": "ઇલેક્ટ્રિક સ્ટોર",
-    "count": 16
+    "count": 17
   },
   {
     "id": "electrician",
     "name": "Electrician",
     "icon": "⚡",
     "gu_name": "ઇલેક્ટ્રીશિયન",
-    "count": 11
+    "count": 9
   },
   {
     "id": "electronics-repairing",
     "name": "Electronics Repairing",
     "icon": "🔌",
     "gu_name": "ઇલેક્ટ્રોનિક્સ રિપેર",
-    "count": 6
+    "count": 5
+  },
+  {
+    "id": "event-planners",
+    "name": "Event Planners",
+    "icon": "🎉",
+    "gu_name": "ઇવેન્ટ પ્લાનર",
+    "count": 1
   },
   {
     "id": "fashion-designer",
     "name": "Fashion Designer",
     "icon": "👗",
     "gu_name": "ફેશન ડિઝાઇનર",
-    "count": 14
+    "count": 15
   },
   {
     "id": "financial-advisor",
     "name": "Financial Advisor",
     "icon": "💰",
     "gu_name": "નાણાકીય સલાહકાર",
-    "count": 10
+    "count": 8
   },
   {
     "id": "fire-safety",
@@ -267,25 +274,25 @@ window.categories = [
     "count": 1
   },
   {
-    "id": "gps-solutions-",
-    "name": "GPS Solutions",
-    "icon": "📍",
-    "gu_name": "GPS Solutions",
-    "count": 9
-  },
-  {
     "id": "garage-cars",
     "name": "Garage - Cars",
     "icon": "🔧",
-    "gu_name": "Garage - Cars",
-    "count": 36
+    "gu_name": "ગેરેજ - કાર",
+    "count": 34
   },
   {
     "id": "gift-shop",
     "name": "Gift Shop",
     "icon": "🎁",
     "gu_name": "ભેટ દુકાન",
-    "count": 15
+    "count": 10
+  },
+  {
+    "id": "graphic-designers",
+    "name": "Graphic Designers",
+    "icon": "🎨",
+    "gu_name": "ગ્રાફિક ડિઝાઇનર",
+    "count": 1
   },
   {
     "id": "guitarist",
@@ -299,21 +306,21 @@ window.categories = [
     "name": "Hair Stylist ( M / F )",
     "icon": "💇",
     "gu_name": "હેર સ્ટાઇલિસ્ટ",
-    "count": 17
+    "count": 16
   },
   {
     "id": "handicraft",
     "name": "Handicraft",
     "icon": "🪡",
-    "gu_name": "Handicraft",
-    "count": 7
+    "gu_name": "હસ્તકલા",
+    "count": 2
   },
   {
     "id": "hardware-stores",
     "name": "Hardware Stores",
     "icon": "🔨",
     "gu_name": "હાર્ડવેર સ્ટોર",
-    "count": 13
+    "count": 12
   },
   {
     "id": "homeopathy-doctors",
@@ -341,7 +348,7 @@ window.categories = [
     "name": "Importers / Exporters",
     "icon": "🚢",
     "gu_name": "આયાત નિકાસ",
-    "count": 12
+    "count": 9
   },
   {
     "id": "insurance-agent",
@@ -369,7 +376,7 @@ window.categories = [
     "name": "Kirana Stores",
     "icon": "🛒",
     "gu_name": "કિરાણા સ્ટોર",
-    "count": 15
+    "count": 13
   },
   {
     "id": "laboratories",
@@ -390,7 +397,7 @@ window.categories = [
     "name": "Medical Store",
     "icon": "💊",
     "gu_name": "મેડિકલ સ્ટોર",
-    "count": 14
+    "count": 15
   },
   {
     "id": "milk-delivery",
@@ -398,20 +405,6 @@ window.categories = [
     "icon": "🥛",
     "gu_name": "દૂધ ડિલિવરી",
     "count": 9
-  },
-  {
-    "id": "mobile-repairing",
-    "name": "Mobile Repairing",
-    "icon": "📱",
-    "gu_name": "મોબાઇલ રિપેરિંગ",
-    "count": 13
-  },
-  {
-    "id": "mobile-shop",
-    "name": "Mobile Shop",
-    "icon": "📱",
-    "gu_name": "મોબાઇલ શોપ",
-    "count": 6
   },
   {
     "id": "motor-driving-school",
@@ -522,7 +515,7 @@ window.categories = [
     "id": "real-estate-agents",
     "name": "Real Estate Agents",
     "icon": "🏘️",
-    "gu_name": "Real Estate Agents",
+    "gu_name": "રિયલ એસ્ટેટ એજન્ટ",
     "count": 11
   },
   {
@@ -544,7 +537,7 @@ window.categories = [
     "name": "Restaurants",
     "icon": "🍽️",
     "gu_name": "રેસ્ટોરન્ટ",
-    "count": 31
+    "count": 25
   },
   {
     "id": "schools",
@@ -580,13 +573,6 @@ window.categories = [
     "icon": "📝",
     "gu_name": "સ્ટેશનરી",
     "count": 11
-  },
-  {
-    "id": "sweet-shop-mithai",
-    "name": "Sweet shop / Mithai",
-    "icon": "🍬",
-    "gu_name": "મીઠાઈની દુકાન",
-    "count": 20
   },
   {
     "id": "tailor",
@@ -662,112 +648,119 @@ window.categories = [
     "id": "acupuncture",
     "name": "Acupuncture",
     "icon": "💉",
-    "gu_name": "Acupuncture",
+    "gu_name": "એક્યુપંક્ચર",
     "count": 6
   },
   {
     "id": "ayurveda-products",
     "name": "Ayurveda Products",
     "icon": "🌿",
-    "gu_name": "Ayurveda Products",
+    "gu_name": "આયુર્વેદ ઉત્પાદનો",
     "count": 10
   },
   {
     "id": "battery",
     "name": "Battery",
     "icon": "🔋",
-    "gu_name": "Battery",
+    "gu_name": "બેટરી",
     "count": 8
   },
   {
     "id": "beauty-products",
     "name": "Beauty products",
     "icon": "💄",
-    "gu_name": "Beauty products",
+    "gu_name": "બ્યુટી પ્રોડક્ટ્સ",
     "count": 6
   },
   {
     "id": "bike-dealers",
     "name": "Bike Dealers",
     "icon": "🏍️",
-    "gu_name": "Bike Dealers",
+    "gu_name": "બાઇક ડીલર",
     "count": 9
   },
   {
     "id": "curtains",
     "name": "Curtains",
     "icon": "🪟",
-    "gu_name": "Curtains",
+    "gu_name": "પડદા",
     "count": 1
   },
   {
     "id": "electronic-parts",
     "name": "Electronic Parts",
     "icon": "🔌",
-    "gu_name": "Electronic Parts",
-    "count": 18
+    "gu_name": "ઇલેક્ટ્રોનિક પાર્ટ્સ",
+    "count": 5
   },
   {
     "id": "furniture",
     "name": "Furniture",
     "icon": "🛋️",
-    "gu_name": "Furniture",
-    "count": 11
+    "gu_name": "ફર્નિચર",
+    "count": 12
   },
   {
     "id": "game-zone",
     "name": "Game Zone",
     "icon": "🎮",
-    "gu_name": "Game Zone",
-    "count": 4
+    "gu_name": "ગેમ ઝોન",
+    "count": 2
   },
   {
     "id": "gas-distribution-services",
     "name": "Gas Distribution Services",
     "icon": "🛢️",
-    "gu_name": "Gas Distribution Services",
-    "count": 9
+    "gu_name": "ગેસ વિતરણ સેવા",
+    "count": 7
   },
   {
     "id": "plywood-sunmaica-store",
     "name": "Plywood & Sunmaica Store",
     "icon": "🪵",
-    "gu_name": "Plywood & Sunmaica Store",
+    "gu_name": "પ્લાયવુડ અને સનમાઇકા",
     "count": 2
   },
   {
     "id": "skin-specialist",
     "name": "Skin Specialist",
     "icon": "🧴",
-    "gu_name": "Skin Specialist",
+    "gu_name": "ચામડીના નિષ્ણાત",
     "count": 3
+  },
+  {
+    "id": "spa",
+    "name": "Spa",
+    "icon": "💆",
+    "gu_name": "સ્પા",
+    "count": 1
   },
   {
     "id": "tractors",
     "name": "Tractors",
     "icon": "🚜",
-    "gu_name": "Tractors",
+    "gu_name": "ટ્રેક્ટર",
     "count": 4
   },
   {
     "id": "trailers",
     "name": "Trailers",
     "icon": "🚛",
-    "gu_name": "Trailers",
-    "count": 11
+    "gu_name": "ટ્રેલર",
+    "count": 4
   },
   {
     "id": "transport",
     "name": "Transport",
     "icon": "🚚",
-    "gu_name": "Transport",
+    "gu_name": "ટ્રાન્સપોર્ટ",
     "count": 11
   },
   {
     "id": "tyres",
     "name": "Tyres",
     "icon": "🛞",
-    "gu_name": "Tyres",
+    "gu_name": "ટાયર",
     "count": 10
   },
   {
@@ -782,7 +775,7 @@ window.categories = [
     "name": "Gym",
     "icon": "🏋️",
     "gu_name": "જીમ",
-    "count": 9
+    "count": 8
   },
   {
     "id": "nail-studio",
@@ -794,246 +787,281 @@ window.categories = [
   {
     "id": "acupressure",
     "name": "Acupressure",
-    "icon": "📌",
-    "gu_name": "Acupressure",
+    "icon": "🖐️",
+    "gu_name": "એક્યુપ્રેશર",
     "count": 1
   },
   {
     "id": "acting-drama",
     "name": "Acting & Drama",
     "icon": "🎭",
-    "gu_name": "Acting & Drama",
+    "gu_name": "અભિનય અને નાટક",
     "count": 5
   },
   {
     "id": "advertising-agency",
     "name": "Advertising Agency",
-    "icon": "📌",
-    "gu_name": "Advertising Agency",
+    "icon": "📢",
+    "gu_name": "એડવર્ટાઇઝિંગ એજન્સી",
     "count": 1
   },
   {
     "id": "borewell",
     "name": "Borewell",
     "icon": "⛏️",
-    "gu_name": "Borewell",
+    "gu_name": "બોરવેલ",
     "count": 1
   },
   {
     "id": "car-ac",
     "name": "Car AC",
     "icon": "❄️",
-    "gu_name": "Car AC",
+    "gu_name": "કાર એસી",
     "count": 3
   },
   {
     "id": "car-wash",
     "name": "Car Wash",
     "icon": "🚿",
-    "gu_name": "Car Wash",
+    "gu_name": "કાર વોશ",
     "count": 9
   },
   {
     "id": "coaching-classes-tuition",
     "name": "Coaching Classes & Tuition",
-    "icon": "📌",
-    "gu_name": "Coaching Classes & Tuition",
-    "count": 13
+    "icon": "🎓",
+    "gu_name": "કોચિંગ ક્લાસ અને ટ્યુશન",
+    "count": 6
   },
   {
     "id": "container-repairs",
     "name": "Container Repairs",
     "icon": "📦",
-    "gu_name": "Container Repairs",
+    "gu_name": "કન્ટેનર રિપેર",
     "count": 1
-  },
-  {
-    "id": "cooking-classes",
-    "name": "Cooking Classes",
-    "icon": "🍳",
-    "gu_name": "Cooking Classes",
-    "count": 17
   },
   {
     "id": "counseling",
     "name": "Counseling",
-    "icon": "📌",
-    "gu_name": "Counseling",
+    "icon": "💬",
+    "gu_name": "કાઉન્સેલિંગ",
     "count": 1
   },
   {
     "id": "crane-heavy-equipment",
     "name": "Crane & Heavy Equipment",
     "icon": "🏗️",
-    "gu_name": "Crane & Heavy Equipment",
+    "gu_name": "ક્રેન અને ભારે સાધનો",
     "count": 1
   },
   {
     "id": "custom-clearing-agents",
     "name": "Custom Clearing Agents",
-    "icon": "📌",
-    "gu_name": "Custom Clearing Agents",
+    "icon": "🛃",
+    "gu_name": "કસ્ટમ ક્લિયરિંગ એજન્ટ",
     "count": 5
   },
   {
     "id": "day-care",
     "name": "Day Care",
-    "icon": "📌",
-    "gu_name": "Day Care",
+    "icon": "👶",
+    "gu_name": "ડે કેર",
     "count": 12
   },
   {
     "id": "doctors-md",
     "name": "Doctors MD",
-    "icon": "📌",
-    "gu_name": "Doctors MD",
+    "icon": "🩺",
+    "gu_name": "ડૉક્ટર MD",
     "count": 1
   },
   {
     "id": "drip-irrigation",
     "name": "Drip Irrigation",
-    "icon": "📌",
-    "gu_name": "Drip Irrigation",
+    "icon": "💧",
+    "gu_name": "ટપક સિંચાઈ",
     "count": 1
   },
   {
     "id": "garden-services",
     "name": "Garden Services",
-    "icon": "📌",
-    "gu_name": "Garden Services",
+    "icon": "🌳",
+    "gu_name": "બાગકામ સેવા",
     "count": 5
   },
   {
     "id": "glass-mirror",
     "name": "Glass Mirror",
-    "icon": "📌",
-    "gu_name": "Glass Mirror",
+    "icon": "🪞",
+    "gu_name": "કાચ અને અરીસા",
     "count": 3
   },
   {
     "id": "granite-marble",
     "name": "Granite Marble",
-    "icon": "📌",
-    "gu_name": "Granite Marble",
+    "icon": "🪨",
+    "gu_name": "ગ્રેનાઇટ અને માર્બલ",
     "count": 1
   },
   {
     "id": "icecream",
     "name": "Icecream",
     "icon": "🍦",
-    "gu_name": "Icecream",
-    "count": 10
+    "gu_name": "આઇસક્રીમ",
+    "count": 6
   },
   {
     "id": "ielts",
-    "name": "Ielts",
-    "icon": "📌",
-    "gu_name": "Ielts",
+    "name": "IELTS",
+    "icon": "📝",
+    "gu_name": "IELTS",
     "count": 7
   },
   {
     "id": "internet",
     "name": "Internet",
     "icon": "🌐",
-    "gu_name": "Internet",
-    "count": 8
+    "gu_name": "ઇન્ટરનેટ",
+    "count": 6
   },
   {
     "id": "logistics",
     "name": "Logistics",
     "icon": "🚚",
-    "gu_name": "Logistics",
-    "count": 13
+    "gu_name": "લોજિસ્ટિક્સ",
+    "count": 9
   },
   {
     "id": "personality-development",
     "name": "Personality Development",
-    "icon": "📌",
-    "gu_name": "Personality Development",
+    "icon": "🌟",
+    "gu_name": "વ્યક્તિત્વ વિકાસ",
     "count": 1
   },
   {
     "id": "preschool",
     "name": "Preschool",
     "icon": "🧸",
-    "gu_name": "Preschool",
+    "gu_name": "પ્રી-સ્કૂલ",
     "count": 1
   },
   {
     "id": "radiologist",
     "name": "Radiologist",
     "icon": "🩻",
-    "gu_name": "Radiologist",
+    "gu_name": "રેડિયોલોજિસ્ટ",
     "count": 3
   },
   {
     "id": "shipping",
     "name": "Shipping",
     "icon": "🚢",
-    "gu_name": "Shipping",
-    "count": 14
+    "gu_name": "શિપિંગ",
+    "count": 13
   },
   {
     "id": "shoes-shop",
     "name": "Shoes Shop",
     "icon": "👟",
-    "gu_name": "Shoes Shop",
+    "gu_name": "જૂતાની દુકાન",
     "count": 13
   },
   {
     "id": "shutter",
     "name": "Shutter",
-    "icon": "📌",
-    "gu_name": "Shutter",
+    "icon": "🚪",
+    "gu_name": "શટર",
     "count": 1
   },
   {
     "id": "smart-home-automation",
     "name": "Smart Home Automation",
-    "icon": "📌",
-    "gu_name": "Smart Home Automation",
+    "icon": "🏠",
+    "gu_name": "સ્માર્ટ હોમ ઓટોમેશન",
     "count": 1
   },
   {
     "id": "sports-shop",
     "name": "Sports Shop",
     "icon": "🏏",
-    "gu_name": "Sports Shop",
-    "count": 5
+    "gu_name": "સ્પોર્ટ્સ શોપ",
+    "count": 4
   },
   {
     "id": "steel",
     "name": "Steel",
     "icon": "🔩",
-    "gu_name": "Steel",
-    "count": 6
+    "gu_name": "સ્ટીલ",
+    "count": 4
   },
   {
     "id": "submersible-pump",
     "name": "Submersible Pump",
-    "icon": "📌",
-    "gu_name": "Submersible Pump",
+    "icon": "🚰",
+    "gu_name": "સબમર્સિબલ પંપ",
     "count": 4
   },
   {
     "id": "t-shirt-print",
     "name": "T-shirt Print",
     "icon": "👕",
-    "gu_name": "T-shirt Print",
+    "gu_name": "ટી-શર્ટ પ્રિન્ટ",
     "count": 6
   },
   {
     "id": "waterproofing-contractors",
     "name": "Waterproofing Contractors",
-    "icon": "📌",
-    "gu_name": "Waterproofing Contractors",
+    "icon": "☔",
+    "gu_name": "વોટરપ્રૂફિંગ કોન્ટ્રાક્ટર",
     "count": 1
   },
   {
     "id": "zumba",
     "name": "Zumba",
     "icon": "💃",
-    "gu_name": "Zumba",
+    "gu_name": "ઝુમ્બા",
+    "count": 1
+  },
+  {
+    "id": "sweet-shop-farsan",
+    "name": "Sweet Shop & Farsan",
+    "icon": "🍬",
+    "gu_name": "મીઠાઈ અને ફરસાણ",
+    "count": 12
+  },
+  {
+    "id": "auto-parts",
+    "name": "Auto Parts",
+    "icon": "⚙️",
+    "gu_name": "ઓટો પાર્ટ્સ",
+    "count": 9
+  },
+  {
+    "id": "mobile-shop-repairs",
+    "name": "Mobile Shop & Repairs",
+    "icon": "📱",
+    "gu_name": "મોબાઇલ શોપ અને રિપેર",
+    "count": 17
+  },
+  {
+    "id": "home-appliances",
+    "name": "Home Appliances",
+    "icon": "🔌",
+    "gu_name": "ઘરવપરાશ ઉપકરણો",
+    "count": 2
+  },
+  {
+    "id": "paints",
+    "name": "Paints",
+    "icon": "🎨",
+    "gu_name": "રંગ (પેઇન્ટ)",
+    "count": 2
+  },
+  {
+    "id": "website-development",
+    "name": "Website Development",
+    "icon": "💻",
+    "gu_name": "વેબસાઇટ ડેવલપમેન્ટ",
     "count": 1
   }
 ];
@@ -1060,8 +1088,20 @@ window.providers = [
         "place_id": ""
       },
       {
+        "name": "Avani Electronic",
+        "phone": "8141483434",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near SBI Bank, Baroi Road, Mundra",
+        "place_id": ""
+      },
+      {
         "name": "Heer Refrigeration",
-        "phone": "097266 25625",
+        "phone": "97266 25625",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1073,7 +1113,7 @@ window.providers = [
       },
       {
         "name": "Krisha Refrigeration",
-        "phone": "099797 20776",
+        "phone": "99797 20776",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1085,7 +1125,7 @@ window.providers = [
       },
       {
         "name": "Meem Refrigeration",
-        "phone": "098793 59392",
+        "phone": "98793 59392",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1110,16 +1150,30 @@ window.providers = [
         "place_id": ""
       },
       {
-        "name": "Saint Enterprise",
-        "phone": "",
+        "name": "Murlidhar Refrigeration",
+        "phone": "8200166190",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Shop No 11, Apple Arcade Complex, Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJD4E_fwDVUDkR5otZzpdh8p8"
+        "address": "Mundra",
+        "place_id": ""
+      },
+      {
+        "name": "Parth Refrigeration",
+        "phone": "9879843016",
+        "area": "Mundra",
+        "tags": [
+          "Electronics showroom sals and Sarvice"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
       }
     ]
   },
@@ -1130,20 +1184,8 @@ window.providers = [
     "gu_name": "એકાઉન્ટિંગ સેવાઓ",
     "providers": [
       {
-        "name": "Bhoumil & Co Llp",
-        "phone": "094269 56951",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No. 25, R.S.N. 90, Nr Yash Bungalows-Sky Digital Studio LandMark:, PATEL HOSPITAL, Mahavir Super Market, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJHTK8aJbVUDkRecFrPWqKR_g"
-      },
-      {
         "name": "Bhoumil R Jani & Associates",
-        "phone": "094269 56951",
+        "phone": "94269 56951",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1155,7 +1197,7 @@ window.providers = [
       },
       {
         "name": "CA Ajay Kapdi & Associate",
-        "phone": "099094 82298",
+        "phone": "99094 82298",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1183,7 +1225,7 @@ window.providers = [
       },
       {
         "name": "K H M S & Associates",
-        "phone": "099747 91062",
+        "phone": "99747 91062",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1194,20 +1236,8 @@ window.providers = [
         "place_id": "ChIJk61GMtHVUDkRKTwkDzVfq3g"
       },
       {
-        "name": "Khatri Associates",
-        "phone": "097266 87861",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "OFFICE NO. 09-10, FIRST FLOOR CITY POINT COMPLEX, DIMOND SOCIETY, opp. UMIYA NAGAR, Alaknanda Nagar, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJh_jgs77VUDkRtEJWef88Egs"
-      },
-      {
         "name": "Mindsure - Tax Consultancy",
-        "phone": "081285 59694",
+        "phone": "81285 59694",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1219,7 +1249,7 @@ window.providers = [
       },
       {
         "name": "Rk Jain & Company",
-        "phone": "096876 04636",
+        "phone": "96876 04636",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1230,34 +1260,8 @@ window.providers = [
         "place_id": "ChIJ7xUXcQXVUDkRIk0avoNQPZ0"
       },
       {
-        "name": "Sagar K Mehta & Co",
-        "phone": "9375047040",
-        "area": "Mundra",
-        "tags": [
-          "Chartered Accountants"
-        ],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra",
-        "place_id": ""
-      },
-      {
-        "name": "Shahid Memon & Associates",
-        "phone": "099747 91062",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Maruti Corner -2, Adani Port Road, 218, opp. Rasapir Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJfZkDD6DVUDkR02fMuHKYlwY"
-      },
-      {
         "name": "Sonal Shakti",
-        "phone": "077780 68047",
+        "phone": "77780 68047",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1277,7 +1281,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ad. Bharat Joshi Advocate & Notary",
-        "phone": "098250 84468",
+        "phone": "98250 84468",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1289,7 +1293,7 @@ window.providers = [
       },
       {
         "name": "Adv Nikita B Sodham",
-        "phone": "088491 49984",
+        "phone": "88491 49984",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1301,7 +1305,7 @@ window.providers = [
       },
       {
         "name": "Adv Pachanbhai Maheshwari",
-        "phone": "094274 38032",
+        "phone": "94274 38032",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1313,7 +1317,7 @@ window.providers = [
       },
       {
         "name": "Adv. Hardas Gadhavi",
-        "phone": "099256 40277",
+        "phone": "99256 40277",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1325,7 +1329,7 @@ window.providers = [
       },
       {
         "name": "Adv. Rohit Shah",
-        "phone": "098797 15193",
+        "phone": "98797 15193",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1337,7 +1341,7 @@ window.providers = [
       },
       {
         "name": "Advocate Valji Gadhavi",
-        "phone": "096387 09708",
+        "phone": "96387 09708",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1349,7 +1353,7 @@ window.providers = [
       },
       {
         "name": "K. K. Gadhavi Advocate",
-        "phone": "099788 63999",
+        "phone": "99788 63999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1360,8 +1364,29 @@ window.providers = [
         "place_id": "ChIJZc4K61vVUDkRA-BCoC73b1o"
       },
       {
+        "name": "Kanani Associates",
+        "phone": "9824245391",
+        "area": "Mundra",
+        "tags": [
+          "Civil Litigation",
+          "Property & Land Disputes",
+          "Revenue Matters",
+          "Partition & Inheritance Cases",
+          "Agreement Drafting",
+          "Notice & Legal Documentation",
+          "Injunction & Civil Suits",
+          "Legal Consultation"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Office No 15-16, Panjrapor Complex, Near ST Bus Stand, Mundra, Kutch, Gujarat 370421",
+        "place_id": ""
+      },
+      {
         "name": "Mundra Legal Consultants Llp",
-        "phone": "085068 74280",
+        "phone": "85068 74280",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1373,7 +1398,7 @@ window.providers = [
       },
       {
         "name": "P.m Maheshwari Notary & E Stamping",
-        "phone": "094274 38032",
+        "phone": "94274 38032",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1392,6 +1417,138 @@ window.providers = [
     "gu_name": "કૃષિ સાધનો",
     "providers": [
       {
+        "name": "Shree Ambica Electronics - Best Electronic Shop , Electronic Appliances, Electronic Product Shop",
+        "phone": "99252 66500",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "near ICICI Bank New, Sukhpar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ3ZGCpPzUUDkRQwq0cVnKLAI"
+      },
+      {
+        "name": "Surbhi Organics",
+        "phone": "99208 43135",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Survey No. 56/1, Bhorara Rd, behind Sadguru Homes, Mangra, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ2cm24nrVUDkR1ZPGMEWDTb8"
+      },
+      {
+        "name": "Patel Enterprise",
+        "phone": "96876 17330",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "2 PLOT, 40, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJg9T7JynTUDkRH9-Fy3IsRJY"
+      },
+      {
+        "name": "Devkrupa Industrial & Safety Solutions",
+        "phone": "88280 44260",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No. 02, Agarwal Complex, opp. Cng Bharat Petroleum, beside Havells Gallary, Shakti Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ62ePyazVUDkRkyQuRixWcec"
+      },
+      {
+        "name": "A R Compressor Services",
+        "phone": "99789 92169",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Office No.34 Nilkanth Tower, Way To Adani Wilmar, near Omkar Weigh Bridge, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJtfObY4HVUDkRTQXP5z_UG-Q"
+      },
+      {
+        "name": "Awl Agri Business Limited",
+        "phone": "90165 75421",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ26dXm0bVUDkR16GenDHfwKc"
+      },
+      {
+        "name": "Hlk Industrial Supliers",
+        "phone": "98245 11114",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Adani Port Road, Rashapir Circle, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ_89Cis7VUDkRpjeD2NgdoZI"
+      },
+      {
+        "name": "Krishi Vigyan Kendra Mundra",
+        "phone": "98242 16211",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "National Highway, 8A, Sadau, Gujarat 370421, India",
+        "place_id": "ChIJNVWFx2fUUDkR_8UYVA98RLI"
+      },
+      {
+        "name": "Perfect Industry- Best Manufacturer of Industrial Wooden Products",
+        "phone": "88490 85689",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Hind terminal Rd, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJBx7RP7bVUDkRC9x_CPtsxnU"
+      },
+      {
+        "name": "Sachin Enterprise and Hydraulic",
+        "phone": "97128 89432",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Rasapir Cir, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ05cGpUDVUDkRZ6XHWg_njX0"
+      },
+      {
+        "name": "Shah Premji Ratanshi",
+        "phone": "94262 38668",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJeV15tvzUUDkRkUmMnvASE5g"
+      },
+      {
         "name": "Ashapura Sales Agency Mundra Kutch",
         "phone": "9426977094",
         "area": "Mundra",
@@ -1404,138 +1561,6 @@ window.providers = [
         "top_rated": "",
         "address": "Mundra",
         "place_id": ""
-      },
-      {
-        "name": "A R Compressor Services",
-        "phone": "099789 92169",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Office No.34 Nilkanth Tower, Way To Adani Wilmar, near Omkar Weigh Bridge, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJtfObY4HVUDkRTQXP5z_UG-Q"
-      },
-      {
-        "name": "Awl Agri Business Limited",
-        "phone": "090165 75421",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ26dXm0bVUDkR16GenDHfwKc"
-      },
-      {
-        "name": "Devkrupa Industrial & Safety Solutions",
-        "phone": "088280 44260",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 02, Agarwal Complex, opp. Cng Bharat Petroleum, beside Havells Gallary, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ62ePyazVUDkRkyQuRixWcec"
-      },
-      {
-        "name": "Hlk Industrial Supliers",
-        "phone": "098245 11114",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Adani Port Road, Rashapir Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ_89Cis7VUDkRpjeD2NgdoZI"
-      },
-      {
-        "name": "Krishi Vigyan Kendra Mundra",
-        "phone": "098242 16211",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "National Highway, 8A, Sadau, Gujarat 370421, India",
-        "place_id": "ChIJNVWFx2fUUDkR_8UYVA98RLI"
-      },
-      {
-        "name": "Patel Enterprise",
-        "phone": "096876 17330",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "2 PLOT, 40, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJg9T7JynTUDkRH9-Fy3IsRJY"
-      },
-      {
-        "name": "Perfect Industry- Best Manufacturer of Industrial Wooden Products",
-        "phone": "088490 85689",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Hind terminal Rd, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBx7RP7bVUDkRC9x_CPtsxnU"
-      },
-      {
-        "name": "Sachin Enterprise and Hydraulic",
-        "phone": "097128 89432",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Rasapir Cir, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ05cGpUDVUDkRZ6XHWg_njX0"
-      },
-      {
-        "name": "Shah Premji Ratanshi",
-        "phone": "094262 38668",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJeV15tvzUUDkRkUmMnvASE5g"
-      },
-      {
-        "name": "Shree Ambica Electronics - Best Electronic Shop , Electronic Appliances, Electronic Product Shop",
-        "phone": "099252 66500",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "near ICICI Bank New, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3ZGCpPzUUDkRQwq0cVnKLAI"
-      },
-      {
-        "name": "Surbhi Organics",
-        "phone": "099208 43135",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Survey No. 56/1, Bhorara Rd, behind Sadguru Homes, Mangra, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ2cm24nrVUDkR1ZPGMEWDTb8"
       }
     ]
   },
@@ -1547,7 +1572,7 @@ window.providers = [
     "providers": [
       {
         "name": "Aastha Enterprise",
-        "phone": "089763 19666",
+        "phone": "89763 19666",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1559,7 +1584,7 @@ window.providers = [
       },
       {
         "name": "Ananta Metal Recycling Pvt Ltd",
-        "phone": "098694 80250",
+        "phone": "98694 80250",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1571,7 +1596,7 @@ window.providers = [
       },
       {
         "name": "Boliya Enterprise",
-        "phone": "099784 35065",
+        "phone": "99784 35065",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1583,7 +1608,7 @@ window.providers = [
       },
       {
         "name": "Boliya Enterprise Grinding Plant",
-        "phone": "099784 35065",
+        "phone": "99784 35065",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1595,7 +1620,7 @@ window.providers = [
       },
       {
         "name": "Gujarat Credo Alumina Chemicals Ltd. (Gcacl)",
-        "phone": "079 4007 7446",
+        "phone": "79 4007 7446",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1607,7 +1632,7 @@ window.providers = [
       },
       {
         "name": "Royal Mineral",
-        "phone": "098790 78664",
+        "phone": "98790 78664",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1618,8 +1643,20 @@ window.providers = [
         "place_id": "ChIJAQAAAJDUUDkR8mjpDRwyass"
       },
       {
+        "name": "Patel Aluminium",
+        "phone": "98792 16463",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Sahjanand nagar, Mirjapar, Bhuj, Mirjapar Part, Gujarat 370040, India",
+        "place_id": "ChIJ5yVs41geUTkR3dNOK6Fe_Ss"
+      },
+      {
         "name": "Shree Uma Aluminium",
-        "phone": "099254 96064",
+        "phone": "99254 96064",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1647,18 +1684,6 @@ window.providers = [
         "top_rated": "",
         "address": "Mundra",
         "place_id": ""
-      },
-      {
-        "name": "Patel Aluminium",
-        "phone": "098792 16463",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sahjanand nagar, Mirjapar, Bhuj, Mirjapar Part, Gujarat 370040, India",
-        "place_id": "ChIJ5yVs41geUTkR3dNOK6Fe_Ss"
       }
     ]
   },
@@ -1669,44 +1694,8 @@ window.providers = [
     "gu_name": "એમ્બ્યુલન્સ",
     "providers": [
       {
-        "name": "Aarti Multispeciality Hospital",
-        "phone": "075676 82238",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "8,9 - Diamond society, Gundala Road, RPWH+HW6, opp. Umiya Nagar, Mahesh Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJCWJfSPfUUDkRgxYmY0JtZlQ"
-      },
-      {
-        "name": "Janta Medical",
-        "phone": "090791 30803",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Zero Point Road, opp. Adani Wilmar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJvyFrRVbVUDkRuhdz1rUrMIc"
-      },
-      {
-        "name": "Kannad Hospital",
-        "phone": "097275 36963",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Hinglaj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8SIyQoTVUDkRpYkriKP_bL4"
-      },
-      {
         "name": "Karwan-e-mustafa Hospital",
-        "phone": "062626 28108",
+        "phone": "62626 28108",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1717,8 +1706,32 @@ window.providers = [
         "place_id": "ChIJ8_br_vzUUDkR3VX-Ff8hceM"
       },
       {
+        "name": "Shreeji Hospital- Best Hospital",
+        "phone": "94279 16191",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, opposite sbi bank, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJec-YeqjVUDkRVaN5Tcv32q8"
+      },
+      {
+        "name": "Janta Medical",
+        "phone": "90791 30803",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Zero Point Road, opp. Adani Wilmar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJvyFrRVbVUDkRuhdz1rUrMIc"
+      },
+      {
         "name": "Mahalaxmi Medico",
-        "phone": "091068 90153",
+        "phone": "91068 90153",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1729,8 +1742,32 @@ window.providers = [
         "place_id": "ChIJu7P07pPVUDkRK-Ojfr7H-ww"
       },
       {
+        "name": "Aarti Multispeciality Hospital",
+        "phone": "75676 82238",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "8,9 - Diamond society, Gundala Road, RPWH+HW6, opp. Umiya Nagar, Mahesh Nagar, Mundra, Baroi, Gujarat 370421, India",
+        "place_id": "ChIJCWJfSPfUUDkRgxYmY0JtZlQ"
+      },
+      {
+        "name": "Kannad Hospital",
+        "phone": "97275 36963",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Hinglaj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ8SIyQoTVUDkRpYkriKP_bL4"
+      },
+      {
         "name": "Mi Store_hariom Telecom",
-        "phone": "099788 64999",
+        "phone": "99788 64999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1742,7 +1779,7 @@ window.providers = [
       },
       {
         "name": "Mundra Fire Station",
-        "phone": "098791 14996",
+        "phone": "98791 14996",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1751,18 +1788,6 @@ window.providers = [
         "top_rated": "",
         "address": "QP22+2V7, Samundra Township, Mundra, Gujarat 370405, India",
         "place_id": "ChIJPfa_M1oqVzkRd_hCrH-bBnw"
-      },
-      {
-        "name": "Shreeji Hospital- Best Hospital",
-        "phone": "094279 16191",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, opposite sbi bank, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJec-YeqjVUDkRVaN5Tcv32q8"
       }
     ]
   },
@@ -1772,6 +1797,30 @@ window.providers = [
     "icon": "🔮",
     "gu_name": "જ્યોતિષી / વાસ્તુ",
     "providers": [
+      {
+        "name": "Jyot Saheli Sarv Shay Jhuth",
+        "phone": "97127 73099",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Adani Foundation Guest House, Baroi Rd, near Jumbo Mobile, Ambika Nagar, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJAQ0sccXVUDkRB88K1dta06o"
+      },
+      {
+        "name": "Astrolabh",
+        "phone": "95125 17669",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "61-62F, Kalapurana Ashish, Baroi Rd, Mundra, Goersama, Gujarat 370421, India",
+        "place_id": "ChIJ_8jlg3zTUDkRTi6JdIm-4k0"
+      },
       {
         "name": "Ashish Vyas - Dhyani Poojapa",
         "phone": "8306785696",
@@ -1789,30 +1838,6 @@ window.providers = [
         "top_rated": "",
         "address": "Baroi Road, opp. Shabari Hotel, Mundra",
         "place_id": ""
-      },
-      {
-        "name": "Astrolabh",
-        "phone": "095125 17669",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "61-62F, Kalapurana Ashish, Baroi Rd, Mundra, Goersama, Gujarat 370421, India",
-        "place_id": "ChIJ_8jlg3zTUDkRTi6JdIm-4k0"
-      },
-      {
-        "name": "Jyot Saheli Sarv Shay Jhuth",
-        "phone": "097127 73099",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Adani Foundation Guest House, Baroi Rd, near Jumbo Mobile, Ambika Nagar, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJAQ0sccXVUDkRB88K1dta06o"
       }
     ]
   },
@@ -1824,7 +1849,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bharat Bakery and Cake Shop",
-        "phone": "098989 66435",
+        "phone": "98989 66435",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1835,20 +1860,8 @@ window.providers = [
         "place_id": "ChIJ7-wrVPvUUDkRsAE8QkxSQjU"
       },
       {
-        "name": "Dhruv Namkeen",
-        "phone": "078630 35765",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQC+2X4, Bandar Rd, near Navlakho Banglow, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJHatiNADVUDkR50KhfGV6khg"
-      },
-      {
         "name": "Moti Bakery",
-        "phone": "098989 80600",
+        "phone": "98989 80600",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1860,7 +1873,7 @@ window.providers = [
       },
       {
         "name": "Moti Cake Shop",
-        "phone": "094269 70004",
+        "phone": "94269 70004",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1871,20 +1884,8 @@ window.providers = [
         "place_id": "ChIJv1J26p_VUDkRiGiIEwW6iLk"
       },
       {
-        "name": "Real Taste Home Made Cakes, Gujarat, Mundra",
-        "phone": "099618 27417",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "House No.1, Purvi Park, Plot no 54-55, Nanakpaya, Shantivan Colony, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJcbm0p4LVUDkRcUrZnNuccbw"
-      },
-      {
         "name": "Riya Homemade Cake",
-        "phone": "079903 62449",
+        "phone": "79903 62449",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1895,56 +1896,44 @@ window.providers = [
         "place_id": "ChIJaawwZsXVUDkRiSU8yBFx4XM"
       },
       {
-        "name": "Cake House",
-        "phone": "095374 62055",
+        "name": "Khanti Bake & Snacks",
+        "phone": "6355 820 172",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Cake House, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJA42gYV7VUDkR2jRMywP6Byw"
+        "address": "Shop No. 11, Parash Arced, Gandhidham - Mundra Hwy, near Swaminarayan Mandir, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJq32c_1rVUDkRDohF8mqWJPo"
       },
       {
-        "name": "Manohar Bakery",
-        "phone": "",
+        "name": "Maa Ashapura Bakery",
+        "phone": "92656 54308",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Nr.C.K.M. Kanya Vidhyalay, Old Port Road, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJX2jK_CHVUDkRpG1G8e-2vMQ"
+        "address": "Shop No 3, Mangalam park, Baroi Rd, opp. Sanskar School, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJz3Q0zy3VUDkRXQna7i5oEtk"
       },
       {
-        "name": "Sangita's Kitchen",
-        "phone": "",
+        "name": "Royal Bakers",
+        "phone": "98793 65070",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Ghanshyam park, Plot no.65, near patidar samaj vadi, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ64Nd3PzVUDkRG2P6iM_Tr1I"
-      },
-      {
-        "name": "Shifa Bakery & Namkeen",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RMMG+MWP, Dhrab, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJQ_NoUQDVUDkRtGOxBi1fqt8"
+        "address": "Shop 10 11, Kshatriya Samaj Wadi, Nr Ambedkar Circle, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJJUMX4YfVUDkRjAXjPnfcq20"
       },
       {
         "name": "Urva Home Made",
-        "phone": "087583 07404",
+        "phone": "87583 07404",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -1963,78 +1952,6 @@ window.providers = [
     "gu_name": "બેંકો",
     "providers": [
       {
-        "name": "Axis Bank Branch",
-        "phone": "1860 500 5555",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground Floor, Sheetal Palace, Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJNQK7rJrUUDkRiWcZ8SnH4Eo"
-      },
-      {
-        "name": "Axis Bank Branch",
-        "phone": "1860 500 5555",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Building No 5 A1, New Port Users Bldg, Room No 4 to 6, Navinal Island, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJT3W6p1nVUDkRv_lxgscar70"
-      },
-      {
-        "name": "Axis Bank Branch",
-        "phone": "1860 500 5555",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "S. No. 167/4 Paiki, Tofil Complex, Plot No. 19, Mirza Corner Cir, Shaktinagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJL7jYrNpSXzkRhtQHzjkiclQ"
-      },
-      {
-        "name": "Bank of Baroda Mundra Branch",
-        "phone": "1800 5700",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "near Bus Stand, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJObjKnPvUUDkR88i1P9d6Bd0"
-      },
-      {
-        "name": "Bank of Baroda Mundra Main Branch",
-        "phone": "1800 5700",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "NEAR, BUSSTAND 0, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJDfT__4_UUDkRGxq0OXpTeLY"
-      },
-      {
-        "name": "Canara Bank - Mundra",
-        "phone": "1800 1030",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "NEMNATH COMPLEX SHOP NO 134 NEW MUNDRA, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFyi_8D_VUDkR9FLkUCRRrbs"
-      },
-      {
         "name": "Central Bank of India - Mundra Branch",
         "phone": "02838 224 300",
         "area": "Mundra",
@@ -2047,20 +1964,8 @@ window.providers = [
         "place_id": "ChIJg5NHhgTVUDkR3XoQr_MmNOo"
       },
       {
-        "name": "Federal Bank",
-        "phone": "1800 420 1199",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shahi Complex, Mirza Corner, Port Road, near Hotel Z Plus, Shaktinagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJS7JipwXVUDkRyn6kgy_0pg8"
-      },
-      {
         "name": "HDFC Bank",
-        "phone": "094097 67967",
+        "phone": "94097 67967",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2071,20 +1976,8 @@ window.providers = [
         "place_id": "ChIJ_YOTwgzVUDkRmxKWU9zRGps"
       },
       {
-        "name": "HDFC Bank",
-        "phone": "1800 1601",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No 36, GF & 1st Flr, Survey No 202, Patidar Plaza, Baroi Rd, opposite Mims Hospital, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ7dIAPIfVUDkRbX7dV6wA3rk"
-      },
-      {
         "name": "ICICI Bank Mundra-branch & Atm",
-        "phone": "080006 67777",
+        "phone": "80006 67777",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2095,68 +1988,8 @@ window.providers = [
         "place_id": "ChIJL0OayfzUUDkROEAgqUy-HIM"
       },
       {
-        "name": "Indusind Bank",
-        "phone": "1860 267 7777",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground Floor, Survey No. 176 Plot No. 34 & 41, Shivam park Adani Port Road, Village : Nana Kapaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJYVZvKCvVUDkR1KowAdZpXd0"
-      },
-      {
-        "name": "Punjab National Bank",
-        "phone": "1800 1800",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground Floor, Sahi Complex, Mirza Corner Port Road, Mundra, Nanakpaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJX-sWpwXVUDkRgPdNSA-ELmU"
-      },
-      {
-        "name": "SBI Branch Adani Port Mundra",
-        "phone": "1800 1234",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Adani Port, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJJSOUlp_VUDkRg-r65Pyhw6c"
-      },
-      {
-        "name": "SBI Branch Ashapura Complex Mundra",
-        "phone": "1800 1234",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ashapura Complex, Old Bundar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJQ_ODwlzVUDkRCUHh0C-DCRM"
-      },
-      {
-        "name": "SBI Branch Mundra",
-        "phone": "1800 1234",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mirza Corner, Port Road, Shakti Nagar, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJASeiCaKHXjkRmCou7So5-l8"
-      },
-      {
         "name": "State Bank of India - Main Branch",
-        "phone": "079775 33708",
+        "phone": "79775 33708",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2168,7 +2001,7 @@ window.providers = [
       },
       {
         "name": "Union Bank of India",
-        "phone": "088506 62470",
+        "phone": "88506 62470",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2184,23 +2017,11 @@ window.providers = [
     "id": "beauty-parlour",
     "name": "Beauty Parlour",
     "icon": "💄",
-    "gu_name": "Beauty Parlour",
+    "gu_name": "બ્યુટી પાર્લર",
     "providers": [
       {
-        "name": "Dimple Beauty Style",
-        "phone": "090223 53590",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.G, Squral, Kalapurn nagar, Panchayat road, opp. Real paprika, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJLVLTkCzVUDkRC88jSEenxNw"
-      },
-      {
         "name": "Pretty Nails by Pooja",
-        "phone": "063592 47677",
+        "phone": "63592 47677",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2212,7 +2033,7 @@ window.providers = [
       },
       {
         "name": "Rose Salon",
-        "phone": "090672 05803",
+        "phone": "90672 05803",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2224,7 +2045,7 @@ window.providers = [
       },
       {
         "name": "The Divine Salon",
-        "phone": "097261 12756",
+        "phone": "97261 12756",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2233,6 +2054,18 @@ window.providers = [
         "top_rated": "",
         "address": "Baroi Rd, near Dharshakti sweet, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
         "place_id": "ChIJDd0wgbjVUDkRIbiJ-sQ7fTs"
+      },
+      {
+        "name": "Dimple Beauty Style",
+        "phone": "90223 53590",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No.G, Squral, Kalapurn nagar, Panchayat road, opp. Real paprika, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJLVLTkCzVUDkRC88jSEenxNw"
       }
     ]
   },
@@ -2243,68 +2076,20 @@ window.providers = [
     "gu_name": "બાઇક અને કાર ભાડે",
     "providers": [
       {
-        "name": "Bhims Ride Rental - Bike Rent and Car Rent Mundra",
-        "phone": "096011 13017",
+        "name": "New Prince Travels Car Rental Service Mundra",
+        "phone": "97263 31432",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Old Bandar Rd, near hanuman temple, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJk3QWNtLVUDkRqFyKhfD5tmU"
-      },
-      {
-        "name": "Jay Mordada Telecom & Travels - Bike Rent",
-        "phone": "096011 13017",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "bus stand, road, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8S4ZSfvUUDkRNRtMp0GTbKU"
-      },
-      {
-        "name": "Dosti Auto Broker Car & Bike Rent",
-        "phone": "099238 98738",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shakti nagar, Mundra - Bhuj Rd, near satluj Punjabi dhaba, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJpbk6UTPVUDkRaQPPPDHKxU4"
-      },
-      {
-        "name": "Aai Rajchamunda Tours & Travels",
-        "phone": "078743 45275",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Nova cinemas, near shaktinagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJn-zuDnbVUDkRZB5wUbnGqnU"
-      },
-      {
-        "name": "Eeco Van Services Mundra (Vehicle on Rent)",
-        "phone": "082642 19726",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ67jHVc3VUDkRO-bZS3bYRKY"
+        "address": "S/o Alimamad, New Prince Travels, moledina hajam, street, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJSSbhmvvUUDkRebUgJF5ksCw"
       },
       {
         "name": "Gurukrupa Tours & Travels",
-        "phone": "097245 58143",
+        "phone": "97245 58143",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2315,32 +2100,8 @@ window.providers = [
         "place_id": "ChIJAYvQ34vVUDkRH61ephPXWxg"
       },
       {
-        "name": "Jay Somnath Travels Mundra",
-        "phone": "099786 59930",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 08 - 09, Adarsh Tower, Gundala Rd, Umiya Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJeXpJFnzVUDkRDzv1ZhoX-uY"
-      },
-      {
-        "name": "Kanaiya Travels Mundra",
-        "phone": "098257 48701",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Adani port road Hotel Galaxy, 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ972laePVUDkREXWQ6sLeDrE"
-      },
-      {
         "name": "Mundra Taxi Service",
-        "phone": "099138 85888",
+        "phone": "99138 85888",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2352,7 +2113,7 @@ window.providers = [
       },
       {
         "name": "Mundratourand Travels",
-        "phone": "096388 25448",
+        "phone": "96388 25448",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2363,56 +2124,8 @@ window.providers = [
         "place_id": "ChIJ59eVWQ7VUDkR7dCtefA7pxs"
       },
       {
-        "name": "New Prince Travels Car Rental Service Mundra",
-        "phone": "097263 31432",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "S/o Alimamad, New Prince Travels, moledina hajam, street, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJSSbhmvvUUDkRebUgJF5ksCw"
-      },
-      {
-        "name": "Prince Travels",
-        "phone": "097279 95420",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Prince Travels , Star Gold Compex, Office no :- 7, subham petroleum, opp:, Adani port road, near :- Hotel gelexy residency, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJze5EtwzVUDkRdEeQ-QMxtGs"
-      },
-      {
-        "name": "Ravinder",
-        "phone": "091629 48844",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near FTWZ Gate FTWZ, GATE GIDC, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJZ3MjA-vVUDkRoRIdp_ITLsw"
-      },
-      {
-        "name": "Shraddha Travels",
-        "phone": "090167 54197",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Zarpara, Bramhapuri, Mundra, Gujarat 370405, India",
-        "place_id": "ChIJWwA1gQfVUDkRuow_4KydSdk"
-      },
-      {
         "name": "Siddhi Cab Service",
-        "phone": "094274 26907",
+        "phone": "94274 26907",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2423,8 +2136,56 @@ window.providers = [
         "place_id": "ChIJ_clbawDVUDkRBeDhtjq_adk"
       },
       {
+        "name": "Kanaiya Travels Mundra",
+        "phone": "98257 48701",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Adani port road Hotel Galaxy, 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ972laePVUDkREXWQ6sLeDrE"
+      },
+      {
+        "name": "Prince Travels",
+        "phone": "97279 95420",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Prince Travels , Star Gold Compex, Office no :- 7, subham petroleum, opp:, Adani port road, near :- Hotel gelexy residency, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJze5EtwzVUDkRdEeQ-QMxtGs"
+      },
+      {
+        "name": "Dosti Auto Broker Car & Bike Rent",
+        "phone": "99238 98738",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shakti nagar, Mundra - Bhuj Rd, near satluj Punjabi dhaba, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJpbk6UTPVUDkRaQPPPDHKxU4"
+      },
+      {
+        "name": "Shraddha Travels",
+        "phone": "90167 54197",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Zarpara, Bramhapuri, Mundra, Gujarat 370405, India",
+        "place_id": "ChIJWwA1gQfVUDkRuow_4KydSdk"
+      },
+      {
         "name": "Viranjali Tours and Travels",
-        "phone": "099138 85888",
+        "phone": "99138 85888",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2433,6 +2194,78 @@ window.providers = [
         "top_rated": "",
         "address": "Viranjali tours travels, shakti nagar, adani port road, Mundra, Gujarat 370421, India",
         "place_id": "ChIJrdSW_yvVUDkRfXZidynlU3s"
+      },
+      {
+        "name": "Aai Rajchamunda Tours & Travels",
+        "phone": "78743 45275",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Nova cinemas, near shaktinagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJn-zuDnbVUDkRZB5wUbnGqnU"
+      },
+      {
+        "name": "Bhims Ride Rental - Bike Rent and Car Rent Mundra",
+        "phone": "96011 13017",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Old Bandar Rd, near hanuman temple, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJk3QWNtLVUDkRqFyKhfD5tmU"
+      },
+      {
+        "name": "Eeco Van Services Mundra (Vehicle on Rent)",
+        "phone": "82642 19726",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Umiya Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ67jHVc3VUDkRO-bZS3bYRKY"
+      },
+      {
+        "name": "Jay Mordada Telecom & Travels - Bike Rent",
+        "phone": "96011 13017",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "bus stand, road, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ8S4ZSfvUUDkRNRtMp0GTbKU"
+      },
+      {
+        "name": "Jay Somnath Travels Mundra",
+        "phone": "99786 59930",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No. 08 - 09, Adarsh Tower, Gundala Rd, Umiya Nagar, Mundra, Baroi, Gujarat 370421, India",
+        "place_id": "ChIJeXpJFnzVUDkRDzv1ZhoX-uY"
+      },
+      {
+        "name": "Ravinder",
+        "phone": "91629 48844",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near FTWZ Gate FTWZ, GATE GIDC, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJZ3MjA-vVUDkRoRIdp_ITLsw"
       }
     ]
   },
@@ -2444,7 +2277,7 @@ window.providers = [
     "providers": [
       {
         "name": "Thyrocare Modern Pathlab",
-        "phone": "095373 60152",
+        "phone": "95373 60152",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2464,7 +2297,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ambarai Clothings",
-        "phone": "070698 75130",
+        "phone": "70698 75130",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2476,7 +2309,7 @@ window.providers = [
       },
       {
         "name": "Darshana Saree Palace",
-        "phone": "079908 68471",
+        "phone": "79908 68471",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2488,7 +2321,7 @@ window.providers = [
       },
       {
         "name": "Dimpal Wedding Collection",
-        "phone": "099250 42730",
+        "phone": "99250 42730",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2500,7 +2333,7 @@ window.providers = [
       },
       {
         "name": "Hasan Collection",
-        "phone": "098790 77111",
+        "phone": "98790 77111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2512,7 +2345,7 @@ window.providers = [
       },
       {
         "name": "Jk Brothers",
-        "phone": "090990 11074",
+        "phone": "90990 11074",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2524,7 +2357,7 @@ window.providers = [
       },
       {
         "name": "Meera Jewellers",
-        "phone": "098797 63000",
+        "phone": "98797 63000",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2536,7 +2369,7 @@ window.providers = [
       },
       {
         "name": "Radhika Gold Palace",
-        "phone": "098254 21787",
+        "phone": "98254 21787",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2548,7 +2381,7 @@ window.providers = [
       },
       {
         "name": "Rudraksh Jewellers",
-        "phone": "083065 07227",
+        "phone": "83065 07227",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2560,7 +2393,7 @@ window.providers = [
       },
       {
         "name": "Shri Heena Jewellers",
-        "phone": "070168 72770",
+        "phone": "70168 72770",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2569,6 +2402,24 @@ window.providers = [
         "top_rated": "",
         "address": "Shop no.4, PRARTHANA Complex, Baroi Rd, opp. JUMBO MOBILE, Mahesh Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ8YS_b7bVUDkRo27w6NsWOjE"
+      },
+      {
+        "name": "Prisha Fashion Hub",
+        "phone": "9898869624",
+        "area": "Mundra",
+        "tags": [
+          "LADIES CLOTHES",
+          "WESTERN WEAR",
+          "KURTI",
+          "CROP TOP",
+          "FASHION ACCESSORIES"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "PLOT NO 45, VASANT HARITAGE BAROI ROAD",
+        "place_id": ""
       }
     ]
   },
@@ -2580,7 +2431,7 @@ window.providers = [
     "providers": [
       {
         "name": "Alpesh Nadiyadhara",
-        "phone": "094280 82957",
+        "phone": "94280 82957",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2592,7 +2443,7 @@ window.providers = [
       },
       {
         "name": "Sadguru Greens",
-        "phone": "098253 04952",
+        "phone": "98253 04952",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2601,6 +2452,18 @@ window.providers = [
         "top_rated": "",
         "address": "sub station, Gundala Rd, opp. Gurudwara Road, near Sadau, Mundra, Sadau, Gujarat 370421, India",
         "place_id": "ChIJ3f6Pcv_VUDkRUUBNaDA9pbQ"
+      },
+      {
+        "name": "Mundra Buy Sell",
+        "phone": "9537357919",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
       }
     ]
   },
@@ -2612,7 +2475,7 @@ window.providers = [
     "providers": [
       {
         "name": "Devkrupa Industrial & Safety Solutions",
-        "phone": "088280 44260",
+        "phone": "88280 44260",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2640,20 +2503,8 @@ window.providers = [
         "place_id": ""
       },
       {
-        "name": "Rajal Retail Pvt Ltd - New Mundra",
-        "phone": "090690 16616",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.5/6, Nemnath Complex, nr. Central Bank New, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJewq7geDVUDkRoBOIut2mX90"
-      },
-      {
         "name": "Shethiya Telecom",
-        "phone": "097266 91919",
+        "phone": "97266 91919",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2673,7 +2524,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bethak the Tea Point",
-        "phone": "098259 88169",
+        "phone": "98259 88169",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2684,8 +2535,20 @@ window.providers = [
         "place_id": "ChIJ2bB7i5_VUDkRTyp88pn2Pjc"
       },
       {
+        "name": "Nexus Tea Bar",
+        "phone": "63590 69957",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no - 11, Bhinde business hub, Adani port road, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJX0hWNwDVUDkRzadAPpo5_J0"
+      },
+      {
         "name": "Delhi Ke Mashhur Chhole Kulche",
-        "phone": "093277 39559",
+        "phone": "93277 39559",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2697,7 +2560,7 @@ window.providers = [
       },
       {
         "name": "Jay Mogal Tea House",
-        "phone": "099257 76293",
+        "phone": "99257 76293",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2709,7 +2572,7 @@ window.providers = [
       },
       {
         "name": "Maa Umiyaji Restaurant",
-        "phone": "090000 01010",
+        "phone": "90000 01010",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2721,7 +2584,7 @@ window.providers = [
       },
       {
         "name": "Maa Umiyaji Restaurant",
-        "phone": "090991 26536",
+        "phone": "90991 26536",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2733,7 +2596,7 @@ window.providers = [
       },
       {
         "name": "Mint Spices - Taste of South",
-        "phone": "090303 20110",
+        "phone": "90303 20110",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2745,7 +2608,7 @@ window.providers = [
       },
       {
         "name": "Mundra Dal Batti ( Proper Home Made)",
-        "phone": "078050 55271",
+        "phone": "78050 55271",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2756,20 +2619,8 @@ window.providers = [
         "place_id": "ChIJBw3mpyXVUDkRFjGepRbM-wQ"
       },
       {
-        "name": "Nexus Tea Bar",
-        "phone": "063590 69957",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no - 11, Bhinde business hub, Adani port road, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJX0hWNwDVUDkRzadAPpo5_J0"
-      },
-      {
         "name": "Pizza Park",
-        "phone": "094266 27769",
+        "phone": "94266 27769",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2781,7 +2632,7 @@ window.providers = [
       },
       {
         "name": "Cafe Choco Craze",
-        "phone": "084013 70707",
+        "phone": "84013 70707",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2793,7 +2644,7 @@ window.providers = [
       },
       {
         "name": "Dhiren Tea House",
-        "phone": "099740 75035",
+        "phone": "99740 75035",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2805,7 +2656,7 @@ window.providers = [
       },
       {
         "name": "Jay Kanifnath Jaggery Tea",
-        "phone": "096242 42979",
+        "phone": "96242 42979",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2817,7 +2668,7 @@ window.providers = [
       },
       {
         "name": "Mastan Tea House",
-        "phone": "092650 97331",
+        "phone": "92650 97331",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2829,7 +2680,7 @@ window.providers = [
       },
       {
         "name": "Minus Degree Ice Cream Cafe",
-        "phone": "075738 87837",
+        "phone": "75738 87837",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2841,7 +2692,7 @@ window.providers = [
       },
       {
         "name": "Rabari Tea & Cafe",
-        "phone": "099132 05143",
+        "phone": "99132 05143",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2853,7 +2704,7 @@ window.providers = [
       },
       {
         "name": "Shree Gaytri Tea House",
-        "phone": "085118 87995",
+        "phone": "85118 87995",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2865,7 +2716,7 @@ window.providers = [
       },
       {
         "name": "The Chocolate Room Mundra",
-        "phone": "098257 15256",
+        "phone": "98257 15256",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2885,7 +2736,7 @@ window.providers = [
     "providers": [
       {
         "name": "A to Z Car Decor",
-        "phone": "098798 71808",
+        "phone": "98798 71808",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2897,7 +2748,7 @@ window.providers = [
       },
       {
         "name": "Diamond Auto Parts",
-        "phone": "094277 67237",
+        "phone": "94277 67237",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2909,7 +2760,7 @@ window.providers = [
       },
       {
         "name": "Diamond Machinery Auto Parts Store",
-        "phone": "094269 97783",
+        "phone": "94269 97783",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2921,7 +2772,7 @@ window.providers = [
       },
       {
         "name": "Gujarat Auto Parts Mundra",
-        "phone": "095589 90417",
+        "phone": "95589 90417",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2933,7 +2784,7 @@ window.providers = [
       },
       {
         "name": "Kgn Auto Colors",
-        "phone": "099986 80904",
+        "phone": "99986 80904",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2945,7 +2796,7 @@ window.providers = [
       },
       {
         "name": "Mirani Car Decor",
-        "phone": "095861 29453",
+        "phone": "95861 29453",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2957,7 +2808,7 @@ window.providers = [
       },
       {
         "name": "Raj Auto Agency",
-        "phone": "096381 68240",
+        "phone": "96381 68240",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2969,7 +2820,7 @@ window.providers = [
       },
       {
         "name": "Royal Auto Mobiles",
-        "phone": "099981 27445",
+        "phone": "99981 27445",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2981,7 +2832,7 @@ window.providers = [
       },
       {
         "name": "Shree Ganesh Car Decora",
-        "phone": "099095 44041",
+        "phone": "99095 44041",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -2993,7 +2844,7 @@ window.providers = [
       },
       {
         "name": "Shree Sonal Shakti Automobiles",
-        "phone": "099096 04227",
+        "phone": "99096 04227",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3005,7 +2856,7 @@ window.providers = [
       },
       {
         "name": "Suvidha Car Decora",
-        "phone": "099257 78748",
+        "phone": "99257 78748",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3025,7 +2876,7 @@ window.providers = [
     "providers": [
       {
         "name": "Adani Shantivihar",
-        "phone": "090990 02494",
+        "phone": "90990 02494",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3037,7 +2888,7 @@ window.providers = [
       },
       {
         "name": "Bombay Caterers",
-        "phone": "070203 91482",
+        "phone": "70203 91482",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3049,7 +2900,7 @@ window.providers = [
       },
       {
         "name": "Divine Caterers and Integrated Services",
-        "phone": "075685 48441",
+        "phone": "75685 48441",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3061,7 +2912,7 @@ window.providers = [
       },
       {
         "name": "Jasmine Caterers",
-        "phone": "097696 50845",
+        "phone": "97696 50845",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3073,7 +2924,7 @@ window.providers = [
       },
       {
         "name": "Madhav Catering Service",
-        "phone": "090165 75421",
+        "phone": "90165 75421",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3085,7 +2936,7 @@ window.providers = [
       },
       {
         "name": "Madhav Catering Service Neemuch",
-        "phone": "098240 69280",
+        "phone": "98240 69280",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3097,7 +2948,7 @@ window.providers = [
       },
       {
         "name": "Mundra Sweets & Bakery",
-        "phone": "097124 39888",
+        "phone": "97124 39888",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3109,7 +2960,7 @@ window.providers = [
       },
       {
         "name": "Real Taste Home Made Cakes, Gujarat, Mundra",
-        "phone": "099618 27417",
+        "phone": "99618 27417",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3121,7 +2972,7 @@ window.providers = [
       },
       {
         "name": "Royal Caterers",
-        "phone": "098792 30772",
+        "phone": "98792 30772",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3133,7 +2984,7 @@ window.providers = [
       },
       {
         "name": "Smb Caterers",
-        "phone": "091061 24514",
+        "phone": "91061 24514",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3153,7 +3004,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ace Consulting Engineers Mundra",
-        "phone": "098100 65082",
+        "phone": "98100 65082",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3177,7 +3028,7 @@ window.providers = [
       },
       {
         "name": "Gulabbhai Vastukar Engineer",
-        "phone": "099791 68436",
+        "phone": "99791 68436",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3189,7 +3040,7 @@ window.providers = [
       },
       {
         "name": "Khodiyar Engineering",
-        "phone": "082388 34296",
+        "phone": "82388 34296",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3201,7 +3052,7 @@ window.providers = [
       },
       {
         "name": "Mundra Engineering Works",
-        "phone": "099784 38836",
+        "phone": "99784 38836",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3213,7 +3064,7 @@ window.providers = [
       },
       {
         "name": "Patel Engineering Works",
-        "phone": "093740 79704",
+        "phone": "93740 79704",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3225,7 +3076,7 @@ window.providers = [
       },
       {
         "name": "Shiv Engineering and Port Services Pvt Ltd.",
-        "phone": "098258 50127",
+        "phone": "98258 50127",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3237,7 +3088,7 @@ window.providers = [
       },
       {
         "name": "Sukun Engineering Works",
-        "phone": "097146 69451",
+        "phone": "97146 69451",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3249,7 +3100,7 @@ window.providers = [
       },
       {
         "name": "V R Engineering Work",
-        "phone": "081419 13040",
+        "phone": "81419 13040",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3261,7 +3112,7 @@ window.providers = [
       },
       {
         "name": "Vijay Engineering",
-        "phone": "099094 75967",
+        "phone": "99094 75967",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3273,7 +3124,7 @@ window.providers = [
       },
       {
         "name": "Yashvi Engineering & Construction Services",
-        "phone": "098250 54155",
+        "phone": "98250 54155",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3293,7 +3144,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ankita Saree Showroom",
-        "phone": "087348 67656",
+        "phone": "87348 67656",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3305,7 +3156,7 @@ window.providers = [
       },
       {
         "name": "Arsh Boutique",
-        "phone": "076003 29824",
+        "phone": "76003 29824",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3317,7 +3168,7 @@ window.providers = [
       },
       {
         "name": "Chunri",
-        "phone": "090231 83849",
+        "phone": "90231 83849",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3329,7 +3180,7 @@ window.providers = [
       },
       {
         "name": "F Hub",
-        "phone": "099787 38779",
+        "phone": "99787 38779",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3341,7 +3192,7 @@ window.providers = [
       },
       {
         "name": "Fashion World",
-        "phone": "096382 85885",
+        "phone": "96382 85885",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3353,7 +3204,7 @@ window.providers = [
       },
       {
         "name": "Hasan Collection",
-        "phone": "098790 77111",
+        "phone": "98790 77111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3365,7 +3216,7 @@ window.providers = [
       },
       {
         "name": "Jaliyan Enterprise",
-        "phone": "089800 11800",
+        "phone": "89800 11800",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3389,7 +3240,7 @@ window.providers = [
       },
       {
         "name": "Logguss Readymade",
-        "phone": "080004 34567",
+        "phone": "80004 34567",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3401,7 +3252,7 @@ window.providers = [
       },
       {
         "name": "Look @ Me",
-        "phone": "086278 88627",
+        "phone": "86278 88627",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3413,7 +3264,7 @@ window.providers = [
       },
       {
         "name": "Miitsu Fashion - Mundra",
-        "phone": "099780 55049",
+        "phone": "99780 55049",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3425,7 +3276,7 @@ window.providers = [
       },
       {
         "name": "Mk Brothers Mans Wear",
-        "phone": "090493 44384",
+        "phone": "90493 44384",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3437,7 +3288,7 @@ window.providers = [
       },
       {
         "name": "New Roopkala",
-        "phone": "096623 90933",
+        "phone": "96623 90933",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3449,7 +3300,7 @@ window.providers = [
       },
       {
         "name": "Palak Supermarket - Best Men's Wear Showroom , Best Readymade Garment Showroom , Best Clothing Store",
-        "phone": "090333 27964",
+        "phone": "90333 27964",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3461,7 +3312,7 @@ window.providers = [
       },
       {
         "name": "Pethani Lataben Hirjibhai",
-        "phone": "089800 74900",
+        "phone": "89800 74900",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3473,7 +3324,7 @@ window.providers = [
       },
       {
         "name": "Punit Fashion Store Garment Shop",
-        "phone": "070697 65108",
+        "phone": "70697 65108",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3529,7 +3380,7 @@ window.providers = [
       },
       {
         "name": "The Raymond Shop",
-        "phone": "098255 75324",
+        "phone": "98255 75324",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3541,7 +3392,7 @@ window.providers = [
       },
       {
         "name": "Trends",
-        "phone": "099249 47644",
+        "phone": "99249 47644",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3557,7 +3408,7 @@ window.providers = [
     "id": "cloud-kitchen",
     "name": "Cloud Kitchen",
     "icon": "🍳",
-    "gu_name": "Cloud Kitchen",
+    "gu_name": "ક્લાઉડ કિચન",
     "providers": [
       {
         "name": "Taste Insight",
@@ -3582,20 +3433,8 @@ window.providers = [
     "gu_name": "કમ્પ્યુટર ક્લાસ",
     "providers": [
       {
-        "name": "Komal Computer Education Centre Mota Kapaya",
-        "phone": "096647 34434",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mota kapaya om trade center building, komal computer education centre, near val vala dada temple, Mota Kapaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJRUl5wP7VUDkRukUS4LkalTk"
-      },
-      {
         "name": "Career Coaching Classes, Mundra",
-        "phone": "082388 68889",
+        "phone": "82388 68889",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3606,8 +3445,32 @@ window.providers = [
         "place_id": "ChIJP1zL9VPVUDkRFlxn5kPtwlU"
       },
       {
+        "name": "Cyber Space",
+        "phone": "94295 46839",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Cyber Space\" 24, Baroi Rd, near Old Petrol Pump, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJZROnUGjVUDkRiUnaGOBOZUY"
+      },
+      {
+        "name": "Komal Computer Education Centre Mota Kapaya",
+        "phone": "96647 34434",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mota kapaya om trade center building, komal computer education centre, near val vala dada temple, Mota Kapaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJRUl5wP7VUDkRukUS4LkalTk"
+      },
+      {
         "name": "Micro Care Institute of Computer / Grow Up Tech",
-        "phone": "090547 50763",
+        "phone": "90547 50763",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3616,6 +3479,18 @@ window.providers = [
         "top_rated": "",
         "address": "Bandar Rd, nr. Ramaiya Store, Tirchi Chaklo, Bramhapuri, Mundra, Gujarat 370421, India",
         "place_id": "ChIJqxgVegDVUDkRJm_9X4m2nW0"
+      },
+      {
+        "name": "Gict Institute",
+        "phone": "9825133644",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "101, 1st Floor, Center Point Complex, Behind Bus Station, Mundra -Kutch",
+        "place_id": ""
       }
     ]
   },
@@ -3626,20 +3501,8 @@ window.providers = [
     "gu_name": "કમ્પ્યુટર રિપેર",
     "providers": [
       {
-        "name": "Meem Computers",
-        "phone": "099091 70974",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Jamotar Street, near Shah Bukhari Dargah, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJlbFdlPzUUDkRJReet91bw0s"
-      },
-      {
         "name": "Damani Enterprise",
-        "phone": "099796 71481",
+        "phone": "99796 71481",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3650,56 +3513,8 @@ window.providers = [
         "place_id": "ChIJXf81pezVUDkRegoj8x8puKM"
       },
       {
-        "name": "Innovx",
-        "phone": "098983 44374",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKw5echTVUDkRxppCmp-34cY"
-      },
-      {
-        "name": "IT Care Enterprise",
-        "phone": "084607 71545",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJMZksravVUDkRafaOMTyQgmQ"
-      },
-      {
-        "name": "Printer Solution",
-        "phone": "081414 73331",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "SHOP NO.2 FIRST FLOOR, ADARSH TOWER, Gandhidham - Mundra Hwy, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJdVZQufvUUDkRAAAAcJJFQmQ"
-      },
-      {
-        "name": "Rajal Retail Pvt Ltd - Baroi Road",
-        "phone": "072773 47734",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.3, Indian Arcade, Baroi Rd, nr. Mahavir Super Market, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ-3fOEfDUUDkRAO0EPyeSuAI"
-      },
-      {
         "name": "Ramani Computers",
-        "phone": "082647 85786",
+        "phone": "82647 85786",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3711,7 +3526,7 @@ window.providers = [
       },
       {
         "name": "Shree Infotech",
-        "phone": "098797 13381",
+        "phone": "98797 13381",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3722,8 +3537,44 @@ window.providers = [
         "place_id": "ChIJiUKAZBXVUDkRyiU5ZMduLh4"
       },
       {
+        "name": "Innovx",
+        "phone": "98983 44374",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKw5echTVUDkRxppCmp-34cY"
+      },
+      {
+        "name": "IT Care Enterprise",
+        "phone": "84607 71545",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra, Gujarat 370421, India",
+        "place_id": "ChIJMZksravVUDkRafaOMTyQgmQ"
+      },
+      {
+        "name": "Printer Solution",
+        "phone": "81414 73331",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO.2 FIRST FLOOR, ADARSH TOWER, Gandhidham - Mundra Hwy, Umiya Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJdVZQufvUUDkRAAAAcJJFQmQ"
+      },
+      {
         "name": "Vision Computer",
-        "phone": "094269 68903",
+        "phone": "94269 68903",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3735,7 +3586,7 @@ window.providers = [
       },
       {
         "name": "Vivan Online Work",
-        "phone": "095123 42158",
+        "phone": "95123 42158",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3747,7 +3598,7 @@ window.providers = [
       },
       {
         "name": "Ashutosh Enterprise",
-        "phone": "087338 98989",
+        "phone": "87338 98989",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3758,20 +3609,8 @@ window.providers = [
         "place_id": "ChIJ91MpOevVUDkRPqvPETdIPKQ"
       },
       {
-        "name": "Cyber Space",
-        "phone": "094295 46839",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Cyber Space\" 24, Baroi Rd, near Old Petrol Pump, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJZROnUGjVUDkRiUnaGOBOZUY"
-      },
-      {
         "name": "Fame Institute",
-        "phone": "090670 61544",
+        "phone": "90670 61544",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3782,44 +3621,8 @@ window.providers = [
         "place_id": "ChIJvxKCXOTUUDkR3VbUMaENhVk"
       },
       {
-        "name": "Gict Institute",
-        "phone": "099047 33644",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1st Floor, Center Point Complex, 101, behind Bus Station Road, opp. Lilavanti Hospital, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJkUfaM_vUUDkRVSJzJ7_Stb4"
-      },
-      {
-        "name": "IT Care",
-        "phone": "098983 44374",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, opp. old Petrol Pump, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJex5wKfvUUDkRRbu_feq6iCw"
-      },
-      {
-        "name": "Madhav Digital Services",
-        "phone": "099135 22085",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.12, Kalapurna Complex, Panchayat Road, nr. K-Mart & Dulariben Hospital, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJF6CnHuDVUDkRWQjBJQUelas"
-      },
-      {
         "name": "Matrix Infotech - Best Computer Shop, CCTV Camera Shop, Computer Hardware",
-        "phone": "096876 04607",
+        "phone": "96876 04607",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3830,8 +3633,20 @@ window.providers = [
         "place_id": "ChIJgXziO_DUUDkRswKOM-GIBvU"
       },
       {
+        "name": "Meem Computers",
+        "phone": "99091 70974",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Jamotar Street, near Shah Bukhari Dargah, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJlbFdlPzUUDkRJReet91bw0s"
+      },
+      {
         "name": "Micro Care Institute of Computer / Grow Up Tech",
-        "phone": "090547 50763",
+        "phone": "90547 50763",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3857,7 +3672,7 @@ window.providers = [
       },
       {
         "name": "Nice Infotech - Best Computer Shop, CCTV Camera Shop, Computer Hardware",
-        "phone": "098791 59191",
+        "phone": "98791 59191",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -3866,18 +3681,6 @@ window.providers = [
         "top_rated": "",
         "address": "Shop no.14, Nemnath Complex, New, above ICIC Bank, Sukhpar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ6xltd_vUUDkReeUPD7EXCMU"
-      },
-      {
-        "name": "Poojara Telecom, Mundra, Kutch",
-        "phone": "099099 23831",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No-4, Hotel Basnshidhar, opp. Pnb Bank, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJkU0p2J3VUDkRHoHGOR3kXqk"
       }
     ]
   },
@@ -3888,144 +3691,8 @@ window.providers = [
     "gu_name": "બાંધકામ સામગ્રી",
     "providers": [
       {
-        "name": "Dm Patel",
-        "phone": "6351598261",
-        "area": "Mundra",
-        "tags": [
-          "Civil construction works"
-        ],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra",
-        "place_id": ""
-      },
-      {
-        "name": "Haresh Construction Co.",
-        "phone": "098795 46107",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Commercial park , Plot no.10, Adani Power Rd, near Hotel mundra inn, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJu1clHzQrUTkRHy9x6VqIJ2g"
-      },
-      {
-        "name": "Pawan Enterprise",
-        "phone": "098790 74676",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "near Dhrub School, Village Dhrub, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ-ze7VbDVUDkRyrJtz_u285E"
-      },
-      {
-        "name": "Pixel Engineers",
-        "phone": "090337 90064",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Office No.2, Gandhidham - Mundra Hwy, near Mayur Trading, GIDC, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJjxRyskjVUDkRMlTCVEG6iAE"
-      },
-      {
-        "name": "Shivani Construction",
-        "phone": "098985 60450",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "GF,Shop No 17, Shree Hari ComplexJain Nagar, Baroi Rd, opposite Adani fortune house, Bapunagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJzaDiTuLTUDkR8o-EFEfHBa0"
-      },
-      {
-        "name": "Shivansh Enterprises",
-        "phone": "099097 81212",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Office No 16, First Floor Sunrise Complex, Pavapuri Maharana Pratap Circle, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKeGVmxzVUDkR3l6GvvBRZtg"
-      },
-      {
-        "name": "Shree Deval Aai Civil Contractor",
-        "phone": "098252 60387",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra - Bhuj Rd, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJ8cdbNQDVUDkRWjQOLp55IhQ"
-      },
-      {
-        "name": "Shree Ravechi Construction",
-        "phone": "9879679178",
-        "area": "Mundra",
-        "tags": [
-          "Civil construction"
-        ],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra",
-        "place_id": ""
-      },
-      {
-        "name": "Triparimaan -the Design Studio Mundra",
-        "phone": "094264 54454",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Harsha Nagar, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJWUtAkfHUUDkRvlqB_nfdV_M"
-      },
-      {
-        "name": "V Concrete Mundra",
-        "phone": "099092 28888",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near SV City, Siracha, Mundra, Shiracha, Gujarat 370405, India",
-        "place_id": "ChIJk_j1hE8rUTkR6m0G61dvwg0"
-      },
-      {
-        "name": "Vishrambhai Gorasia Construction Pvt. Ltd",
-        "phone": "02832 281 088",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Rev. Sr. No, 225/1, Bhuj Mundra Highway Road, Gajod, Bhuj, Pragpar, Gujarat 370415, India",
-        "place_id": "ChIJyZ1G5HXWUDkR8mH5BT16u1w"
-      },
-      {
         "name": "Agrawal Enterprise - Hardware and Electrical Shop, Industrial Hardware, Hardware Tools Dealer, Electrical Shop",
-        "phone": "098251 59991",
+        "phone": "98251 59991",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4054,8 +3721,94 @@ window.providers = [
         "place_id": ""
       },
       {
+        "name": "Dm Patel",
+        "phone": "6351598261",
+        "area": "Mundra",
+        "tags": [
+          "Civil construction works"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
+      },
+      {
+        "name": "Haresh Construction Co.",
+        "phone": "98795 46107",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Commercial park , Plot no.10, Adani Power Rd, near Hotel mundra inn, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJu1clHzQrUTkRHy9x6VqIJ2g"
+      },
+      {
+        "name": "Pawan Enterprise",
+        "phone": "98790 74676",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "near Dhrub School, Village Dhrub, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ-ze7VbDVUDkRyrJtz_u285E"
+      },
+      {
+        "name": "Pixel Engineers",
+        "phone": "90337 90064",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Office No.2, Gandhidham - Mundra Hwy, near Mayur Trading, GIDC, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJjxRyskjVUDkRMlTCVEG6iAE"
+      },
+      {
+        "name": "Shivani Construction",
+        "phone": "98985 60450",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "GF,Shop No 17, Shree Hari ComplexJain Nagar, Baroi Rd, opposite Adani fortune house, Bapunagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJzaDiTuLTUDkR8o-EFEfHBa0"
+      },
+      {
+        "name": "Shivansh Enterprises",
+        "phone": "99097 81212",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Office No 16, First Floor Sunrise Complex, Pavapuri Maharana Pratap Circle, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKeGVmxzVUDkR3l6GvvBRZtg"
+      },
+      {
+        "name": "Shree Deval Aai Civil Contractor",
+        "phone": "98252 60387",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra - Bhuj Rd, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJ8cdbNQDVUDkRWjQOLp55IhQ"
+      },
+      {
         "name": "Shree Ram Enterprise",
-        "phone": "093130 85273",
+        "phone": "93130 85273",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4066,8 +3819,22 @@ window.providers = [
         "place_id": "ChIJXXMJ4DbVUDkRaYAWM7c0a1Q"
       },
       {
+        "name": "Shree Ravechi Construction",
+        "phone": "9879679178",
+        "area": "Mundra",
+        "tags": [
+          "Civil construction"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
+      },
+      {
         "name": "Smb Trading Corporation",
-        "phone": "098251 82433",
+        "phone": "98251 82433",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4079,7 +3846,7 @@ window.providers = [
       },
       {
         "name": "Surprise Buildcon",
-        "phone": "096876 10497",
+        "phone": "96876 10497",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4088,6 +3855,42 @@ window.providers = [
         "top_rated": "",
         "address": "RPQ4+829, Mundra, Gujarat 370421, India",
         "place_id": "ChIJH5PtYAXVUDkRNPEDgNW3fFk"
+      },
+      {
+        "name": "Triparimaan -the Design Studio Mundra",
+        "phone": "94264 54454",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Harsha Nagar, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJWUtAkfHUUDkRvlqB_nfdV_M"
+      },
+      {
+        "name": "V Concrete Mundra",
+        "phone": "99092 28888",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near SV City, Siracha, Mundra, Shiracha, Gujarat 370405, India",
+        "place_id": "ChIJk_j1hE8rUTkR6m0G61dvwg0"
+      },
+      {
+        "name": "Vishrambhai Gorasia Construction Pvt. Ltd",
+        "phone": "02832 281 088",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Rev. Sr. No, 225/1, Bhuj Mundra Highway Road, Gajod, Bhuj, Pragpar, Gujarat 370415, India",
+        "place_id": "ChIJyZ1G5HXWUDkR8mH5BT16u1w"
       }
     ]
   },
@@ -4099,7 +3902,7 @@ window.providers = [
     "providers": [
       {
         "name": "Nandan Courier",
-        "phone": "090339 36485",
+        "phone": "90339 36485",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4111,7 +3914,7 @@ window.providers = [
       },
       {
         "name": "Pavan Courier Service",
-        "phone": "098252 30516",
+        "phone": "98252 30516",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4123,7 +3926,7 @@ window.providers = [
       },
       {
         "name": "Shree Mahavir Courier",
-        "phone": "090330 09322",
+        "phone": "90330 09322",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4135,7 +3938,7 @@ window.providers = [
       },
       {
         "name": "Shree Maruti Courier Service - Vardhaman Nagar",
-        "phone": "098242 92707",
+        "phone": "98242 92707",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4147,7 +3950,7 @@ window.providers = [
       },
       {
         "name": "Shree Nandan Courier Service Pvt Ltd",
-        "phone": "096013 66013",
+        "phone": "96013 66013",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4159,7 +3962,7 @@ window.providers = [
       },
       {
         "name": "Shree Tirupati Courier Service P Ltd",
-        "phone": "089378 91109",
+        "phone": "89378 91109",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4171,7 +3974,7 @@ window.providers = [
       },
       {
         "name": "Sonal Krupa Enterprise",
-        "phone": "097147 93939",
+        "phone": "97147 93939",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4183,7 +3986,7 @@ window.providers = [
       },
       {
         "name": "Trackon Courier Mundra",
-        "phone": "097261 10617",
+        "phone": "97261 10617",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4203,7 +4006,7 @@ window.providers = [
     "providers": [
       {
         "name": "Gayetri Online Service",
-        "phone": "086971 59115",
+        "phone": "86971 59115",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4212,6 +4015,18 @@ window.providers = [
         "top_rated": "",
         "address": "Arihant nagar, Plot no 65, dimond society, Mahesh Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJea3nTNDVUDkRYdHzVvx8X0k"
+      },
+      {
+        "name": "Madhav Enterprise",
+        "phone": "9913522085",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
       }
     ]
   },
@@ -4223,7 +4038,7 @@ window.providers = [
     "providers": [
       {
         "name": "Perfect Seat Cover",
-        "phone": "096873 07893",
+        "phone": "96873 07893",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4242,80 +4057,8 @@ window.providers = [
     "gu_name": "ડેકોરેટર",
     "providers": [
       {
-        "name": "Asian Paints Beautiful Homes Painting Service",
-        "phone": "08071 683 559",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Vihar Traders, Shop No 11, Maitri Complex, Baroi Rd, near Bus Stand, Ganghara, Bramhapuri, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJmw0Wy9DVUDkRIGPu-_X8aJE"
-      },
-      {
-        "name": "Excellent Media Works",
-        "phone": "077381 94394",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1st Floor, Laxmi Arcade, Baroi Rd, above Jumbo Mobile, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ2Y2Dgw7VUDkRrrRUzX4ad1Q"
-      },
-      {
-        "name": "Furniture Wala",
-        "phone": "091063 20723",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 2, Baroi Rd, opp. SBI Bank, near Swami Narayan Temple, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ_6x_ZH7VUDkRznx9FHuKhAQ"
-      },
-      {
-        "name": "Harihar Hardware & Plywood",
-        "phone": "099254 27138",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shuyans plaza, Baroi Rd, near Axis Bank Branch, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJY5L9DvDUUDkRYqHSUX0EuS4"
-      },
-      {
-        "name": "Kotak Decorators",
-        "phone": "098252 86723",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Jain Dharmshala Rd, Rameshwar Colony, Mandvi, Gujarat 370465, India",
-        "place_id": "ChIJgcRGFUI1UTkRRIm2VJRD4gE"
-      },
-      {
-        "name": "Nerolac Dealer - Hutaib Traders",
-        "phone": "098799 29251",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 17, Om Orbit Shopping Mall, Adani Port Road, opp. Hotel 4 Way, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJsfl-sDXVUDkRMcLdjdmIq40"
-      },
-      {
         "name": "Parshv Event Decor",
-        "phone": "099702 47640",
+        "phone": "99702 47640",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4324,54 +4067,6 @@ window.providers = [
         "top_rated": "",
         "address": "Main bazar, Mandvi Chowk, near jain Derasar, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ964fnt_VUDkROqmVfSL-0vE"
-      },
-      {
-        "name": "Pitroda Furniture - Best Furniture Showroom , Best Home Decor , Best Furniture Shop & Store Mundra",
-        "phone": "094271 33147",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No. 18, Pitroda Arcade, Harsha Nagar, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJSR6L6_HUUDkRh_8DdgD-pGQ"
-      },
-      {
-        "name": "Rk Events (Mundra)",
-        "phone": "099139 05196",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "matru chaya, 100a, Baroii road, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJpRTPIATTUDkR26gBy6zLJEI"
-      },
-      {
-        "name": "Sai Krupa Home Appliances",
-        "phone": "074057 30289",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.4, kashish annexe, Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFz7bIPLUUDkRVaUcLOsn3RM"
-      },
-      {
-        "name": "Shanghar Gifts",
-        "phone": "075679 80504",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 6, Chandramouli Complex, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJASodnWzVUDkRDhuH6E-a-fA"
       }
     ]
   },
@@ -4382,44 +4077,8 @@ window.providers = [
     "gu_name": "દંત ચિકિત્સક",
     "providers": [
       {
-        "name": "Advik Dental Care & Implant Center",
-        "phone": "084604 60844",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 5, Prashant Chambers, Baroi Rd, opp. Mahaveer Mart, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJw7fmEwDVUDkRhkTUoFTXUeI"
-      },
-      {
-        "name": "Agariya Dental Clinic",
-        "phone": "078741 63092",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3RnuBPDUUDkR6LT7ehW-oB0"
-      },
-      {
-        "name": "Agariya Pharmacy & Wellness",
-        "phone": "099242 67484",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1, prasant chember, 2, Baroi Rd, near agariya dental clinic, opp. mahavir super market, Suraj Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJeVdrlu7VUDkRvvrj0g-EsgM"
-      },
-      {
         "name": "Amee Dental Clinic",
-        "phone": "096624 77346",
+        "phone": "96624 77346",
         "area": "Mundra",
         "tags": [
           "General",
@@ -4435,8 +4094,32 @@ window.providers = [
         "place_id": "ChIJq-5NB_DUUDkRVJbytcDq_rI"
       },
       {
+        "name": "Advik Dental Care & Implant Center",
+        "phone": "84604 60844",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 5, Prashant Chambers, Baroi Rd, opp. Mahaveer Mart, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJw7fmEwDVUDkRhkTUoFTXUeI"
+      },
+      {
+        "name": "Agariya Dental Clinic",
+        "phone": "78741 63092",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ3RnuBPDUUDkR6LT7ehW-oB0"
+      },
+      {
         "name": "Dental Clinic Sarv Sewa Sangh",
-        "phone": "097249 18011",
+        "phone": "97249 18011",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4448,7 +4131,7 @@ window.providers = [
       },
       {
         "name": "Mehta Dental Care Dr Aagam Mehta",
-        "phone": "070167 60759",
+        "phone": "70167 60759",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4460,7 +4143,7 @@ window.providers = [
       },
       {
         "name": "Ramani Dental Clinic",
-        "phone": "070737 25476",
+        "phone": "70737 25476",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4471,20 +4154,8 @@ window.providers = [
         "place_id": "ChIJLQE8e0jVUDkRkNeILI4snas"
       },
       {
-        "name": "Sanjivani Dental Clinic",
-        "phone": "094277 42791",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Poonam Arcade, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJESjRJcvVUDkR5-NaM0raPqM"
-      },
-      {
         "name": "Sarvajanik Dental Clinic (Sdc)",
-        "phone": "097229 92392",
+        "phone": "97229 92392",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4504,7 +4175,7 @@ window.providers = [
     "providers": [
       {
         "name": "Elevatehive",
-        "phone": "096873 86100",
+        "phone": "96873 86100",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4516,7 +4187,7 @@ window.providers = [
       },
       {
         "name": "Imagineadda - Marketing Partners",
-        "phone": "096017 07759",
+        "phone": "96017 07759",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4525,6 +4196,18 @@ window.providers = [
         "top_rated": "",
         "address": "office 104, City Point Complex, Gundala Rd, opp. Omiya Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJC-BODKzVUDkRARzq80y7leU"
+      },
+      {
+        "name": "Tnc Creatives",
+        "phone": "8141142693",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Office no 6, ShivDarshan Complex, Near Shiv Township, Mundra",
+        "place_id": ""
       }
     ]
   },
@@ -4548,7 +4231,7 @@ window.providers = [
       },
       {
         "name": "Agariya Medicine & Eye Hospital",
-        "phone": "098799 98608",
+        "phone": "98799 98608",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4560,7 +4243,7 @@ window.providers = [
       },
       {
         "name": "Dhrub Hospital",
-        "phone": "099786 75108",
+        "phone": "99786 75108",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4572,7 +4255,7 @@ window.providers = [
       },
       {
         "name": "Dr Krieya Chaadva - Nem Namra the Complete Care",
-        "phone": "091751 09766",
+        "phone": "91751 09766",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4584,7 +4267,7 @@ window.providers = [
       },
       {
         "name": "Dr. Dhua's Hospital",
-        "phone": "098251 71144",
+        "phone": "98251 71144",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4596,7 +4279,7 @@ window.providers = [
       },
       {
         "name": "Dr. Omkarsinh Chudasama",
-        "phone": "093161 29882",
+        "phone": "93161 29882",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4608,7 +4291,7 @@ window.providers = [
       },
       {
         "name": "Geeta Hospital Mundra",
-        "phone": "078743 81551",
+        "phone": "78743 81551",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4620,7 +4303,7 @@ window.providers = [
       },
       {
         "name": "Mundra Institute of Medical Science(mims)",
-        "phone": "084014 00500",
+        "phone": "84014 00500",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4632,7 +4315,7 @@ window.providers = [
       },
       {
         "name": "Sanjivani Clinic & Day Care Center",
-        "phone": "099792 02414",
+        "phone": "99792 02414",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4644,7 +4327,7 @@ window.providers = [
       },
       {
         "name": "Shreeji Hospital- Best Hospital",
-        "phone": "094279 16191",
+        "phone": "94279 16191",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4656,7 +4339,7 @@ window.providers = [
       },
       {
         "name": "Sparsh Clinic - Best Clinic",
-        "phone": "078619 30862",
+        "phone": "78619 30862",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4672,11 +4355,11 @@ window.providers = [
     "id": "ev-electric-vehicle",
     "name": "EV ( Electric Vehicle )",
     "icon": "🔌",
-    "gu_name": "EV ( Electric Vehicle )",
+    "gu_name": "ઇલેક્ટ્રિક વાહન (EV)",
     "providers": [
       {
         "name": "Electric One - Mundra",
-        "phone": "090999 37583",
+        "phone": "90999 37583",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4688,7 +4371,7 @@ window.providers = [
       },
       {
         "name": "Hem Enterprise EV Bike Showroom",
-        "phone": "098795 73177",
+        "phone": "98795 73177",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4700,7 +4383,7 @@ window.providers = [
       },
       {
         "name": "Tvs - Yuva Auto",
-        "phone": "078240 06309",
+        "phone": "78240 06309",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4712,7 +4395,7 @@ window.providers = [
       },
       {
         "name": "Verdemobility Charging Station",
-        "phone": "02692 232 501",
+        "phone": "2692 232 501",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4732,7 +4415,7 @@ window.providers = [
     "providers": [
       {
         "name": "Creative Electricals || Industrial Switchgear and Cables | Lighting Showroom | ⁠Electrical Shop",
-        "phone": "097129 03342",
+        "phone": "97129 03342",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4744,7 +4427,7 @@ window.providers = [
       },
       {
         "name": "Gurudev Auto Electric Workshop",
-        "phone": "081283 00172",
+        "phone": "81283 00172",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4756,7 +4439,7 @@ window.providers = [
       },
       {
         "name": "Heaven Electric",
-        "phone": "097144 83291",
+        "phone": "97144 83291",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4768,7 +4451,7 @@ window.providers = [
       },
       {
         "name": "House of Sujata Authorised Dealer - Khodiyar Electro Zone Llp-mundra(kutch)",
-        "phone": "087877 88388",
+        "phone": "87877 88388",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4780,7 +4463,7 @@ window.providers = [
       },
       {
         "name": "Mali Electronics",
-        "phone": "097121 73788",
+        "phone": "97121 73788",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4792,7 +4475,7 @@ window.providers = [
       },
       {
         "name": "Mb Electrical",
-        "phone": "082002 46946",
+        "phone": "82002 46946",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4804,7 +4487,7 @@ window.providers = [
       },
       {
         "name": "Navjyot Electric & Solar",
-        "phone": "092282 33400",
+        "phone": "92282 33400",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4816,7 +4499,7 @@ window.providers = [
       },
       {
         "name": "Navjyot Electric & Solar",
-        "phone": "092282 33400",
+        "phone": "92282 33400",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4828,7 +4511,7 @@ window.providers = [
       },
       {
         "name": "Parth Refrigeration",
-        "phone": "098798 43016",
+        "phone": "98798 43016",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4840,7 +4523,7 @@ window.providers = [
       },
       {
         "name": "Sama Electric",
-        "phone": "099783 19534",
+        "phone": "99783 19534",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4852,7 +4535,7 @@ window.providers = [
       },
       {
         "name": "Shree Ambica Electronics - Best Electronic Shop , Electronic Appliances, Electronic Product Shop",
-        "phone": "099252 66500",
+        "phone": "99252 66500",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4864,7 +4547,7 @@ window.providers = [
       },
       {
         "name": "Shree Hari Electrics",
-        "phone": "088661 58365",
+        "phone": "88661 58365",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4876,7 +4559,7 @@ window.providers = [
       },
       {
         "name": "Shree Vishwakarma Electric",
-        "phone": "082385 63987",
+        "phone": "82385 63987",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4903,7 +4586,7 @@ window.providers = [
       },
       {
         "name": "Sumit Electrician Wireman",
-        "phone": "079775 33708",
+        "phone": "79775 33708",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4915,7 +4598,7 @@ window.providers = [
       },
       {
         "name": "Urban Electrical",
-        "phone": "099794 25852",
+        "phone": "99794 25852",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4924,6 +4607,18 @@ window.providers = [
         "top_rated": "",
         "address": "Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ1xC4jR3VUDkRoGbskNya-QY"
+      },
+      {
+        "name": "Hamdan Enterprises",
+        "phone": "9586750122",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO 3 KING EMPAIR. NEAR DAKBANGLOW NAYRA PETROL POUMP",
+        "place_id": ""
       }
     ]
   },
@@ -4963,7 +4658,7 @@ window.providers = [
       },
       {
         "name": "Chandan Associates",
-        "phone": "098799 11311",
+        "phone": "98799 11311",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4975,7 +4670,7 @@ window.providers = [
       },
       {
         "name": "Hamdan Enterprise",
-        "phone": "095867 50122",
+        "phone": "95867 50122",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -4986,20 +4681,8 @@ window.providers = [
         "place_id": "ChIJaUAnSU_VUDkRNFTFxsgfZKY"
       },
       {
-        "name": "Jay Bhavani Auto Electricals",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPP2+R27, Nanakpaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJfwlCWwDVUDkRg525tVDkgG8"
-      },
-      {
         "name": "Mahadev Hardware",
-        "phone": "070168 18841",
+        "phone": "70168 18841",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5038,20 +4721,8 @@ window.providers = [
         "place_id": ""
       },
       {
-        "name": "Patel Electrical Mundra",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "nearby arti hospital, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ0TyLWfLVUDkRm0_kr2HZ924"
-      },
-      {
         "name": "Shree Chamunda Electric",
-        "phone": "092659 95292",
+        "phone": "92659 95292",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5063,7 +4734,7 @@ window.providers = [
       },
       {
         "name": "Shree Siddhi Vinyak Auto Electric",
-        "phone": "099791 06463",
+        "phone": "8141562892",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5083,7 +4754,7 @@ window.providers = [
     "providers": [
       {
         "name": "E Cube",
-        "phone": "098252 17531",
+        "phone": "98252 17531",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5095,7 +4766,7 @@ window.providers = [
       },
       {
         "name": "Equal Radio",
-        "phone": "099985 75531",
+        "phone": "99985 75531",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5106,20 +4777,8 @@ window.providers = [
         "place_id": "ChIJ68re1o3VUDkR58wVDWkwpMg"
       },
       {
-        "name": "Rajal Cell Point",
-        "phone": "096387 92662",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJievJckvVUDkR4Nj_LcCXFGs"
-      },
-      {
         "name": "Rajdeep Enterprise",
-        "phone": "082642 76734",
+        "phone": "82642 76734",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5131,7 +4790,7 @@ window.providers = [
       },
       {
         "name": "Sahara Electric",
-        "phone": "099988 07438",
+        "phone": "99988 07438",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5143,7 +4802,7 @@ window.providers = [
       },
       {
         "name": "Sky Electronics Mundra",
-        "phone": "095580 24143",
+        "phone": "95580 24143",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5156,6 +4815,26 @@ window.providers = [
     ]
   },
   {
+    "id": "event-planners",
+    "name": "Event Planners",
+    "icon": "🎉",
+    "gu_name": "ઇવેન્ટ પ્લાનર",
+    "providers": [
+      {
+        "name": "Rk Events (Mundra)",
+        "phone": "99139 05196",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "matru chaya, 100a, Baroii road, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJpRTPIATTUDkR26gBy6zLJEI"
+      }
+    ]
+  },
+  {
     "id": "fashion-designer",
     "name": "Fashion Designer",
     "icon": "👗",
@@ -5163,7 +4842,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ambarai Clothings",
-        "phone": "070698 75130",
+        "phone": "70698 75130",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5175,7 +4854,7 @@ window.providers = [
       },
       {
         "name": "Best Silai Centre",
-        "phone": "091068 27344",
+        "phone": "91068 27344",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5187,7 +4866,7 @@ window.providers = [
       },
       {
         "name": "Chandni Handicrafts",
-        "phone": "098242 16470",
+        "phone": "98242 16470",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5199,7 +4878,7 @@ window.providers = [
       },
       {
         "name": "Darshana Saree Palace",
-        "phone": "079908 68471",
+        "phone": "79908 68471",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5211,7 +4890,7 @@ window.providers = [
       },
       {
         "name": "Fashion Point Ladies Wear",
-        "phone": "082388 70839",
+        "phone": "82388 70839",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5223,7 +4902,7 @@ window.providers = [
       },
       {
         "name": "Jk Brothers",
-        "phone": "090990 11074",
+        "phone": "90990 11074",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5235,7 +4914,7 @@ window.providers = [
       },
       {
         "name": "New Akshat Fashion",
-        "phone": "093276 20020",
+        "phone": "93276 20020",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5246,8 +4925,26 @@ window.providers = [
         "place_id": "ChIJkzm9TwsrUTkRNdEeCBWus7o"
       },
       {
+        "name": "Prisha Fashion Hub",
+        "phone": "9898869624",
+        "area": "Mundra",
+        "tags": [
+          "LADIES CLOTHES",
+          "WESTERN WEAR",
+          "KURTI",
+          "CROP TOP",
+          "FASHION ACCESSORIES"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "PLOT NO 45, VASANT HARITAGE BAROI ROAD",
+        "place_id": ""
+      },
+      {
         "name": "Radhika Gold Palace",
-        "phone": "098254 21787",
+        "phone": "98254 21787",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5259,7 +4956,7 @@ window.providers = [
       },
       {
         "name": "Shah Bhavanji Devji",
-        "phone": "094274 42277",
+        "phone": "94274 42277",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5271,7 +4968,7 @@ window.providers = [
       },
       {
         "name": "Shri Heena Jewellers",
-        "phone": "070168 72770",
+        "phone": "70168 72770",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5283,7 +4980,7 @@ window.providers = [
       },
       {
         "name": "Shubh Fashion and Boutique",
-        "phone": "097253 75929",
+        "phone": "97253 75929",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5295,7 +4992,7 @@ window.providers = [
       },
       {
         "name": "Silayi the Sewing Studio",
-        "phone": "073836 11487",
+        "phone": "73836 11487",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5307,7 +5004,7 @@ window.providers = [
       },
       {
         "name": "Soneri Tailor Shop",
-        "phone": "078748 61890",
+        "phone": "78748 61890",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5319,7 +5016,7 @@ window.providers = [
       },
       {
         "name": "Vastrkala Ladies Wear",
-        "phone": "090167 45938",
+        "phone": "90167 45938",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5339,7 +5036,7 @@ window.providers = [
     "providers": [
       {
         "name": "Angel One Ltd. - Alok Securities",
-        "phone": "080 4101 7225",
+        "phone": "80 4101 7225",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5351,7 +5048,7 @@ window.providers = [
       },
       {
         "name": "As Financial Services",
-        "phone": "084695 25602",
+        "phone": "84695 25602",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5363,7 +5060,7 @@ window.providers = [
       },
       {
         "name": "Cholamandalam Investment and Finance Company Limited",
-        "phone": "080 4446 5486",
+        "phone": "80 4446 5486",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5374,20 +5071,8 @@ window.providers = [
         "place_id": "ChIJNVKCzFy5UDkRzFm5kTZXxTc"
       },
       {
-        "name": "Dhanvarsha Gold Loan - Mundra, Gujarat",
-        "phone": "1800 210 2100",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Office No.6, 1st floor, Nemnath Complex, C-wing, New, nr. Icici Bank, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJPY90UzPFVjkRnqkJRegjbws"
-      },
-      {
         "name": "Fedbank Financial Services Ltd",
-        "phone": "080 6961 6880",
+        "phone": "80 6961 6880",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5399,7 +5084,7 @@ window.providers = [
       },
       {
         "name": "Mahindra Finance - Mundra Branch",
-        "phone": "080 6968 0151",
+        "phone": "80 6968 0151",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5410,20 +5095,8 @@ window.providers = [
         "place_id": "ChIJgdj1CBLVUDkRP5GqcQmG1I4"
       },
       {
-        "name": "Mas Financial Services Limited",
-        "phone": "1800 202 5555",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1st Floor, Adarsh Tower, No. 09, Gundala Rd, Umiya Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJ8xuQzs_VUDkRAK0XhFA9gQo"
-      },
-      {
         "name": "Mirae Asset Sharekhan",
-        "phone": "080 6995 8816",
+        "phone": "80 6995 8816",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5435,7 +5108,7 @@ window.providers = [
       },
       {
         "name": "Shiv Shakti Finance",
-        "phone": "099259 77594",
+        "phone": "99259 77594",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5447,7 +5120,7 @@ window.providers = [
       },
       {
         "name": "Vaidehi Investment, Insurence and Loan Services",
-        "phone": "099798 47946",
+        "phone": "99798 47946",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5467,7 +5140,7 @@ window.providers = [
     "providers": [
       {
         "name": "Divyansh Enterprise",
-        "phone": "097141 59261",
+        "phone": "97141 59261",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5480,130 +5153,26 @@ window.providers = [
     ]
   },
   {
-    "id": "gps-solutions-",
-    "name": "GPS Solutions",
-    "icon": "📍",
-    "gu_name": "GPS Solutions",
-    "providers": [
-      {
-        "name": "Ashutosh Enterprise",
-        "phone": "087338 98989",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 09-10, Prashant Chamber, Baroi Rd, opp. mahavir Super market, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ91MpOevVUDkRPqvPETdIPKQ"
-      },
-      {
-        "name": "Gurukrupa Enterprise",
-        "phone": "093275 22097",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 5 Sundaram Park Old Baroi, Panchayat Road, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJlzzkPqXVUDkR2isk4izSgik"
-      },
-      {
-        "name": "IT Care",
-        "phone": "098983 44374",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, opp. old Petrol Pump, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJex5wKfvUUDkRRbu_feq6iCw"
-      },
-      {
-        "name": "Matrix Infotech - Best Computer Shop, CCTV Camera Shop, Computer Hardware",
-        "phone": "096876 04607",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 6, IIFL Finance Bank, Nemnath Complex, C wing, New, beside N/r, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJgXziO_DUUDkRswKOM-GIBvU"
-      },
-      {
-        "name": "Nice Infotech - Best Computer Shop, CCTV Camera Shop, Computer Hardware",
-        "phone": "098791 59191",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.14, Nemnath Complex, New, above ICIC Bank, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ6xltd_vUUDkReeUPD7EXCMU"
-      },
-      {
-        "name": "Rajal Retail Pvt Ltd",
-        "phone": "097732 13434",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3Yr_SxfVUDkRdw37aHm0us8"
-      },
-      {
-        "name": "Rajal Retail Pvt Ltd - Best 5G Mobile Store, Latest Electronics Store, Mobile Phone Showroom",
-        "phone": "083200 23223",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 17, Shakti Nagar Shakti Shopping Center, 18/19, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJO38HWATVUDkRyq0NwyBLkBE"
-      },
-      {
-        "name": "Rajal Retail Pvt Ltd - New Mundra",
-        "phone": "090690 16616",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.5/6, Nemnath Complex, nr. Central Bank New, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJewq7geDVUDkRoBOIut2mX90"
-      },
-      {
-        "name": "Rajdeep Enterprise",
-        "phone": "082642 76734",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 01, Baroi Rd, near vi mini store, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ5Tdhy-TVUDkRoA7B2ZC00H8"
-      }
-    ]
-  },
-  {
     "id": "garage-cars",
     "name": "Garage - Cars",
     "icon": "🔧",
-    "gu_name": "Garage - Cars",
+    "gu_name": "ગેરેજ - કાર",
     "providers": [
       {
+        "name": "Shree Ganesh Car Decora",
+        "phone": "99095 44041",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra - Bhuj Rd, behind Cargo Honda Showroom, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJqepOHwDVUDkRtvrcweQ5o18"
+      },
+      {
         "name": "ફેમસ Auto Garage & Service Station.",
-        "phone": "090337 93839",
+        "phone": "90337 93839",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5615,7 +5184,7 @@ window.providers = [
       },
       {
         "name": "Aai Shakti Motor Garage",
-        "phone": "095745 11571",
+        "phone": "95745 11571",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5626,8 +5195,20 @@ window.providers = [
         "place_id": "ChIJs7w5d8DVUDkRn3eTEVulZUo"
       },
       {
+        "name": "Aarti Auto Garage",
+        "phone": "90337 72342",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 4, Shree Sonal Krupa Complex, nr. indusind Bank, opp. Shubham Petroleum, Shakti Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJwbNkOybVUDkRcbXDxn2h-Yc"
+      },
+      {
         "name": "Ambika Auto Electric",
-        "phone": "090673 78782",
+        "phone": "90673 78782",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5638,20 +5219,20 @@ window.providers = [
         "place_id": "ChIJQ0OJNMbVUDkRu5reMjDQvls"
       },
       {
-        "name": "Aum Car Garage",
-        "phone": "",
+        "name": "Aryan Auto Consultant",
+        "phone": "98250 95190",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "RPRM+W84, Mahavir Nagar, Mahesh Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJP_vWUwDVUDkRaGG38FgZ2vo"
+        "address": "Shop No 1, Maruti Darshan Complex, near BOI ATM, Umiya Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJFfXzchPVUDkRGy2962cSuAo"
       },
       {
         "name": "Banas Motor & Sarvise Station",
-        "phone": "082004 23515",
+        "phone": "82004 23515",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5663,7 +5244,7 @@ window.providers = [
       },
       {
         "name": "Castrol Auto Service - Shreenathji Motors",
-        "phone": "094267 89101",
+        "phone": "94267 89101",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5674,8 +5255,20 @@ window.providers = [
         "place_id": "ChIJW1s05X3VUDkRAQ06aSKFxZM"
       },
       {
+        "name": "Exide Battery Store Jay Mogal Enterprise",
+        "phone": "96871 96877",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Ashok vatika complex, new, Adani port road, near rashapir circle, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJTT2OmhXVUDkRrnGOuxRj5ZU"
+      },
+      {
         "name": "Gatral Auto Garage",
-        "phone": "098796 00354",
+        "phone": "98796 00354",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5687,7 +5280,7 @@ window.providers = [
       },
       {
         "name": "Hafiz Auto Garage",
-        "phone": "099259 55662",
+        "phone": "99259 55662",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5699,7 +5292,7 @@ window.providers = [
       },
       {
         "name": "Hind Motor Garage",
-        "phone": "079831 48934",
+        "phone": "79831 48934",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5711,7 +5304,7 @@ window.providers = [
       },
       {
         "name": "Hitesh Auto Garage",
-        "phone": "099242 58009",
+        "phone": "99242 58009",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5723,7 +5316,7 @@ window.providers = [
       },
       {
         "name": "Jay Ambey Auto Garage",
-        "phone": "070507 69908",
+        "phone": "70507 69908",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5735,7 +5328,7 @@ window.providers = [
       },
       {
         "name": "Jinal Motors Car Workshop",
-        "phone": "098792 34748",
+        "phone": "98792 34748",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5746,8 +5339,20 @@ window.providers = [
         "place_id": "ChIJwZAnQgDVUDkRR5vkPXOVSt0"
       },
       {
+        "name": "King Auto Garage",
+        "phone": "95867 52071",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 15, Ashtvinayak Complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJle3UgcHVUDkR3IDRxIHwYj4"
+      },
+      {
         "name": "Lucky Auto Garage",
-        "phone": "077779 78792",
+        "phone": "77779 78792",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5758,20 +5363,8 @@ window.providers = [
         "place_id": "ChIJoYLn6AvVUDkRhtLXGY56Yfs"
       },
       {
-        "name": "Maahi Auto Garege",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no, 7, rajpalace panchayat road, opp. rajvadi mall, Baroi, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJkfsGFQDVUDkRc2vcsXXRbO8"
-      },
-      {
         "name": "Marad Maher Auto Garage",
-        "phone": "089802 45769",
+        "phone": "89802 45769",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5782,8 +5375,20 @@ window.providers = [
         "place_id": "ChIJ15a2BYTVUDkRVylhvy7i_wY"
       },
       {
+        "name": "Matiya Auto Garage",
+        "phone": "98794 35236",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near Gram Panchayat B Ed College, Mundra, Sadau, Road, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJcTZGM6TVUDkRD9V82zOhZ80"
+      },
+      {
         "name": "Momai Motors (Cng Fitting and Ripening)",
-        "phone": "097732 12482",
+        "phone": "97732 12482",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5795,7 +5400,7 @@ window.providers = [
       },
       {
         "name": "Neha Auto Garage",
-        "phone": "099041 50697",
+        "phone": "99041 50697",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5807,7 +5412,7 @@ window.providers = [
       },
       {
         "name": "New Ultimate Car Care",
-        "phone": "096490 79140",
+        "phone": "96490 79140",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5818,8 +5423,20 @@ window.providers = [
         "place_id": "ChIJDWbW8w_VUDkRLdrBOYjP2vA"
       },
       {
+        "name": "Raj Auto Center (Hero Showroom)",
+        "phone": "02838 222 446",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Ashapura Nagar, Old Port Road, Vardhaman Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJo5ZtXOTUUDkRRapdwxLDLAY"
+      },
+      {
         "name": "Razaa Motor Garage",
-        "phone": "095374 28211",
+        "phone": "95374 28211",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5830,8 +5447,20 @@ window.providers = [
         "place_id": "ChIJUQxbKsPVUDkRJiJ4rymzY7I"
       },
       {
+        "name": "S K Auto Parts",
+        "phone": "90673 36992",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "S K Auto Garage, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJSUddfO3VUDkR-keENuMhUIg"
+      },
+      {
         "name": "Sanjari Motors",
-        "phone": "097120 39838",
+        "phone": "97120 39838",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5843,7 +5472,7 @@ window.providers = [
       },
       {
         "name": "Shraddha Motor Garage | Car Reparing | Car Servicing",
-        "phone": "099259 77244",
+        "phone": "99259 77244",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5855,7 +5484,7 @@ window.providers = [
       },
       {
         "name": "Shrddha Outo Geraj",
-        "phone": "099782 50050",
+        "phone": "99782 50050",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5889,7 +5518,7 @@ window.providers = [
       },
       {
         "name": "Shreenathji Motors",
-        "phone": "091042 48048",
+        "phone": "91042 48048",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5901,7 +5530,7 @@ window.providers = [
       },
       {
         "name": "Smac Car Care",
-        "phone": "099783 30669",
+        "phone": "99783 30669",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5913,7 +5542,7 @@ window.providers = [
       },
       {
         "name": "Suhana Engineering Works",
-        "phone": "099049 90460",
+        "phone": "99049 90460",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5924,8 +5553,22 @@ window.providers = [
         "place_id": "ChIJI2pTGS7VUDkRBoOrl4_UL8U"
       },
       {
+        "name": "Vachcharaj Motors & Car Washing",
+        "phone": "6352853052",
+        "area": "Mundra",
+        "tags": [
+          "All type of 4wheller car mechanical work and car washing center"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
+      },
+      {
         "name": "Vasila Motor Garage",
-        "phone": "099787 37861",
+        "phone": "99787 37861",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -5934,114 +5577,6 @@ window.providers = [
         "top_rated": "",
         "address": "Opp Bajaj Showroom Near Royal Auto Mobile Nana Kapaya, Mundra, Gujarat 370415, India",
         "place_id": "ChIJBTJKJNTVUDkRIRXV62g44zE"
-      },
-      {
-        "name": "Shree Ganesh Car Decora",
-        "phone": "099095 44041",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra - Bhuj Rd, behind Cargo Honda Showroom, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJqepOHwDVUDkRtvrcweQ5o18"
-      },
-      {
-        "name": "Aarti Auto Garage",
-        "phone": "090337 72342",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 4, Shree Sonal Krupa Complex, nr. indusind Bank, opp. Shubham Petroleum, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJwbNkOybVUDkRcbXDxn2h-Yc"
-      },
-      {
-        "name": "Aryan Auto Consultant",
-        "phone": "098250 95190",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 1, Maruti Darshan Complex, near BOI ATM, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFfXzchPVUDkRGy2962cSuAo"
-      },
-      {
-        "name": "Cargo Honda",
-        "phone": "1800 121 1959",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "138/2, GJ SH 48, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJZY8wZ6jVUDkRFbxU2XaPRmg"
-      },
-      {
-        "name": "Exide Battery Store Jay Mogal Enterprise",
-        "phone": "096871 96877",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ashok vatika complex, new, Adani port road, near rashapir circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJTT2OmhXVUDkRrnGOuxRj5ZU"
-      },
-      {
-        "name": "King Auto Garage",
-        "phone": "095867 52071",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 15, Ashtvinayak Complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJle3UgcHVUDkR3IDRxIHwYj4"
-      },
-      {
-        "name": "Matiya Auto Garage",
-        "phone": "098794 35236",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near Gram Panchayat B Ed College, Mundra, Sadau, Road, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJcTZGM6TVUDkRD9V82zOhZ80"
-      },
-      {
-        "name": "Raj Auto Center (Hero Showroom)",
-        "phone": "02838 222 446",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ashapura Nagar, Old Port Road, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJo5ZtXOTUUDkRRapdwxLDLAY"
-      },
-      {
-        "name": "S K Auto Parts",
-        "phone": "090673 36992",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "S K Auto Garage, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJSUddfO3VUDkR-keENuMhUIg"
       }
     ]
   },
@@ -6053,7 +5588,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bombay Fashion",
-        "phone": "077788 88879",
+        "phone": "77788 88879",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6064,8 +5599,20 @@ window.providers = [
         "place_id": "ChIJv9_ckVTVUDkR_GFklzjk4SA"
       },
       {
+        "name": "Shanghar Gifts",
+        "phone": "75679 80504",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 6, Chandramouli Complex, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJASodnWzVUDkRDhuH6E-a-fA"
+      },
+      {
         "name": "Dhyanee Stationery and Gifts",
-        "phone": "094293 42269",
+        "phone": "94293 42269",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6077,7 +5624,7 @@ window.providers = [
       },
       {
         "name": "Hari Om Stationary Store",
-        "phone": "094277 64084",
+        "phone": "94277 64084",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6088,32 +5635,8 @@ window.providers = [
         "place_id": "ChIJd9PGVMnVUDkRegfynMJIYZ0"
       },
       {
-        "name": "Kanha Club",
-        "phone": "084016 20316",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.01, Old Petrol Pump Ground, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8V35EOPVUDkRCEFmLZT7CZo"
-      },
-      {
-        "name": "Rajal Gift",
-        "phone": "090043 06423",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 3, Maruti Complex, near Old Geeta Hospital, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJg2qLOQDVUDkRlmHBRjKEmlc"
-      },
-      {
         "name": "Rinku Gifts and Stationery",
-        "phone": "079905 28791",
+        "phone": "79905 28791",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6124,20 +5647,8 @@ window.providers = [
         "place_id": "ChIJlzUk2P8rVzkRy3NTZspqY8w"
       },
       {
-        "name": "Shanghar Gifts",
-        "phone": "075679 80504",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 6, Chandramouli Complex, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJASodnWzVUDkRDhuH6E-a-fA"
-      },
-      {
         "name": "Vaibhav Collection",
-        "phone": "094286 80306",
+        "phone": "94286 80306",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6166,20 +5677,8 @@ window.providers = [
         "place_id": ""
       },
       {
-        "name": "Hari Om Gift Article",
-        "phone": "097278 70856",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJG1Wsv0DVUDkR_4UhHNiS4Ok"
-      },
-      {
         "name": "Jay Ambe Gift Gallery",
-        "phone": "091362 00947",
+        "phone": "91362 00947",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6190,20 +5689,8 @@ window.providers = [
         "place_id": "ChIJJ9-EzBrVUDkRPUJn0lcKBKs"
       },
       {
-        "name": "Kanaiya Collection",
-        "phone": "098989 80701",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.8, Shiv Shakti Empire, Adani public school, road, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJWz0a8fvVUDkRkN6ag927WoY"
-      },
-      {
         "name": "Mangalam (Household, Gifts,toys) Mundra",
-        "phone": "095373 57919",
+        "phone": "95373 57919",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6215,7 +5702,7 @@ window.providers = [
       },
       {
         "name": "Rinku Gifts and Stationery",
-        "phone": "079905 28791",
+        "phone": "79905 28791",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6224,18 +5711,28 @@ window.providers = [
         "top_rated": "",
         "address": "Shop No E Anjani Square Near Real Paprika Old Baroi, Gram Panchayat Road, Mahesh Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJjSThZA7VUDkRYAMdQ2u64G0"
-      },
+      }
+    ]
+  },
+  {
+    "id": "graphic-designers",
+    "name": "Graphic Designers",
+    "icon": "🎨",
+    "gu_name": "ગ્રાફિક ડિઝાઇનર",
+    "providers": [
       {
-        "name": "Shah Premji Ratanshi",
-        "phone": "094262 38668",
+        "name": "Excellent Media Works",
+        "phone": "77381 94394",
         "area": "Mundra",
-        "tags": [],
+        "tags": [
+          "Company Profile Designer"
+        ],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJeV15tvzUUDkRkUmMnvASE5g"
+        "address": "1st Floor, Laxmi Arcade, Baroi Rd, above Jumbo Mobile, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ2Y2Dgw7VUDkRrrRUzX4ad1Q"
       }
     ]
   },
@@ -6247,7 +5744,7 @@ window.providers = [
     "providers": [
       {
         "name": "Real Paprika",
-        "phone": "070163 66181",
+        "phone": "70163 66181",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6266,20 +5763,8 @@ window.providers = [
     "gu_name": "હેર સ્ટાઇલિસ્ટ",
     "providers": [
       {
-        "name": "Bombay Hair Art",
-        "phone": "074869 84195",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 2 1st Floor Maruti Plaza Near Shantivan Colony Nana Kapaya, Shantivan Colony, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJry8qwbnVUDkR1TMzLDBwWCU"
-      },
-      {
         "name": "Bunty Family Saloon Mundra",
-        "phone": "099043 34450",
+        "phone": "99043 34450",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6291,7 +5776,7 @@ window.providers = [
       },
       {
         "name": "Dg.salon",
-        "phone": "089802 88667",
+        "phone": "89802 88667",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6302,20 +5787,8 @@ window.providers = [
         "place_id": "ChIJcU1loWLVUDkRRxK31M8UnqM"
       },
       {
-        "name": "Red Love Salon",
-        "phone": "099989 98016",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no. 12, Hariom complex, near Adani Wilmar colony, opposite Rajwadi mall, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJQXH3MI7VUDkR9n7OjQ-VShw"
-      },
-      {
         "name": "Sister's Beauty Louge",
-        "phone": "079904 24358",
+        "phone": "79904 24358",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6326,32 +5799,8 @@ window.providers = [
         "place_id": "ChIJqz4Y6lzVUDkRRF4tsenkpRQ"
       },
       {
-        "name": "Tulip Salon Mundra Kutch",
-        "phone": "090540 71455",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "2, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJUQRnYADVUDkRVmAobxT-t_k"
-      },
-      {
-        "name": "Unique Look Hair Salon",
-        "phone": "099136 21635",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Unique Salon, Aaros complex, Dhrab, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBYP2HDPVUDkRACkEystawDw"
-      },
-      {
         "name": "Unique Makeup Studio & Academy Since 2003 (Ladies)",
-        "phone": "098790 17037",
+        "phone": "98790 17037",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6362,8 +5811,44 @@ window.providers = [
         "place_id": "ChIJ0ZpktuPTUDkRAtzwm0MeutY"
       },
       {
+        "name": "Bombay Hair Art",
+        "phone": "74869 84195",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 2 1st Floor Maruti Plaza Near Shantivan Colony Nana Kapaya, Shantivan Colony, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJry8qwbnVUDkR1TMzLDBwWCU"
+      },
+      {
+        "name": "Red Love Salon",
+        "phone": "99989 98016",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no. 12, Hariom complex, near Adani Wilmar colony, opposite Rajwadi mall, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJQXH3MI7VUDkR9n7OjQ-VShw"
+      },
+      {
+        "name": "Unique Look Hair Salon",
+        "phone": "99136 21635",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Unique Salon, Aaros complex, Dhrab, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJBYP2HDPVUDkRACkEystawDw"
+      },
+      {
         "name": "Meraki - the Unisex Salon",
-        "phone": "075730 78788",
+        "phone": "75730 78788",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6375,7 +5860,7 @@ window.providers = [
       },
       {
         "name": "Metro Family Saloon",
-        "phone": "098250 75981",
+        "phone": "98250 75981",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6387,7 +5872,7 @@ window.providers = [
       },
       {
         "name": "Mukaddar Beauty Salon & Makeover",
-        "phone": "081284 01126",
+        "phone": "81284 01126",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6399,7 +5884,7 @@ window.providers = [
       },
       {
         "name": "Nirmal Beauty Care",
-        "phone": "099243 12225",
+        "phone": "99243 12225",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6411,7 +5896,7 @@ window.providers = [
       },
       {
         "name": "Pretty Nails by Pooja",
-        "phone": "063592 47677",
+        "phone": "63592 47677",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6423,7 +5908,7 @@ window.providers = [
       },
       {
         "name": "Rose Salon",
-        "phone": "090672 05803",
+        "phone": "90672 05803",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6435,7 +5920,7 @@ window.providers = [
       },
       {
         "name": "Salon Lotus",
-        "phone": "087589 03777",
+        "phone": "87589 03777",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6447,7 +5932,7 @@ window.providers = [
       },
       {
         "name": "Step in Family Saloon",
-        "phone": "099090 70900",
+        "phone": "99090 70900",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6459,7 +5944,7 @@ window.providers = [
       },
       {
         "name": "The Divine Salon",
-        "phone": "097261 12756",
+        "phone": "97261 12756",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6475,11 +5960,11 @@ window.providers = [
     "id": "handicraft",
     "name": "Handicraft",
     "icon": "🪡",
-    "gu_name": "Handicraft",
+    "gu_name": "હસ્તકલા",
     "providers": [
       {
         "name": "Khatri Daud Adam",
-        "phone": "091062 15293",
+        "phone": "91062 15293",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6490,56 +5975,8 @@ window.providers = [
         "place_id": "ChIJl31LCnsrUTkRDTlU-6n746U"
       },
       {
-        "name": "Sahuri Handicrafts Producer Company Limited",
-        "phone": "097263 32432",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Marine Police Station, opp. Dariyalal Temple, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBaiKoTPVUDkRo7umrbuAqAY"
-      },
-      {
-        "name": "The Urban Gallery Kashish Mud Work",
-        "phone": "090237 92164",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sadguru smart colony, Bhujpur, Gujarat 370405, India",
-        "place_id": "ChIJK9Kezm4rUTkREEvyS_m4zy4"
-      },
-      {
-        "name": "?????????????????????? ?????????? ?????? (Abdulgafur Khatri)",
-        "phone": "099987 88855",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Nirona, Gujarat 370001, India",
-        "place_id": "ChIJP2P3zwIeUTkRxj1wAcD20K8"
-      },
-      {
-        "name": "Isharat Handicrafts",
-        "phone": "099139 31486",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 1, Hinglaj 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJW6vK-VPVUDkROwvwdbKfFLM"
-      },
-      {
         "name": "Kutch Kanak the Boutique",
-        "phone": "078784 66697",
+        "phone": "78784 66697",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6548,18 +5985,6 @@ window.providers = [
         "top_rated": "",
         "address": "NEAR MUNDRA CITY POST OFFICE, SHOP NO. 1, HOTEL HARI OM RESIDENCY, opp. Dada dadi Public Garden, Vardhaman Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJBcwv0ubUUDkRVaf2N0GiqOk"
-      },
-      {
-        "name": "Rainbow Textiles",
-        "phone": "094288 96230",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Chhatta Chowk, Mutton Market Road, near Shah Bukhari Dargah, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ9xcg3vzUUDkRKCKZmpUwrFQ"
       }
     ]
   },
@@ -6571,7 +5996,7 @@ window.providers = [
     "providers": [
       {
         "name": "Agrawal Enterprise - Hardware and Electrical Shop, Industrial Hardware, Hardware Tools Dealer, Electrical Shop",
-        "phone": "098251 59991",
+        "phone": "98251 59991",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6583,7 +6008,7 @@ window.providers = [
       },
       {
         "name": "Chopra Hardware Trading Company",
-        "phone": "088284 35253",
+        "phone": "88284 35253",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6595,7 +6020,7 @@ window.providers = [
       },
       {
         "name": "Harihar Hardware & Plywood",
-        "phone": "099254 27138",
+        "phone": "99254 27138",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6607,7 +6032,7 @@ window.providers = [
       },
       {
         "name": "J.p. Tools- Best Tool Shop | Hand Tools | Hardware Shop | Construction Tools | Mechanical Tools | Carpentry Tools",
-        "phone": "098792 70914",
+        "phone": "98792 70914",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6618,20 +6043,8 @@ window.providers = [
         "place_id": "ChIJK633pdLVUDkRDhAalKmyPWs"
       },
       {
-        "name": "Jay Khodiyar Building Materials",
-        "phone": "081417 19192",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 15, D complex, rashapir zero point road, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJIRqrngfVUDkRnqaHCHo6ZTI"
-      },
-      {
         "name": "Mahadev Hardware",
-        "phone": "070168 18841",
+        "phone": "70168 18841",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6643,7 +6056,7 @@ window.providers = [
       },
       {
         "name": "Mundra Traders",
-        "phone": "099090 08452",
+        "phone": "99090 08452",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6655,7 +6068,7 @@ window.providers = [
       },
       {
         "name": "Rajkot Machinery and Hardware Store",
-        "phone": "096877 05600",
+        "phone": "96877 05600",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6667,7 +6080,7 @@ window.providers = [
       },
       {
         "name": "Satyam Enterprise",
-        "phone": "092650 75017",
+        "phone": "92650 75017",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6676,6 +6089,18 @@ window.providers = [
         "top_rated": "",
         "address": "shop no1, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ_2JCR0fVUDkRrKlpVc6_aAk"
+      },
+      {
+        "name": "Jay Khodiyar Building Materials",
+        "phone": "81417 19192",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 15, D complex, rashapir zero point road, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJIRqrngfVUDkRnqaHCHo6ZTI"
       },
       {
         "name": "Arihant Trade World",
@@ -6695,7 +6120,7 @@ window.providers = [
       },
       {
         "name": "Project House- Best Tool Shop | Hand Tools | Hardware Shop | Construction Tools | Mechanical Tools | Carpentry Tools",
-        "phone": "099250 88117",
+        "phone": "99250 88117",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6704,18 +6129,6 @@ window.providers = [
         "top_rated": "",
         "address": "Shivam Park, Plot No. 21 & 54, Adani port Road, opp. Bharat petrol Pump, Mundra, Gujarat 370421, India",
         "place_id": "ChIJsxDKjA_VUDkRxm_ruOdB2iA"
-      },
-      {
-        "name": "Shyam Hardware",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPRJ+W88, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJA1eGb9DVUDkRh54Mh1z3r0Q"
       },
       {
         "name": "Smb Trading Corporation",
@@ -6747,7 +6160,7 @@ window.providers = [
     "providers": [
       {
         "name": "Parichay Homoeo Hall",
-        "phone": "094269 77191",
+        "phone": "94269 77191",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6759,7 +6172,7 @@ window.providers = [
       },
       {
         "name": "Ruchi Homeo Clinic",
-        "phone": "099094 76194",
+        "phone": "99094 76194",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6779,7 +6192,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bhoomi Hotel",
-        "phone": "099797 79869",
+        "phone": "99797 79869",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6791,7 +6204,7 @@ window.providers = [
       },
       {
         "name": "Harnish Guest House",
-        "phone": "097129 22819",
+        "phone": "97129 22819",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6803,7 +6216,7 @@ window.providers = [
       },
       {
         "name": "Hotel Avenue Suites",
-        "phone": "096622 02281",
+        "phone": "96622 02281",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6815,7 +6228,7 @@ window.providers = [
       },
       {
         "name": "Hotel Camel Managed by Clay",
-        "phone": "090816 05551",
+        "phone": "90816 05551",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6827,7 +6240,7 @@ window.providers = [
       },
       {
         "name": "Hotel Eshant",
-        "phone": "090998 09956",
+        "phone": "90998 09956",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6839,7 +6252,7 @@ window.providers = [
       },
       {
         "name": "Hotel Zarna",
-        "phone": "090994 82005",
+        "phone": "90994 82005",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6851,7 +6264,7 @@ window.providers = [
       },
       {
         "name": "Paying Guest Mundra",
-        "phone": "096241 34683",
+        "phone": "96241 34683",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6883,7 +6296,7 @@ window.providers = [
       },
       {
         "name": "Chitrakoot Residency",
-        "phone": "087587 78282",
+        "phone": "87587 78282",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6895,7 +6308,7 @@ window.providers = [
       },
       {
         "name": "Click Hotel Mundra",
-        "phone": "096623 13066",
+        "phone": "96623 13066",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6907,7 +6320,7 @@ window.providers = [
       },
       {
         "name": "Hotel Bansidhar Palace",
-        "phone": "098796 08751",
+        "phone": "98796 08751",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6934,7 +6347,7 @@ window.providers = [
       },
       {
         "name": "Hotel Center Point - Best Hotel, Restaurants, Veg Restaurant",
-        "phone": "087329 42677",
+        "phone": "87329 42677",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6946,7 +6359,7 @@ window.providers = [
       },
       {
         "name": "Hotel Mport",
-        "phone": "074330 11000",
+        "phone": "74330 11000",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6970,7 +6383,7 @@ window.providers = [
       },
       {
         "name": "Hotel Samudra",
-        "phone": "099090 22324",
+        "phone": "99090 22324",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6982,7 +6395,7 @@ window.providers = [
       },
       {
         "name": "Hotel Sapphire Mundra",
-        "phone": "097129 21469",
+        "phone": "97129 21469",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -6994,7 +6407,7 @@ window.providers = [
       },
       {
         "name": "Hotel Shiva Club & Resort - Mundra",
-        "phone": "099134 36111",
+        "phone": "99134 36111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7018,7 +6431,7 @@ window.providers = [
       },
       {
         "name": "Hotel the Farm Inn",
-        "phone": "095125 54111",
+        "phone": "95125 54111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7030,7 +6443,7 @@ window.providers = [
       },
       {
         "name": "Jungle Wood Forest Homes",
-        "phone": "082009 25587",
+        "phone": "82009 25587",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7042,7 +6455,7 @@ window.providers = [
       },
       {
         "name": "Tgr Hotel",
-        "phone": "091044 14746",
+        "phone": "91044 14746",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7074,7 +6487,7 @@ window.providers = [
     "providers": [
       {
         "name": "Am Fish Supplies",
-        "phone": "097140 92290",
+        "phone": "97140 92290",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7085,44 +6498,8 @@ window.providers = [
         "place_id": "ChIJ5eaisH7VUDkR1NL04LA9xgc"
       },
       {
-        "name": "Ashapura Impex",
-        "phone": "099789 08926",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "LAXMI RESIDENCY, PLOT NO 33, VILLEAGE, opp. PBCL PETROLEUM, near SAMUDRA HOTEL, Nanakpaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJXWAszwpf_IYRWiX-XhJvJ0I"
-      },
-      {
-        "name": "Dp World Mict Cfs",
-        "phone": "022 4906 3333",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "QM5Q+2GR, Mundra, Gujarat 370405, India",
-        "place_id": "ChIJPYB1S4oqVzkRkoLRjnCcAzU"
-      },
-      {
-        "name": "Export Import Customs Clearance",
-        "phone": "02838 271 170",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RQV3+626, Mundra Port Rd, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJq6qqqprUUDkRQ8foyJhEMts"
-      },
-      {
         "name": "Fabric Custom Clearing Agent Mundra",
-        "phone": "098712 38424",
+        "phone": "98712 38424",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7134,7 +6511,7 @@ window.providers = [
       },
       {
         "name": "Mundra Exim",
-        "phone": "094084 45678",
+        "phone": "94084 45678",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7146,7 +6523,7 @@ window.providers = [
       },
       {
         "name": "Pure Chem Pvt",
-        "phone": "063842 56887",
+        "phone": "63842 56887",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7158,7 +6535,7 @@ window.providers = [
       },
       {
         "name": "Saarvin Custom Clearance",
-        "phone": "099208 43135",
+        "phone": "99208 43135",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7170,7 +6547,7 @@ window.providers = [
       },
       {
         "name": "Shree Ram Brothers Service",
-        "phone": "070613 05624",
+        "phone": "70613 05624",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7182,7 +6559,7 @@ window.providers = [
       },
       {
         "name": "Shree Umiya Exports",
-        "phone": "079843 18513",
+        "phone": "79843 18513",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7194,7 +6571,7 @@ window.providers = [
       },
       {
         "name": "Tatvika Overseas",
-        "phone": "096242 45456",
+        "phone": "96242 45456",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7206,7 +6583,7 @@ window.providers = [
       },
       {
         "name": "Yug Impex",
-        "phone": "090996 67113",
+        "phone": "90996 67113",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7252,7 +6629,7 @@ window.providers = [
       },
       {
         "name": "Shivaay Insurance",
-        "phone": "096874 41978",
+        "phone": "96874 41978",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7264,7 +6641,7 @@ window.providers = [
       },
       {
         "name": "Yug Insurance Service",
-        "phone": "063515 77966",
+        "phone": "63515 77966",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7284,7 +6661,7 @@ window.providers = [
     "providers": [
       {
         "name": "Nymra",
-        "phone": "077118 84488",
+        "phone": "77118 84488",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7305,7 +6682,7 @@ window.providers = [
       {
         "name": "Bhavya Radha Jewellers Llp",
         "phone": "9427762563",
-        "area": "Mundra",
+        "area": "Opp sarv seva sangh near mundra bus station",
         "tags": [
           "Jewellery showroom"
         ],
@@ -7318,7 +6695,7 @@ window.providers = [
       },
       {
         "name": "Jyot Saheli Sarv Shay Jhuth",
-        "phone": "097127 73099",
+        "phone": "97127 73099",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7330,7 +6707,7 @@ window.providers = [
       },
       {
         "name": "Khodiyar Watch & Co.",
-        "phone": "097129 67073",
+        "phone": "97129 67073",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7342,7 +6719,7 @@ window.providers = [
       },
       {
         "name": "Manhar Watch",
-        "phone": "098989 89365",
+        "phone": "98989 89365",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7354,7 +6731,7 @@ window.providers = [
       },
       {
         "name": "Manhar Watch Co.",
-        "phone": "098989 89365",
+        "phone": "98989 89365",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7366,7 +6743,7 @@ window.providers = [
       },
       {
         "name": "Marutinandan Imitation Jewellery and Cutleri",
-        "phone": "096624 78212",
+        "phone": "96624 78212",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7378,7 +6755,7 @@ window.providers = [
       },
       {
         "name": "Meera Jewellers",
-        "phone": "096877 00891",
+        "phone": "96877 00891",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7407,7 +6784,7 @@ window.providers = [
       },
       {
         "name": "Om Jewellers",
-        "phone": "099783 88557",
+        "phone": "99783 88557",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7419,7 +6796,7 @@ window.providers = [
       },
       {
         "name": "Parth Jewelers",
-        "phone": "094299 29778",
+        "phone": "94299 29778",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7431,7 +6808,7 @@ window.providers = [
       },
       {
         "name": "Radhika Jwellers",
-        "phone": "084691 83598",
+        "phone": "84691 83598",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7443,7 +6820,7 @@ window.providers = [
       },
       {
         "name": "Rudraksh Jewellers",
-        "phone": "083065 07227",
+        "phone": "83065 07227",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7455,7 +6832,7 @@ window.providers = [
       },
       {
         "name": "Shree Ratnkala Jewellers",
-        "phone": "098796 33092",
+        "phone": "98796 33092",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7467,7 +6844,7 @@ window.providers = [
       },
       {
         "name": "Zeel Jewellers",
-        "phone": "098256 62675",
+        "phone": "98256 62675",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7487,7 +6864,7 @@ window.providers = [
     "providers": [
       {
         "name": "Anish Kirana Store",
-        "phone": "095869 97386",
+        "phone": "95869 97386",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7499,7 +6876,7 @@ window.providers = [
       },
       {
         "name": "Ashapura Shopping Mall",
-        "phone": "085296 61879",
+        "phone": "85296 61879",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7510,20 +6887,8 @@ window.providers = [
         "place_id": "ChIJAf4Dhe_VUDkRd_pjsGKdqIk"
       },
       {
-        "name": "Chothani Provision Stores",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQC+MXJ, Mandvi Chowk, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJZVlQU-PUUDkRaYHp3DmurxA"
-      },
-      {
         "name": "Guddu Kirana Store",
-        "phone": "096014 95177",
+        "phone": "96014 95177",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7535,7 +6900,7 @@ window.providers = [
       },
       {
         "name": "J P Store",
-        "phone": "073590 37087",
+        "phone": "73590 37087",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7547,7 +6912,7 @@ window.providers = [
       },
       {
         "name": "Jay Jagannath Kirana Store",
-        "phone": "078549 12954",
+        "phone": "78549 12954",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7559,7 +6924,7 @@ window.providers = [
       },
       {
         "name": "Karan Kirana Store",
-        "phone": "099794 85125",
+        "phone": "99794 85125",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7571,7 +6936,7 @@ window.providers = [
       },
       {
         "name": "Om Kirana Store",
-        "phone": "073004 55612",
+        "phone": "73004 55612",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7597,7 +6962,7 @@ window.providers = [
       },
       {
         "name": "Ramdev Krupa General Store",
-        "phone": "073876 29020",
+        "phone": "73876 29020",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7609,7 +6974,7 @@ window.providers = [
       },
       {
         "name": "Ramdev Provision Store",
-        "phone": "099795 14598",
+        "phone": "99795 14598",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7621,7 +6986,7 @@ window.providers = [
       },
       {
         "name": "Rcl Kirana Store",
-        "phone": "095711 36026",
+        "phone": "95711 36026",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7632,20 +6997,8 @@ window.providers = [
         "place_id": "ChIJUbPZ63jVUDkRubdBhIsSGsU"
       },
       {
-        "name": "Reliance Smart Bazaar",
-        "phone": "1800 891 0001",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground & 1st Floor, Shivam Park, Om Orbit, Adani Port Road, near Shaktinagar Circle, Mundra, Gujarat 370405, India",
-        "place_id": "ChIJsU6zzdTVUDkRYWKsBKOiRsg"
-      },
-      {
         "name": "Rudransh Kirana Store",
-        "phone": "097246 41746",
+        "phone": "97246 41746",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7657,7 +7010,7 @@ window.providers = [
       },
       {
         "name": "Shri Bapa Dayalu Provision Store",
-        "phone": "083200 28468",
+        "phone": "83200 28468",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7677,7 +7030,7 @@ window.providers = [
     "providers": [
       {
         "name": "Advance Micropath Laboratory",
-        "phone": "095861 08299",
+        "phone": "95861 08299",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7689,7 +7042,7 @@ window.providers = [
       },
       {
         "name": "Ambica Laboratory",
-        "phone": "098795 58773",
+        "phone": "98795 58773",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7701,7 +7054,7 @@ window.providers = [
       },
       {
         "name": "Healthassure - Healthcare Laboratory | Diagnostic Centre & Blood Test | Ultrasound in Gujarat",
-        "phone": "098983 87509",
+        "phone": "98983 87509",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7713,7 +7066,7 @@ window.providers = [
       },
       {
         "name": "Healthcare Laboratory",
-        "phone": "094847 76466",
+        "phone": "94847 76466",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7725,7 +7078,7 @@ window.providers = [
       },
       {
         "name": "Meera Pathological Laboratory",
-        "phone": "087802 72454",
+        "phone": "87802 72454",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7737,7 +7090,7 @@ window.providers = [
       },
       {
         "name": "Metropolis Labs | Blood Test & Diagnostic Centre",
-        "phone": "079 4851 5698",
+        "phone": "79 4851 5698",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7749,7 +7102,7 @@ window.providers = [
       },
       {
         "name": "Metropolis Labs | Blood Test & Diagnostic Centre in Nana Kapaya",
-        "phone": "079 4851 5806",
+        "phone": "79 4851 5806",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7775,7 +7128,7 @@ window.providers = [
       },
       {
         "name": "Satyam Laboratory",
-        "phone": "088494 90721",
+        "phone": "88494 90721",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7787,7 +7140,7 @@ window.providers = [
       },
       {
         "name": "Thyrocare Aarogyam Center",
-        "phone": "091042 10152",
+        "phone": "91042 10152",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7799,7 +7152,7 @@ window.providers = [
       },
       {
         "name": "Thyrocare Diagnostic Lab | Blood Test Centre - Bhuj, Gujarat",
-        "phone": "090999 86233",
+        "phone": "90999 86233",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7819,7 +7172,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bharat Laundry",
-        "phone": "081414 77411",
+        "phone": "81414 77411",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7831,7 +7184,7 @@ window.providers = [
       },
       {
         "name": "Famous Laundry",
-        "phone": "099787 38760",
+        "phone": "99787 38760",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7843,7 +7196,7 @@ window.providers = [
       },
       {
         "name": "J H Laundry",
-        "phone": "095374 06516",
+        "phone": "95374 06516",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7855,7 +7208,7 @@ window.providers = [
       },
       {
         "name": "Momai Dry Cleaners",
-        "phone": "098980 94485",
+        "phone": "98980 94485",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7867,7 +7220,7 @@ window.providers = [
       },
       {
         "name": "Om Laundry",
-        "phone": "096010 92803",
+        "phone": "96010 92803",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7879,7 +7232,7 @@ window.providers = [
       },
       {
         "name": "Samudra Market Complex",
-        "phone": "099099 50454",
+        "phone": "99099 50454",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7899,7 +7252,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ashapura Medicine",
-        "phone": "099781 13513",
+        "phone": "99781 13513",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7911,7 +7264,7 @@ window.providers = [
       },
       {
         "name": "Bholenath Medical Store",
-        "phone": "098251 09305",
+        "phone": "98251 09305",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7923,7 +7276,7 @@ window.providers = [
       },
       {
         "name": "Care Chemist",
-        "phone": "084605 68195",
+        "phone": "84605 68195",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7935,7 +7288,7 @@ window.providers = [
       },
       {
         "name": "Janta Medical",
-        "phone": "090791 30803",
+        "phone": "90791 30803",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7947,7 +7300,7 @@ window.providers = [
       },
       {
         "name": "Kashyap Medical Store",
-        "phone": "099254 82783",
+        "phone": "99254 82783",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7959,7 +7312,7 @@ window.providers = [
       },
       {
         "name": "Mahalaxmi Medico",
-        "phone": "091068 90153",
+        "phone": "91068 90153",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7971,7 +7324,7 @@ window.providers = [
       },
       {
         "name": "Pallav Medical Store",
-        "phone": "098257 48699",
+        "phone": "98257 48699",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7982,8 +7335,22 @@ window.providers = [
         "place_id": "ChIJYeOAJxrVUDkRO17HZdxEsvQ"
       },
       {
+        "name": "Ronak Medical",
+        "phone": "9408428404",
+        "area": "Mundra",
+        "tags": [
+          "Medicine"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Nadiwala Naka, Near Bukhari Dargah, Mundra",
+        "place_id": ""
+      },
+      {
         "name": "Santal Medical and Provision Stores",
-        "phone": "088667 07190",
+        "phone": "88667 07190",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -7995,7 +7362,7 @@ window.providers = [
       },
       {
         "name": "Shree Aadhyashakti Medical Store",
-        "phone": "094295 25415",
+        "phone": "94295 25415",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8007,7 +7374,7 @@ window.providers = [
       },
       {
         "name": "Shyam Medical - Best Medical",
-        "phone": "096646 33566",
+        "phone": "96646 33566",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8019,7 +7386,7 @@ window.providers = [
       },
       {
         "name": "Tirupati Medical & Genral Store",
-        "phone": "097120 40525",
+        "phone": "97120 40525",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8031,7 +7398,7 @@ window.providers = [
       },
       {
         "name": "Umiya Medical Store",
-        "phone": "081411 51050",
+        "phone": "81411 51050",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8043,7 +7410,7 @@ window.providers = [
       },
       {
         "name": "Vaishali Chemist and Cosmetics",
-        "phone": "098252 57007",
+        "phone": "98252 57007",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8055,7 +7422,7 @@ window.providers = [
       },
       {
         "name": "Wellpharmacy",
-        "phone": "063599 00018",
+        "phone": "63599 00018",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8075,7 +7442,7 @@ window.providers = [
     "providers": [
       {
         "name": "Chehar Dudh Dairy",
-        "phone": "098792 23640",
+        "phone": "98792 23640",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8087,7 +7454,7 @@ window.providers = [
       },
       {
         "name": "Laxmi Milk Center - Taste of Mundra",
-        "phone": "078745 72569",
+        "phone": "78745 72569",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8127,7 +7494,7 @@ window.providers = [
       },
       {
         "name": "Radhika Amul Icecreem Parlour",
-        "phone": "088496 94188",
+        "phone": "88496 94188",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8139,7 +7506,7 @@ window.providers = [
       },
       {
         "name": "Shree Fuleshwar Dairy",
-        "phone": "099255 85184",
+        "phone": "99255 85184",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8151,7 +7518,7 @@ window.providers = [
       },
       {
         "name": "Shree Khetarpal Dairy",
-        "phone": "099871 82150",
+        "phone": "99871 82150",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8163,7 +7530,7 @@ window.providers = [
       },
       {
         "name": "Sitaram Dairy Farm",
-        "phone": "090995 54843",
+        "phone": "90995 54843",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8175,7 +7542,7 @@ window.providers = [
       },
       {
         "name": "Sonal Dairy",
-        "phone": "099788 67536",
+        "phone": "99788 67536",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8188,250 +7555,6 @@ window.providers = [
     ]
   },
   {
-    "id": "mobile-repairing",
-    "name": "Mobile Repairing",
-    "icon": "📱",
-    "gu_name": "મોબાઇલ રિપેરિંગ",
-    "providers": [
-      {
-        "name": "Alfa Mobile",
-        "phone": "082006 33069",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 8, Shakti Plaza, near Shakti Nagar Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKRk5tV3VUDkR4kVLniXhIn8"
-      },
-      {
-        "name": "Darsh Mobile Repairing",
-        "phone": "063762 24754",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Jindal Saw Road, near Rickshaw Stand, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJbwAdBqvVUDkR3jwVnSoXG6M"
-      },
-      {
-        "name": "Dipti Mobile Shop",
-        "phone": "070164 84462",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.6 Raj Plaza -2 Ground floor, Panchayat Road, Bapunagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJeyhV9aXVUDkRz1y02Ri2rbg"
-      },
-      {
-        "name": "Dipti Phones",
-        "phone": "099135 69251",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.32, Murlidhar complex, Bus stand road, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJCc7gn__VUDkROjrhI8APFo4"
-      },
-      {
-        "name": "Gadhavi Mobile",
-        "phone": "099042 98729",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 2, Baroi Road, opp. Maitri complex, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJlZm6o8rVUDkRGe4iDnYelqA"
-      },
-      {
-        "name": "Krishna Mobile Shop",
-        "phone": "081602 15921",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "opp rajvadi mall, SHOP NO 03, SUNDRAM JAIN NAGAR, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJR2HIAofVUDkR-m12DJNZ_zw"
-      },
-      {
-        "name": "M.m Mobile Shop",
-        "phone": "081287 22872",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Satyam Point, Main, Kandoi Bazar St, near Dariyalal Temple, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJuZkI_eLVUDkR5Xnt5XAdo7g"
-      },
-      {
-        "name": "Moon Mobile",
-        "phone": "097231 99482",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 1 Kotha Vadi, Oppo Rajput Samajvadi, Murlidhar Complex, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJxT1lnNPVUDkRu6AbxE_VHnc"
-      },
-      {
-        "name": "Shree Uma Mobile",
-        "phone": "097268 37066",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.2 , Gorji Derasar Oop.City Mall, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJvUamKyfVUDkRb83creTpMYY"
-      },
-      {
-        "name": "Jaliyan Mobile,spareparts Wholsale",
-        "phone": "099254 21216",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ7yj6SdHVUDkRQKQ49AOyEWM"
-      },
-      {
-        "name": "N Joy World I Phone Repairing Lab",
-        "phone": "095589 27711",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "shop no. 12, panjrapole complex, opp. taxi stand, near bus stand, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ_3V6A_rVUDkR0fad0QMy5Lc"
-      },
-      {
-        "name": "Rajal Retail Pvt Ltd",
-        "phone": "097732 13434",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3Yr_SxfVUDkRdw37aHm0us8"
-      },
-      {
-        "name": "Sanna Mobile Accessories",
-        "phone": "097279 97274",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shope no 7 upper ground floor, Marin house, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJea6wao7VUDkRbGwveBpMfUo"
-      }
-    ]
-  },
-  {
-    "id": "mobile-shop",
-    "name": "Mobile Shop",
-    "icon": "📱",
-    "gu_name": "મોબાઇલ શોપ",
-    "providers": [
-      {
-        "name": "3N Telecom",
-        "phone": "099790 21484",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "SHOP NO. 5 SAINATH APPARTMENT, Baroi Rd, opp. Mahavir Super Market, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBQKzXQPVUDkRiG96Av64984"
-      },
-      {
-        "name": "Jumbo the Mobile Mall",
-        "phone": "091045 11234",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "SHOP NO-1, RPRH+6VQ LAXMI ARCADE, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJw1PPqfbUUDkRPgxafytehQs"
-      },
-      {
-        "name": "Shiv Mobile",
-        "phone": "097264 84417",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "SHOP NO 12, OM ORBIT MALL, SHAKTINAGAR, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8Qgeyj_VUDkR_3_d5SVa3NU"
-      },
-      {
-        "name": "Smart Telecom",
-        "phone": "098982 52369",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.4, Paras Arced, Baroi Rd, opp. SBI Bank, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKYfBhjTVUDkRCiMbQjcS2XM"
-      },
-      {
-        "name": "Star Touch Mobile Point",
-        "phone": "098253 57407",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJTf99FtzVUDkRNB84861ZmPw"
-      },
-      {
-        "name": "Tamanna Mobile Shop Mundra",
-        "phone": "095370 34946",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 1, Shakti Shopping Centre, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJGVknEOfVUDkRQDYRsgmYRc4"
-      }
-    ]
-  },
-  {
     "id": "motor-driving-school",
     "name": "Motor Driving School",
     "icon": "🚦",
@@ -8439,7 +7562,7 @@ window.providers = [
     "providers": [
       {
         "name": "Avni Motor Driving School",
-        "phone": "098927 76262",
+        "phone": "98927 76262",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8458,8 +7581,20 @@ window.providers = [
     "gu_name": "સંગીત શિક્ષક",
     "providers": [
       {
+        "name": "Shiv Guru Sivan Class & Silai Centare",
+        "phone": "97237 87641",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shiv ghuru silai centare, Umiya nahar malti hosptal, rod, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKX35PNDVUDkRK2Eaex-k2bI"
+      },
+      {
         "name": "Harmony Music Institute Adipur",
-        "phone": "073834 86314",
+        "phone": "73834 86314",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8471,7 +7606,7 @@ window.providers = [
       },
       {
         "name": "Harmony Music Institute Anjar",
-        "phone": "099797 97267",
+        "phone": "99797 97267",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8483,7 +7618,7 @@ window.providers = [
       },
       {
         "name": "Ragini Music Academy",
-        "phone": "092651 47804",
+        "phone": "92651 47804",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8495,7 +7630,7 @@ window.providers = [
       },
       {
         "name": "Shri Hari Sangeet Vidyalaya",
-        "phone": "082002 03204",
+        "phone": "82002 03204",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8504,18 +7639,6 @@ window.providers = [
         "top_rated": "",
         "address": "Jalani Jar, Vokda Street, In Street, Pancheshwar Tower Rd, beside Aakash Ganga appt, Jalani Jar, Kadiawad, Jamnagar, Gujarat 361006, India",
         "place_id": "ChIJZ5Bm4b9qVzkRN7nthjSGbxY"
-      },
-      {
-        "name": "Shiv Guru Sivan Class & Silai Centare",
-        "phone": "097237 87641",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shiv ghuru silai centare, Umiya nahar malti hosptal, rod, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKX35PNDVUDkRK2Eaex-k2bI"
       }
     ]
   },
@@ -8527,7 +7650,7 @@ window.providers = [
     "providers": [
       {
         "name": "HDFC Securities - Mundra - Kutchh - Gujarat",
-        "phone": "092402 37953",
+        "phone": "92402 37953",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8561,7 +7684,7 @@ window.providers = [
     "providers": [
       {
         "name": "Gs Farm and Nursery",
-        "phone": "070697 60125",
+        "phone": "70697 60125",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8573,7 +7696,7 @@ window.providers = [
       },
       {
         "name": "Mundra Nursery",
-        "phone": "098251 43812",
+        "phone": "98251 43812",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8585,7 +7708,7 @@ window.providers = [
       },
       {
         "name": "Nature Care Nursery",
-        "phone": "089800 75999",
+        "phone": "89800 75999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8597,7 +7720,7 @@ window.providers = [
       },
       {
         "name": "Plant Lover Nursery",
-        "phone": "095379 28905",
+        "phone": "95379 28905",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8609,7 +7732,7 @@ window.providers = [
       },
       {
         "name": "Sagar Nursery",
-        "phone": "085113 47626",
+        "phone": "85113 47626",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8621,7 +7744,7 @@ window.providers = [
       },
       {
         "name": "Soni Nursery",
-        "phone": "078745 45018",
+        "phone": "78745 45018",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8641,7 +7764,7 @@ window.providers = [
     "providers": [
       {
         "name": "Ayush Vision Care Dr Hemang Shah Ophthalmology",
-        "phone": "097535 16242",
+        "phone": "97535 16242",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8653,7 +7776,7 @@ window.providers = [
       },
       {
         "name": "Lilavanti Hospital",
-        "phone": "098794 43512",
+        "phone": "98794 43512",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8673,7 +7796,7 @@ window.providers = [
     "providers": [
       {
         "name": "Diet Expert Simmi Khanna",
-        "phone": "094295 64861",
+        "phone": "94295 64861",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8684,20 +7807,8 @@ window.providers = [
         "place_id": "ChIJ6fFH3K5qVzkRSMz_LCLeoF0"
       },
       {
-        "name": "Fit Mantra",
-        "phone": "070691 30102",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "303, Unity corner, City Light Rd, above pantaloons, Athwa, Surat, Gujarat 395007, India",
-        "place_id": "ChIJAQCQnnpO4DsRor4biRuxOS4"
-      },
-      {
         "name": "Fat to Fit by Jagruti",
-        "phone": "085113 91146",
+        "phone": "85113 91146",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8708,8 +7819,20 @@ window.providers = [
         "place_id": "ChIJ9dyH8M8o0YkRXqRgumqBp6I"
       },
       {
+        "name": "Fit Mantra",
+        "phone": "70691 30102",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "303, Unity corner, City Light Rd, above pantaloons, Athwa, Surat, Gujarat 395007, India",
+        "place_id": "ChIJAQCQnnpO4DsRor4biRuxOS4"
+      },
+      {
         "name": "Minal J Davda",
-        "phone": "098796 84925",
+        "phone": "98796 84925",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8754,7 +7877,7 @@ window.providers = [
     "providers": [
       {
         "name": "Pop Design ( Arman Interior Pop Vyara )",
-        "phone": "073590 15159",
+        "phone": "73590 15159",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8774,7 +7897,7 @@ window.providers = [
     "providers": [
       {
         "name": "Satkar Shopping",
-        "phone": "097124 37276",
+        "phone": "97124 37276",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8793,8 +7916,20 @@ window.providers = [
     "gu_name": "ફોટોગ્રાફર",
     "providers": [
       {
+        "name": "Kanaiya Collection",
+        "phone": "98989 80701",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no.8, Shiv Shakti Empire, Adani public school, road, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJWz0a8fvVUDkRkN6ag927WoY"
+      },
+      {
         "name": "Klick Studio",
-        "phone": "099097 28555",
+        "phone": "99097 28555",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8805,8 +7940,20 @@ window.providers = [
         "place_id": "ChIJ9bywAq_VUDkR3Bal-WDKvok"
       },
       {
+        "name": "Maa Ambe Communication",
+        "phone": "81282 02784",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Survey No. 169, Adani Port Road, Way To Adani Wilmar, Mundra, Gujarat 370405, India",
+        "place_id": "ChIJRUEi2obVUDkREQrjFAtXOFg"
+      },
+      {
         "name": "Mahi Studio",
-        "phone": "099256 99632",
+        "phone": "99256 99632",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8818,7 +7965,7 @@ window.providers = [
       },
       {
         "name": "Momay Photo Framing & Printing",
-        "phone": "099986 83282",
+        "phone": "99986 83282",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8830,7 +7977,7 @@ window.providers = [
       },
       {
         "name": "Reva Digital Studio",
-        "phone": "098795 22454",
+        "phone": "98795 22454",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8842,7 +7989,7 @@ window.providers = [
       },
       {
         "name": "Saheli Studio",
-        "phone": "096871 63330",
+        "phone": "96871 63330",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8854,7 +8001,7 @@ window.providers = [
       },
       {
         "name": "Sai Digital Mundra",
-        "phone": "099259 49541",
+        "phone": "99259 49541",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8866,7 +8013,7 @@ window.providers = [
       },
       {
         "name": "Sawan Studio",
-        "phone": "095124 70238",
+        "phone": "95124 70238",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8878,7 +8025,7 @@ window.providers = [
       },
       {
         "name": "Sham Studio",
-        "phone": "099793 48684",
+        "phone": "99793 48684",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8890,7 +8037,7 @@ window.providers = [
       },
       {
         "name": "Shree Momai Photo Framing",
-        "phone": "099139 84173",
+        "phone": "99139 84173",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8902,7 +8049,7 @@ window.providers = [
       },
       {
         "name": "Shree Momay Studio",
-        "phone": "097266 88951",
+        "phone": "97266 88951",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8914,7 +8061,7 @@ window.providers = [
       },
       {
         "name": "Spandan Paint with Light, & Spandan Pixel",
-        "phone": "098256 22456",
+        "phone": "98256 22456",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8926,7 +8073,7 @@ window.providers = [
       },
       {
         "name": "Tanvi Digital Studio",
-        "phone": "099243 29206",
+        "phone": "99243 29206",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8938,7 +8085,7 @@ window.providers = [
       },
       {
         "name": "The Revival Shots",
-        "phone": "099984 92841",
+        "phone": "99984 92841",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8950,7 +8097,7 @@ window.providers = [
       },
       {
         "name": "Vd Click",
-        "phone": "070164 79400",
+        "phone": "70164 79400",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8962,7 +8109,7 @@ window.providers = [
       },
       {
         "name": "Vedanshi Studio",
-        "phone": "098792 29052",
+        "phone": "98792 29052",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -8971,30 +8118,6 @@ window.providers = [
         "top_rated": "",
         "address": "Near Garbi Chowk Ravalpeer Fariyu, Nanakpaya, Mundra, Gujarat 370415, India",
         "place_id": "ChIJJzmOJ6vVUDkREK_cFNdh4TU"
-      },
-      {
-        "name": "Kanaiya Collection",
-        "phone": "098989 80701",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.8, Shiv Shakti Empire, Adani public school, road, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJWz0a8fvVUDkRkN6ag927WoY"
-      },
-      {
-        "name": "Maa Ambe Communication",
-        "phone": "081282 02784",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Survey No. 169, Adani Port Road, Way To Adani Wilmar, Mundra, Gujarat 370405, India",
-        "place_id": "ChIJRUEi2obVUDkREQrjFAtXOFg"
       }
     ]
   },
@@ -9006,7 +8129,7 @@ window.providers = [
     "providers": [
       {
         "name": "Guru Har Krishan | Physiotherapy Clinic",
-        "phone": "088169 91525",
+        "phone": "88169 91525",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9018,7 +8141,7 @@ window.providers = [
       },
       {
         "name": "Health Future Physiotherapy Clinic",
-        "phone": "094276 35075",
+        "phone": "94276 35075",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9030,7 +8153,7 @@ window.providers = [
       },
       {
         "name": "Physio Care Clinic",
-        "phone": "090337 43457",
+        "phone": "90337 43457",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9042,7 +8165,7 @@ window.providers = [
       },
       {
         "name": "Relief Physio Care, Dr Bhagirath Sinh Jadeja",
-        "phone": "088661 98380",
+        "phone": "88661 98380",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9062,7 +8185,7 @@ window.providers = [
     "providers": [
       {
         "name": "Aashapura Plambing Mundra",
-        "phone": "081418 18341",
+        "phone": "81418 18341",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9074,7 +8197,7 @@ window.providers = [
       },
       {
         "name": "Krishna Electric Paints and Plumbing",
-        "phone": "083020 05782",
+        "phone": "83020 05782",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9086,7 +8209,7 @@ window.providers = [
       },
       {
         "name": "Mohanlal Divani",
-        "phone": "098797 66340",
+        "phone": "98797 66340",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9098,7 +8221,7 @@ window.providers = [
       },
       {
         "name": "Patel Enterprise",
-        "phone": "096876 17330",
+        "phone": "96876 17330",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9109,20 +8232,8 @@ window.providers = [
         "place_id": "ChIJg9T7JynTUDkRH9-Fy3IsRJY"
       },
       {
-        "name": "Shree Swastik Enterprise",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "shop no 8, Baroi Rd, near old petrol pump, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJhwSKZQHVUDkRYlQQhgbTeKc"
-      },
-      {
         "name": "Shreenathji Electrical & Plumbing",
-        "phone": "090166 79996",
+        "phone": "90166 79996",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9134,7 +8245,7 @@ window.providers = [
       },
       {
         "name": "Shri Uma Electric & Associates",
-        "phone": "079902 05943",
+        "phone": "79902 05943",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9143,6 +8254,18 @@ window.providers = [
         "top_rated": "",
         "address": "Shop no. 2, Shreeji nagar, Gundala Rd, Mahesh Nagar, Baroi, Mundra, Gujarat 370421, India",
         "place_id": "ChIJxbn_JPLUUDkR_atKtLMPra0"
+      },
+      {
+        "name": "C Plambar Group",
+        "phone": "9547974467",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra",
+        "place_id": ""
       }
     ]
   },
@@ -9154,7 +8277,7 @@ window.providers = [
     "providers": [
       {
         "name": "Jagruti Offset",
-        "phone": "099250 34152",
+        "phone": "99250 34152",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9166,7 +8289,7 @@ window.providers = [
       },
       {
         "name": "Noorani Graphics",
-        "phone": "098793 79452",
+        "phone": "98793 79452",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9178,7 +8301,7 @@ window.providers = [
       },
       {
         "name": "Noorani Graphics",
-        "phone": "098793 79452",
+        "phone": "98793 79452",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9190,7 +8313,7 @@ window.providers = [
       },
       {
         "name": "Royal Printing Solution",
-        "phone": "099985 63952",
+        "phone": "99985 63952",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9209,6 +8332,18 @@ window.providers = [
     "gu_name": "આરઓ વોટર પ્યુરિફાયર",
     "providers": [
       {
+        "name": "Aqua Point",
+        "phone": "99245 00381",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, opp. harihar hardware, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJpWdhxbHVUDkRm_SN5SNLa0M"
+      },
+      {
         "name": "Aqua Point,",
         "phone": "9924500381",
         "area": "Mundra",
@@ -9224,7 +8359,7 @@ window.providers = [
       },
       {
         "name": "Just Call Mundra",
-        "phone": "082001 66190",
+        "phone": "82001 66190",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9235,20 +8370,8 @@ window.providers = [
         "place_id": "ChIJR9hssKTVUDkRXWNIYNXSTjE"
       },
       {
-        "name": "Aqua Point",
-        "phone": "099245 00381",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, opp. harihar hardware, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJpWdhxbHVUDkRm_SN5SNLa0M"
-      },
-      {
         "name": "Shree Electronics",
-        "phone": "099092 27177",
+        "phone": "99092 27177",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9268,7 +8391,7 @@ window.providers = [
     "providers": [
       {
         "name": "Kutch Auto Advisor",
-        "phone": "077780 02210",
+        "phone": "77780 02210",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9280,7 +8403,7 @@ window.providers = [
       },
       {
         "name": "Riddhi Auto Advisor",
-        "phone": "084603 81242",
+        "phone": "84603 81242",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9310,11 +8433,47 @@ window.providers = [
     "id": "real-estate-agents",
     "name": "Real Estate Agents",
     "icon": "🏘️",
-    "gu_name": "Real Estate Agents",
+    "gu_name": "રિયલ એસ્ટેટ એજન્ટ",
     "providers": [
       {
+        "name": "Industrial Port Ceneter",
+        "phone": "99096 30248",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Luni, adani bypaas highway, Gundala, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJTwELLqLVUDkRqINSKcLN4Tc"
+      },
+      {
+        "name": "Sadguru Real Estate",
+        "phone": "63548 65069",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Sadguru smart city mall, near adani public school, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ8zso967VUDkRrAzlU5fqRNA"
+      },
+      {
+        "name": "Shiva Property Dealer",
+        "phone": "79849 74355",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Pavapuri Nagari, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ6YPNYhLVUDkRH4zy8FrhyUk"
+      },
+      {
         "name": "Gajanand Enterprise",
-        "phone": "099780 07485",
+        "phone": "99780 07485",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9326,7 +8485,7 @@ window.providers = [
       },
       {
         "name": "Ganatra Financial Services Pvt. Ltd.",
-        "phone": "084609 60906",
+        "phone": "84609 60906",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9338,7 +8497,7 @@ window.providers = [
       },
       {
         "name": "Mundra Property",
-        "phone": "099744 63555",
+        "phone": "99744 63555",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9350,7 +8509,7 @@ window.providers = [
       },
       {
         "name": "Murlidhar Complex",
-        "phone": "087800 00658",
+        "phone": "87800 00658",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9362,7 +8521,7 @@ window.providers = [
       },
       {
         "name": "Sadguru Smart Villa",
-        "phone": "099095 27335",
+        "phone": "99095 27335",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9374,7 +8533,7 @@ window.providers = [
       },
       {
         "name": "Shiv Paras Group",
-        "phone": "098252 30734",
+        "phone": "98252 30734",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9386,7 +8545,7 @@ window.providers = [
       },
       {
         "name": "Sonal Developers Office",
-        "phone": "092740 69550",
+        "phone": "92740 69550",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9407,42 +8566,6 @@ window.providers = [
         "top_rated": "",
         "address": "Survey No. 207/31, Baroi, Mundra, Gujarat 370421, India",
         "place_id": "ChIJWwrU6OvUUDkRwZLyHU5D-5k"
-      },
-      {
-        "name": "Industrial Port Ceneter",
-        "phone": "099096 30248",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Luni, adani bypaas highway, Gundala, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJTwELLqLVUDkRqINSKcLN4Tc"
-      },
-      {
-        "name": "Sadguru Real Estate",
-        "phone": "063548 65069",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sadguru smart city mall, near adani public school, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8zso967VUDkRrAzlU5fqRNA"
-      },
-      {
-        "name": "Shiva Property Dealer",
-        "phone": "079849 74355",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Pavapuri Nagari, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ6YPNYhLVUDkRH4zy8FrhyUk"
       }
     ]
   },
@@ -9495,7 +8618,7 @@ window.providers = [
     "providers": [
       {
         "name": "New India Electric",
-        "phone": "089803 25876",
+        "phone": "89803 25876",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9507,7 +8630,7 @@ window.providers = [
       },
       {
         "name": "New Standard Electrical Works",
-        "phone": "098244 84943",
+        "phone": "98244 84943",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9519,7 +8642,7 @@ window.providers = [
       },
       {
         "name": "Shree Uma Electric Service",
-        "phone": "090337 77480",
+        "phone": "90337 77480",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9531,7 +8654,7 @@ window.providers = [
       },
       {
         "name": "Uma Motor Riwaiding",
-        "phone": "099130 61561",
+        "phone": "99130 61561",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9551,7 +8674,7 @@ window.providers = [
     "providers": [
       {
         "name": "A 1 Dhaba",
-        "phone": "075671 35147",
+        "phone": "75671 35147",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9563,7 +8686,7 @@ window.providers = [
       },
       {
         "name": "Amrutam Restaurant - Pure Veg",
-        "phone": "090816 05552",
+        "phone": "90816 05552",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9575,7 +8698,7 @@ window.providers = [
       },
       {
         "name": "Ashapura Restaurant",
-        "phone": "097124 15856",
+        "phone": "97124 15856",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9587,7 +8710,7 @@ window.providers = [
       },
       {
         "name": "Delhi Darbar Dhaba",
-        "phone": "081559 59376",
+        "phone": "81559 59376",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9599,7 +8722,7 @@ window.providers = [
       },
       {
         "name": "Galaxy Foods,mundra",
-        "phone": "099782 97967",
+        "phone": "99782 97967",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9610,20 +8733,8 @@ window.providers = [
         "place_id": "ChIJUU1k-xHVUDkRh2Iu4YT4bis"
       },
       {
-        "name": "Golden Tadka Restaurant",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "zero point, D.complax, Rasapir Cir, opp. drub hospitel, road, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJCQ4RGADVUDkRB_SPIo2xlOY"
-      },
-      {
         "name": "Laziza Diner™",
-        "phone": "095373 23373",
+        "phone": "95373 23373",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9649,7 +8760,7 @@ window.providers = [
       },
       {
         "name": "Maa Umiyaji Restaurant",
-        "phone": "090991 26536",
+        "phone": "90991 26536",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9661,7 +8772,7 @@ window.providers = [
       },
       {
         "name": "Maa Umiyaji Restaurant",
-        "phone": "098253 67775",
+        "phone": "98253 67775",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9673,7 +8784,7 @@ window.providers = [
       },
       {
         "name": "Madhav Restaurant",
-        "phone": "097266 97100",
+        "phone": "97266 97100",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9685,7 +8796,7 @@ window.providers = [
       },
       {
         "name": "Mahadev Hotel Punjabi Resto",
-        "phone": "089490 99133",
+        "phone": "89490 99133",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9697,7 +8808,7 @@ window.providers = [
       },
       {
         "name": "Mahadev Rajasthani Dhaba",
-        "phone": "083028 52595",
+        "phone": "83028 52595",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9709,7 +8820,7 @@ window.providers = [
       },
       {
         "name": "Marina Restaurant",
-        "phone": "090994 28589",
+        "phone": "90994 28589",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9721,7 +8832,7 @@ window.providers = [
       },
       {
         "name": "Mundra Dal Batti ( Proper Home Made)",
-        "phone": "078050 55271",
+        "phone": "78050 55271",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9733,7 +8844,7 @@ window.providers = [
       },
       {
         "name": "New Punjabi Dhaba",
-        "phone": "082890 26810",
+        "phone": "82890 26810",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9745,7 +8856,7 @@ window.providers = [
       },
       {
         "name": "Pizza Park",
-        "phone": "094266 27769",
+        "phone": "94266 27769",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9756,20 +8867,8 @@ window.providers = [
         "place_id": "ChIJq2YkWq3VUDkRZnQRmCJ_loA"
       },
       {
-        "name": "Ramdev Dhaba",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RMRP+MG6, Pragpar Mundra Port Hwy, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJ4W_ls5jVUDkRCtNljU7KChM"
-      },
-      {
         "name": "Rangla Punjab Hotel",
-        "phone": "074210 00005",
+        "phone": "74210 00005",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9780,20 +8879,8 @@ window.providers = [
         "place_id": "ChIJm51Ts3nVUDkR8M0bpsXj8rM"
       },
       {
-        "name": "Rangla Punjab Non-veg Punjabi Dhaba Sangatpur",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Pragpar Mundra Port Hwy, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJgwpdUWrVUDkRXmThOi8FtBc"
-      },
-      {
         "name": "Rangoli Dhaba",
-        "phone": "095375 83637",
+        "phone": "95375 83637",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9804,32 +8891,8 @@ window.providers = [
         "place_id": "ChIJgZlSJzzVUDkRKD4tOEQbe7k"
       },
       {
-        "name": "Sandhu Punjabi Dhaba",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQC+RG4, PORT ROAD, near ESSAR PETROL PUMP, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJry_-dFPVUDkRpUS7dl4N6I8"
-      },
-      {
-        "name": "Sardar Restaurant Dhaba Mundra",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Pragpar Mundra Port Hwy, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJfysbbHnVUDkRa-nsdHppHcA"
-      },
-      {
         "name": "Satluj Punjabi Dhaba",
-        "phone": "096014 80006",
+        "phone": "96014 80006",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9841,7 +8904,7 @@ window.providers = [
       },
       {
         "name": "Satluj Punjabi Hotel",
-        "phone": "073408 88077",
+        "phone": "73408 88077",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9853,7 +8916,7 @@ window.providers = [
       },
       {
         "name": "Share Jwala Fast Foods",
-        "phone": "087340 50067",
+        "phone": "87340 50067",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9865,7 +8928,7 @@ window.providers = [
       },
       {
         "name": "Shish Mahal Restaurant",
-        "phone": "090160 94101",
+        "phone": "90160 94101",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9876,20 +8939,8 @@ window.providers = [
         "place_id": "ChIJfdbw2PvVUDkRVMGabPdzzs0"
       },
       {
-        "name": "Sonalkrupa Deshi Dhaba",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "NH41, Mundra, Gujarat 370410, India",
-        "place_id": "ChIJcQ9NOC3RUDkRf-opSu4ZbK8"
-      },
-      {
         "name": "Surbhi Garden",
-        "phone": "099796 70996",
+        "phone": "99796 70996",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9901,7 +8952,7 @@ window.providers = [
       },
       {
         "name": "The Garage Cafe",
-        "phone": "097254 62768",
+        "phone": "97254 62768",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9913,7 +8964,7 @@ window.providers = [
       },
       {
         "name": "Umiyaji Dining Hall Mundra",
-        "phone": "099575 55552",
+        "phone": "99575 55552",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9933,7 +8984,7 @@ window.providers = [
     "providers": [
       {
         "name": "Adani Public School",
-        "phone": "096876 05239",
+        "phone": "96876 05239",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9945,7 +8996,7 @@ window.providers = [
       },
       {
         "name": "Aradhaya Pre School Mundra",
-        "phone": "099097 39111",
+        "phone": "99097 39111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9957,7 +9008,7 @@ window.providers = [
       },
       {
         "name": "Bestokids School",
-        "phone": "095866 86034",
+        "phone": "95866 86034",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9969,7 +9020,7 @@ window.providers = [
       },
       {
         "name": "Kidzee Pre School",
-        "phone": "094530 39580",
+        "phone": "94530 39580",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9981,7 +9032,7 @@ window.providers = [
       },
       {
         "name": "Mundra Primary School",
-        "phone": "094262 17092",
+        "phone": "94262 17092",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -9993,7 +9044,7 @@ window.providers = [
       },
       {
         "name": "Sanskar School, Mundra",
-        "phone": "098250 40972",
+        "phone": "98250 40972",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10005,7 +9056,7 @@ window.providers = [
       },
       {
         "name": "Shanti Juniors English School",
-        "phone": "099782 44137",
+        "phone": "99782 44137",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10029,7 +9080,7 @@ window.providers = [
       },
       {
         "name": "St. Xavier’s English School",
-        "phone": "099250 73350",
+        "phone": "99250 73350",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10041,7 +9092,7 @@ window.providers = [
       },
       {
         "name": "Vallabh Vidhyalay Mundra",
-        "phone": "099099 85222",
+        "phone": "99099 85222",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10053,7 +9104,7 @@ window.providers = [
       },
       {
         "name": "Vashisth Public School",
-        "phone": "096646 79088",
+        "phone": "96646 79088",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10072,32 +9123,8 @@ window.providers = [
     "gu_name": "શેર બ્રોકર / શેર માર્કેટ",
     "providers": [
       {
-        "name": "Angel One Ltd. - Mayankkumar D Kapdi",
-        "phone": "080 3711 8056",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1st Floor, City Mall Complex, No F/7, Baroi Rd, near Kashyap Medical Store, Ganghara, Suraj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJlQe-PzLVUDkRg8mPIe12EK4"
-      },
-      {
-        "name": "Veer Trading Co.",
-        "phone": "098257 48678",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sanghvi Street, Main Bazar, near Jain Temple, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3UWMyfzUUDkR3radN_Q0Ly0"
-      },
-      {
         "name": "Angel One Ltd. - Alok Securities",
-        "phone": "080 4101 7225",
+        "phone": "80 4101 7225",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10108,8 +9135,20 @@ window.providers = [
         "place_id": "ChIJQbgqB2fVUDkRQXdlqoza_Cc"
       },
       {
+        "name": "Angel One Ltd. - Mayankkumar D Kapdi",
+        "phone": "80 3711 8056",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "1st Floor, City Mall Complex, No F/7, Baroi Rd, near Kashyap Medical Store, Ganghara, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJlQe-PzLVUDkRg8mPIe12EK4"
+      },
+      {
         "name": "Vaidehi Investment, Insurence and Loan Services",
-        "phone": "099798 47946",
+        "phone": "99798 47946",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10118,6 +9157,18 @@ window.providers = [
         "top_rated": "",
         "address": "Ridhhi Nagar-1, Plot No-35/A, Umiya Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJm5kqNZLVUDkRSSGXxwG4DeY"
+      },
+      {
+        "name": "Veer Trading Co.",
+        "phone": "98257 48678",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Sanghvi Street, Main Bazar, near Jain Temple, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ3UWMyfzUUDkR3radN_Q0Ly0"
       }
     ]
   },
@@ -10129,7 +9180,7 @@ window.providers = [
     "providers": [
       {
         "name": "Instech Solution",
-        "phone": "090993 94671",
+        "phone": "90993 94671",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10161,7 +9212,7 @@ window.providers = [
       },
       {
         "name": "Bright Blink Solar",
-        "phone": "096011 75469",
+        "phone": "96011 75469",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10187,7 +9238,7 @@ window.providers = [
       },
       {
         "name": "Solar Energy-mundra Energy (P) Limited",
-        "phone": "094141 68161",
+        "phone": "94141 68161",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10199,7 +9250,7 @@ window.providers = [
       },
       {
         "name": "Sunspire Innovative Private Limited",
-        "phone": "063510 40212",
+        "phone": "63510 40212",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10218,8 +9269,20 @@ window.providers = [
     "gu_name": "સ્ટેશનરી",
     "providers": [
       {
+        "name": "Shah Premji Ratanshi",
+        "phone": "94262 38668",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJeV15tvzUUDkRkUmMnvASE5g"
+      },
+      {
         "name": "Aayat Stationary",
-        "phone": "063511 11270",
+        "phone": "63511 11270",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10231,7 +9294,7 @@ window.providers = [
       },
       {
         "name": "Ak Stationery and Xerox",
-        "phone": "095866 66269",
+        "phone": "95866 66269",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10243,7 +9306,7 @@ window.providers = [
       },
       {
         "name": "Badri Stationary",
-        "phone": "084605 52959",
+        "phone": "84605 52959",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10255,7 +9318,7 @@ window.providers = [
       },
       {
         "name": "Drisika Stationary & Xerox",
-        "phone": "098792 04263",
+        "phone": "98792 04263",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10267,7 +9330,7 @@ window.providers = [
       },
       {
         "name": "Jiya Stationary",
-        "phone": "096010 39789",
+        "phone": "96010 39789",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10279,7 +9342,7 @@ window.providers = [
       },
       {
         "name": "New Mayur Stationers",
-        "phone": "099092 20001",
+        "phone": "99092 20001",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10291,7 +9354,7 @@ window.providers = [
       },
       {
         "name": "Om Stationery and Xerox",
-        "phone": "075677 38777",
+        "phone": "75677 38777",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10303,7 +9366,7 @@ window.providers = [
       },
       {
         "name": "Raj Stationery",
-        "phone": "099094 39639",
+        "phone": "99094 39639",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10314,20 +9377,8 @@ window.providers = [
         "place_id": "ChIJh3DEuVXVUDkRLCWZjuyr9AY"
       },
       {
-        "name": "Rajal Xerox Stationery",
-        "phone": "095128 00989",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "KALAPURNA COMPLEX GOKULAM RESIDENCY, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJrd3fFEjVUDkR21n9nXFpE9Q"
-      },
-      {
         "name": "Ravechi Stationery & Xerox",
-        "phone": "098258 55159",
+        "phone": "98258 55159",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10339,7 +9390,7 @@ window.providers = [
       },
       {
         "name": "Shree Momai Krupa Stationery",
-        "phone": "089806 65160",
+        "phone": "89806 65160",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10352,260 +9403,6 @@ window.providers = [
     ]
   },
   {
-    "id": "sweet-shop-mithai",
-    "name": "Sweet shop / Mithai",
-    "icon": "🍬",
-    "gu_name": "મીઠાઈની દુકાન",
-    "providers": [
-      {
-        "name": "Bhavani Bikaner Sweet",
-        "phone": "093164 33745",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, opp. P Mart, near Mehsana Bank, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ87m7X1bVUDkRsWOz1pRIWXo"
-      },
-      {
-        "name": "Bhawani Bikaner Sweet House",
-        "phone": "099981 74894",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJjdkgsfrUUDkRyTrC_ir7d54"
-      },
-      {
-        "name": "Dhar Shakti Sweet & Namkeens",
-        "phone": "098253 49024",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQC+QVP, mandvi chowk, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFZEnrPzUUDkRpGwG83mwZjI"
-      },
-      {
-        "name": "Dharshakti Sweets, Namkins and Bakery",
-        "phone": "076005 50280",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJR5NKQQrVUDkRUQvCzKL_8wc"
-      },
-      {
-        "name": "Jay Shree Krishna Bikaner Sweet & Bakery",
-        "phone": "095582 78317",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 16-17, Nemnath Complex, near Canara Bank New, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJA7abDDPVUDkR4ljC9WknMMI"
-      },
-      {
-        "name": "Kabhi B Bakery - Port Road",
-        "phone": "097264 29832",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no.7 8 OM eloctronis Om orbit Led Mark Aradhya Cinemaz Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJL09rl-TVUDkRW8IZE6JGCmU"
-      },
-      {
-        "name": "Khanti Bake & Snacks",
-        "phone": "06355 820 172",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 11, Parash Arced, Gandhidham - Mundra Hwy, near Swaminarayan Mandir, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJq32c_1rVUDkRDohF8mqWJPo"
-      },
-      {
-        "name": "Maa Ashapura Bakery",
-        "phone": "092656 54308",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 3, Mangalam park, Baroi Rd, opp. Sanskar School, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJz3Q0zy3VUDkRXQna7i5oEtk"
-      },
-      {
-        "name": "Mahavir Farsan Mart",
-        "phone": "099255 56407",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, near Raymond Showroom Rushbnagar, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJoQha2r_VUDkRFBB0kWTTzFA"
-      },
-      {
-        "name": "Mamaiya Sweet & Namkeen",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPRM+R7Q, Mahavir Nagar, Mahesh Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJ_y6NOwDVUDkRxvYvfW1hYI4"
-      },
-      {
-        "name": "Mundra Sweets & Bakery",
-        "phone": "097124 39888",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPRH+9M3, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJfUjqY3_VUDkRcGWdJFysNqg"
-      },
-      {
-        "name": "Royal Bakers",
-        "phone": "098793 65070",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop 10 11, Kshatriya Samaj Wadi, Nr Ambedkar Circle, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJJUMX4YfVUDkRjAXjPnfcq20"
-      },
-      {
-        "name": "Satguru Sweets",
-        "phone": "098799 51345",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJHapWTnnVUDkRX77ycdQOnRk"
-      },
-      {
-        "name": "Shiv Krupa Sweet Mart",
-        "phone": "099249 67895",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 3, Maru Complex, near Nadi Vala Naka, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJJwZUHanVUDkRqlA6mzxJzH0"
-      },
-      {
-        "name": "Shiv Shakti Sweets and Namkeen",
-        "phone": "098794 47707",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ41rpVfvUUDkRF4fEDLLx0II"
-      },
-      {
-        "name": "Shree Baroi Mahila Gruh Udyog",
-        "phone": "9022540225",
-        "area": "Baroi",
-        "tags": [
-          "Sweets",
-          "namkeen",
-          "farshan",
-          "khakhra",
-          "etc"
-        ],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Nandu Fariyo, near Ashapura Bakery",
-        "place_id": ""
-      },
-      {
-        "name": "Shree Bhairav Sweet and Farshan",
-        "phone": "099780 06651",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.1, Main Road, Vadala, Mundra, Vadala, Gujarat 370410, India",
-        "place_id": "ChIJR0fy1jjRUDkRq12IIUS8gNs"
-      },
-      {
-        "name": "Shree Laxminarayan Cakes and Sweets",
-        "phone": "098988 12742",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop 2, Ravi Avenue, near Fourway Hotel, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ258p9lfVUDkR1eW8me_G1TU"
-      },
-      {
-        "name": "The Chocolate Room Mundra",
-        "phone": "098257 15256",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Joy Supermarket, Embassy Complex, Baroi Rd, nr. Axis Bank, opp. MIMS Hospital, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJgbRctBfVUDkRQijf8Nhj7vM"
-      },
-      {
-        "name": "Vishal Sweets",
-        "phone": "070436 10620",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near, Mandvi Chowk, Main, Kandoi Bazar St, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJP1B8LgDVUDkRm4B_EPtoKv0"
-      }
-    ]
-  },
-  {
     "id": "tailor",
     "name": "Tailor",
     "icon": "✂️",
@@ -10613,7 +9410,7 @@ window.providers = [
     "providers": [
       {
         "name": "Amit Tailor",
-        "phone": "094279 76960",
+        "phone": "94279 76960",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10625,7 +9422,7 @@ window.providers = [
       },
       {
         "name": "Gayatri Tailer",
-        "phone": "097262 01444",
+        "phone": "97262 01444",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10637,7 +9434,7 @@ window.providers = [
       },
       {
         "name": "M.m.tailores",
-        "phone": "098790 42974",
+        "phone": "98790 42974",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10649,7 +9446,7 @@ window.providers = [
       },
       {
         "name": "Mahalaxmi Tailor",
-        "phone": "090166 78036",
+        "phone": "90166 78036",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10661,7 +9458,7 @@ window.providers = [
       },
       {
         "name": "Moti Tailor",
-        "phone": "078630 27460",
+        "phone": "78630 27460",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10673,7 +9470,7 @@ window.providers = [
       },
       {
         "name": "N D Fashion",
-        "phone": "063549 77690",
+        "phone": "63549 77690",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10685,7 +9482,7 @@ window.providers = [
       },
       {
         "name": "N.j Tailor",
-        "phone": "099253 12499",
+        "phone": "99253 12499",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10697,7 +9494,7 @@ window.providers = [
       },
       {
         "name": "Nd Tailor",
-        "phone": "099782 46080",
+        "phone": "99782 46080",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10709,7 +9506,7 @@ window.providers = [
       },
       {
         "name": "New a Sons Tailors",
-        "phone": "084695 97399",
+        "phone": "84695 97399",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10721,7 +9518,7 @@ window.providers = [
       },
       {
         "name": "Razee Tailors - Best Tailor ...",
-        "phone": "098245 92341",
+        "phone": "98245 92341",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10733,7 +9530,7 @@ window.providers = [
       },
       {
         "name": "Shree Sai Tailor",
-        "phone": "099130 61303",
+        "phone": "99130 61303",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10745,7 +9542,7 @@ window.providers = [
       },
       {
         "name": "V B Tailor",
-        "phone": "099130 60883",
+        "phone": "99130 60883",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10765,7 +9562,7 @@ window.providers = [
     "providers": [
       {
         "name": "Kumaroperations Services",
-        "phone": "079063 10635",
+        "phone": "79063 10635",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10785,7 +9582,7 @@ window.providers = [
     "providers": [
       {
         "name": "Dark Heaven Tattoo",
-        "phone": "06355 767 236",
+        "phone": "6355 767 236",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10797,7 +9594,7 @@ window.providers = [
       },
       {
         "name": "Electron's Hair Tattoo Skin",
-        "phone": "074339 68559",
+        "phone": "74339 68559",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10809,7 +9606,7 @@ window.providers = [
       },
       {
         "name": "Prince New Tattoos",
-        "phone": "092650 92081",
+        "phone": "92650 92081",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10821,7 +9618,7 @@ window.providers = [
       },
       {
         "name": "Yangistaan Tattoos Zone",
-        "phone": "094283 75454",
+        "phone": "94283 75454",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10862,20 +9659,8 @@ window.providers = [
     "gu_name": "ટાઇલ્સ અને સેનિટરી",
     "providers": [
       {
-        "name": "Bhagwati Trading",
-        "phone": "087586 00405",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 5, DhanLaxmi Complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJu86X3mnVUDkR7minVuZn7YU"
-      },
-      {
         "name": "Jaliyan Enterprise",
-        "phone": "089800 11800",
+        "phone": "89800 11800",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10886,20 +9671,20 @@ window.providers = [
         "place_id": "ChIJww_YI_LUUDkRNMMiwZSQXa0"
       },
       {
-        "name": "Shree Laxmi Tiles & Trading",
-        "phone": "097260 68605",
+        "name": "Bhagwati Trading",
+        "phone": "87586 00405",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Gundala Rd, shiv township, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJwTLx8ovVUDkRej5tG14nM4M"
+        "address": "Shop No 5, DhanLaxmi Complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJu86X3mnVUDkR7minVuZn7YU"
       },
       {
         "name": "Smb Trading Corporation",
-        "phone": "098251 82433",
+        "phone": "98251 82433",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10911,7 +9696,7 @@ window.providers = [
       },
       {
         "name": "Surya Sanitary Ware",
-        "phone": "099790 62451",
+        "phone": "99790 62451",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10922,8 +9707,20 @@ window.providers = [
         "place_id": "ChIJmzzBPcHVUDkRpJQsp-s4JJo"
       },
       {
+        "name": "Shree Laxmi Tiles & Trading",
+        "phone": "97260 68605",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Gundala Rd, shiv township, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJwTLx8ovVUDkRej5tG14nM4M"
+      },
+      {
         "name": "Vihar Traders",
-        "phone": "094269 83765",
+        "phone": "94269 83765",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10960,7 +9757,7 @@ window.providers = [
     "providers": [
       {
         "name": "Moltera Ceramic",
-        "phone": "063596 68301",
+        "phone": "63596 68301",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10980,7 +9777,7 @@ window.providers = [
     "providers": [
       {
         "name": "Aai Sonal Travels 🚩🙏",
-        "phone": "063599 67506",
+        "phone": "63599 67506",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -10992,7 +9789,7 @@ window.providers = [
       },
       {
         "name": "Bhardwaj Expess Packers and Movers",
-        "phone": "098176 45190",
+        "phone": "98176 45190",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11004,7 +9801,7 @@ window.providers = [
       },
       {
         "name": "Falcon Bus Lines Pvt Ltd Mundra",
-        "phone": "074001 85186",
+        "phone": "74001 85186",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11016,7 +9813,7 @@ window.providers = [
       },
       {
         "name": "Jp Travels Taxi Service Mundra",
-        "phone": "098255 64610",
+        "phone": "98255 64610",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11028,7 +9825,7 @@ window.providers = [
       },
       {
         "name": "Mr Mundra Tours & Travels",
-        "phone": "077788 83098",
+        "phone": "77788 83098",
         "area": "Mundra",
         "tags": [
           "Taxi Service",
@@ -11055,7 +9852,7 @@ window.providers = [
       },
       {
         "name": "Mundra Taxi Service",
-        "phone": "099138 85888",
+        "phone": "99138 85888",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11067,7 +9864,7 @@ window.providers = [
       },
       {
         "name": "New Prince Travels Car Rental Service Mundra",
-        "phone": "097263 31432",
+        "phone": "97263 31432",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11079,7 +9876,7 @@ window.providers = [
       },
       {
         "name": "Outo Driver",
-        "phone": "099982 84799",
+        "phone": "99982 84799",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11103,7 +9900,7 @@ window.providers = [
       },
       {
         "name": "Prince Travels",
-        "phone": "097279 95420",
+        "phone": "97279 95420",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11115,7 +9912,7 @@ window.providers = [
       },
       {
         "name": "Sanna Tours & Travels",
-        "phone": "087994 53133",
+        "phone": "87994 53133",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11127,7 +9924,7 @@ window.providers = [
       },
       {
         "name": "Sanna Tours & Travels",
-        "phone": "099139 99978",
+        "phone": "99139 99978",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11139,7 +9936,7 @@ window.providers = [
       },
       {
         "name": "Shiv Tours & Travels",
-        "phone": "099258 24220",
+        "phone": "99258 24220",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11151,7 +9948,7 @@ window.providers = [
       },
       {
         "name": "Shree Maa Motor Driving School Mundra",
-        "phone": "099131 10754",
+        "phone": "99131 10754",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11163,7 +9960,7 @@ window.providers = [
       },
       {
         "name": "Viranjali Tours and Travels",
-        "phone": "099138 85888",
+        "phone": "99138 85888",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11183,7 +9980,7 @@ window.providers = [
     "providers": [
       {
         "name": "Bhavna Stationery, Xerox and Toys",
-        "phone": "096389 59356",
+        "phone": "96389 59356",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11195,7 +9992,7 @@ window.providers = [
       },
       {
         "name": "Kanha Club",
-        "phone": "084016 20316",
+        "phone": "84016 20316",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11207,7 +10004,7 @@ window.providers = [
       },
       {
         "name": "Pet Care Center",
-        "phone": "084606 29029",
+        "phone": "84606 29029",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11219,7 +10016,7 @@ window.providers = [
       },
       {
         "name": "Rinku Gifts and Toys",
-        "phone": "079905 28791",
+        "phone": "79905 28791",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11231,7 +10028,7 @@ window.providers = [
       },
       {
         "name": "Shri Maruti Super Market",
-        "phone": "094847 92476",
+        "phone": "94847 92476",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11251,7 +10048,7 @@ window.providers = [
     "providers": [
       {
         "name": "Kutch Veterinary Hospital Mundra",
-        "phone": "091573 11781",
+        "phone": "91573 11781",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11271,7 +10068,7 @@ window.providers = [
     "providers": [
       {
         "name": "Perfect Water Supply",
-        "phone": "098252 92812",
+        "phone": "98252 92812",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11283,7 +10080,7 @@ window.providers = [
       },
       {
         "name": "Ramdev Water Supply",
-        "phone": "092271 11420",
+        "phone": "92271 11420",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11295,7 +10092,7 @@ window.providers = [
       },
       {
         "name": "Shiv Beverages",
-        "phone": "094995 27777",
+        "phone": "94995 27777",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11311,11 +10108,23 @@ window.providers = [
     "id": "acupuncture",
     "name": "Acupuncture",
     "icon": "💉",
-    "gu_name": "Acupuncture",
+    "gu_name": "એક્યુપંક્ચર",
     "providers": [
       {
+        "name": "Geeta Hospital Mundra",
+        "phone": "78743 81551",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "3,Ambe Nagar, Nr. Ganjanad Complex,, Gundala Road, Baroi-Mundra (Kutch), Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJV4frEvfUUDkRaWPmtttBqJo"
+      },
+      {
         "name": "Aarti Multispeciality Hospital",
-        "phone": "075676 82238",
+        "phone": "75676 82238",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11324,18 +10133,6 @@ window.providers = [
         "top_rated": "",
         "address": "8,9 - Diamond society, Gundala Road, RPWH+HW6, opp. Umiya Nagar, Mahesh Nagar, Mundra, Baroi, Gujarat 370421, India",
         "place_id": "ChIJCWJfSPfUUDkRgxYmY0JtZlQ"
-      },
-      {
-        "name": "Ayush Care Ayurveda Medicine Shop",
-        "phone": "093230 36861",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "diamond Plaza, Palika Office, near Mundra, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJacGdMrzVUDkRAdhGflMXBFU"
       },
       {
         "name": "Dr. Bhavesh Thakkar, Dr. Premal Thakkar, Vaishali Ayurveda",
@@ -11350,32 +10147,8 @@ window.providers = [
         "place_id": "ChIJoSw4yvHUUDkRMqu5dwDmSjU"
       },
       {
-        "name": "Geeta Hospital Mundra",
-        "phone": "078743 81551",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "3,Ambe Nagar, Nr. Ganjanad Complex,, Gundala Road, Baroi-Mundra (Kutch), Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJV4frEvfUUDkRaWPmtttBqJo"
-      },
-      {
-        "name": "Kutch Veterinary Hospital Mundra",
-        "phone": "091573 11781",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "29, behind Mahavir Complex, behind Bus Station Road, Mahavir Nagar, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJCYcncwbVUDkRwqOh_t6Yzsg"
-      },
-      {
         "name": "Mundra Institute of Medical Science(mims)",
-        "phone": "084014 00500",
+        "phone": "84014 00500",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11384,6 +10157,30 @@ window.providers = [
         "top_rated": "",
         "address": "RPVP+7FR, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJP9smSvLUUDkRHIhB82vzJPQ"
+      },
+      {
+        "name": "Ayush Care Ayurveda Medicine Shop",
+        "phone": "93230 36861",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "diamond Plaza, Palika Office, near Mundra, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJacGdMrzVUDkRAdhGflMXBFU"
+      },
+      {
+        "name": "Kutch Veterinary Hospital Mundra",
+        "phone": "91573 11781",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "29, behind Mahavir Complex, behind Bus Station Road, Mahavir Nagar, Vardhaman Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJCYcncwbVUDkRwqOh_t6Yzsg"
       }
     ]
   },
@@ -11391,11 +10188,59 @@ window.providers = [
     "id": "ayurveda-products",
     "name": "Ayurveda Products",
     "icon": "🌿",
-    "gu_name": "Ayurveda Products",
+    "gu_name": "આયુર્વેદ ઉત્પાદનો",
     "providers": [
       {
+        "name": "Agariya Pharmacy & Wellness",
+        "phone": "99242 67484",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "1, prasant chember, 2, Baroi Rd, near agariya dental clinic, opp. mahavir super market, Suraj Nagar, Mundra, Baroi, Gujarat 370421, India",
+        "place_id": "ChIJeVdrlu7VUDkRvvrj0g-EsgM"
+      },
+      {
+        "name": "Girnari Ayurvedic Medical",
+        "phone": "99982 28677",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Alaknanda Society Rd, Alaknanda Nagar, Umiya Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJBU88y97VUDkRsF3Uz3zT1SM"
+      },
+      {
+        "name": "Chandratri Naturals Private Limited",
+        "phone": "76972 06625",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Jalaram society, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJAZsiOS3VUDkRvi1uJzVD7M0"
+      },
+      {
+        "name": "Jamadar Ayurvedic Farm",
+        "phone": "98256 53451",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Jamadar Farm, 234, Tal, Dhrab, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJs8SQklDVUDkR3nItsh2u8eQ"
+      },
+      {
         "name": "Ayush Care Ayurveda Medicine Shop",
-        "phone": "093230 36861",
+        "phone": "93230 36861",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11407,7 +10252,7 @@ window.providers = [
       },
       {
         "name": "Ayushi Herbal Center",
-        "phone": "099137 29444",
+        "phone": "99137 29444",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11457,7 +10302,7 @@ window.providers = [
       },
       {
         "name": "Kudrati Upchar Kendra",
-        "phone": "094262 12219",
+        "phone": "94262 12219",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11466,54 +10311,6 @@ window.providers = [
         "top_rated": "",
         "address": "RPWG+2W, 363650, Umiya Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJXyV7hWXVUDkRlfHXCMg2WLc"
-      },
-      {
-        "name": "Agariya Pharmacy & Wellness",
-        "phone": "099242 67484",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "1, prasant chember, 2, Baroi Rd, near agariya dental clinic, opp. mahavir super market, Suraj Nagar, Mundra, Baroi, Gujarat 370421, India",
-        "place_id": "ChIJeVdrlu7VUDkRvvrj0g-EsgM"
-      },
-      {
-        "name": "Chandratri Naturals Private Limited",
-        "phone": "076972 06625",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Jalaram society, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJAZsiOS3VUDkRvi1uJzVD7M0"
-      },
-      {
-        "name": "Girnari Ayurvedic Medical",
-        "phone": "099982 28677",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Alaknanda Society Rd, Alaknanda Nagar, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBU88y97VUDkRsF3Uz3zT1SM"
-      },
-      {
-        "name": "Jamadar Ayurvedic Farm",
-        "phone": "098256 53451",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Jamadar Farm, 234, Tal, Dhrab, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJs8SQklDVUDkR3nItsh2u8eQ"
       }
     ]
   },
@@ -11521,11 +10318,23 @@ window.providers = [
     "id": "battery",
     "name": "Battery",
     "icon": "🔋",
-    "gu_name": "Battery",
+    "gu_name": "બેટરી",
     "providers": [
       {
+        "name": "Exide Battery Store Jay Mogal Enterprise",
+        "phone": "96871 96877",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "comercial zone, new adani, port road, mansi cercel, Kapaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJTT2OmhXVUDkRrnGOuxRj5ZU"
+      },
+      {
         "name": "Amaron Pitstop - Amritlal Desai & Co",
-        "phone": "098252 25455",
+        "phone": "98252 25455",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11549,7 +10358,7 @@ window.providers = [
       },
       {
         "name": "I S Enterprise",
-        "phone": "098981 29627",
+        "phone": "98981 29627",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11561,7 +10370,7 @@ window.providers = [
       },
       {
         "name": "Radheshyam Enterprise",
-        "phone": "098790 57014",
+        "phone": "98790 57014",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11573,7 +10382,7 @@ window.providers = [
       },
       {
         "name": "Shradha Battery Sales & Service",
-        "phone": "098258 12644",
+        "phone": "98258 12644",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11585,7 +10394,7 @@ window.providers = [
       },
       {
         "name": "Shree Ganesh Enterprise",
-        "phone": "097020 72007",
+        "phone": "97020 72007",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11597,7 +10406,7 @@ window.providers = [
       },
       {
         "name": "Umiya Auto Electric",
-        "phone": "098793 27518",
+        "phone": "98793 27518",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11606,18 +10415,6 @@ window.providers = [
         "top_rated": "",
         "address": "Shakti Arcade, 01, Adani Port Road, Beraja, Mundra, Gujarat 370421, India",
         "place_id": "ChIJFe3buw3VUDkRC24t34qYtu0"
-      },
-      {
-        "name": "Exide Battery Store Jay Mogal Enterprise",
-        "phone": "096871 96877",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "comercial zone, new adani, port road, mansi cercel, Kapaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJTT2OmhXVUDkRrnGOuxRj5ZU"
       }
     ]
   },
@@ -11625,23 +10422,11 @@ window.providers = [
     "id": "beauty-products",
     "name": "Beauty products",
     "icon": "💄",
-    "gu_name": "Beauty products",
+    "gu_name": "બ્યુટી પ્રોડક્ટ્સ",
     "providers": [
       {
-        "name": "Beauty Care Cosmetics",
-        "phone": "091315 45350",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJYzcuWrPVUDkRAQq_LlCN9t8"
-      },
-      {
         "name": "Metro Family Saloon",
-        "phone": "098250 75981",
+        "phone": "98250 75981",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11653,7 +10438,7 @@ window.providers = [
       },
       {
         "name": "Mukaddar Beauty Salon & Makeover",
-        "phone": "081284 01126",
+        "phone": "81284 01126",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11664,8 +10449,20 @@ window.providers = [
         "place_id": "ChIJXYu94ovTUDkRjUYXj9bFM64"
       },
       {
+        "name": "Vaishali Chemist and Cosmetics",
+        "phone": "98252 57007",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "3, astaviyak complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJiWs2_JrVUDkRuPHpQNuF-m0"
+      },
+      {
         "name": "Rahi the World of Fashion",
-        "phone": "070160 08865",
+        "phone": "70160 08865",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11677,7 +10474,7 @@ window.providers = [
       },
       {
         "name": "Samudra Market Complex",
-        "phone": "099099 50454",
+        "phone": "99099 50454",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11688,16 +10485,16 @@ window.providers = [
         "place_id": "ChIJi8BcVdQqVzkR8h8Mu_ZYW1E"
       },
       {
-        "name": "Vaishali Chemist and Cosmetics",
-        "phone": "098252 57007",
+        "name": "Beauty Care Cosmetics",
+        "phone": "91315 45350",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "3, astaviyak complex, Baroi Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJiWs2_JrVUDkRuPHpQNuF-m0"
+        "address": "Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJYzcuWrPVUDkRAQq_LlCN9t8"
       }
     ]
   },
@@ -11705,23 +10502,11 @@ window.providers = [
     "id": "bike-dealers",
     "name": "Bike Dealers",
     "icon": "🏍️",
-    "gu_name": "Bike Dealers",
+    "gu_name": "બાઇક ડીલર",
     "providers": [
       {
-        "name": "Aryan Auto Consultant",
-        "phone": "098250 95190",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 1, Maruti Darshan Complex, near BOI ATM, Umiya Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFfXzchPVUDkRGy2962cSuAo"
-      },
-      {
         "name": "City Bike Point",
-        "phone": "073595 14034",
+        "phone": "73595 14034",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11732,20 +10517,8 @@ window.providers = [
         "place_id": "ChIJbRExYYzTUDkRU4vWyEXc66I"
       },
       {
-        "name": "Hem Enterprise EV Bike Showroom",
-        "phone": "098795 73177",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "VJGJ+WPW, Bhujpur Rd, Bhujpur, Moti Bhujpar, Gujarat 370405, India",
-        "place_id": "ChIJI6JlRQArUTkRZdFXvmRegdE"
-      },
-      {
         "name": "Hitesh Auto Garage",
-        "phone": "099242 58009",
+        "phone": "99242 58009",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11756,32 +10529,8 @@ window.providers = [
         "place_id": "ChIJjXJ47OTUUDkRhtbZWu6SjGI"
       },
       {
-        "name": "Rishabh Tyres (Mundra)",
-        "phone": "078746 36199",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground floor, Singapore city building, 6,7, Survey number 199/2, B/s The Fern Residency Hotel, Plot number 5, Zero point road, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJKTegCw7VUDkRsHo0KMEUUWU"
-      },
-      {
-        "name": "Royal Enfield Showroom - Pm Autolink",
-        "phone": "096197 65688",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No 5, Sonal Dham Revenue, Survey No 138, 3, Nana Kapaya Rd, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJKyS4ge3VUDkRkCwmcGYBdVA"
-      },
-      {
         "name": "Shahid Bike Sarvice Center",
-        "phone": "091428 77220",
+        "phone": "91428 77220",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11792,8 +10541,56 @@ window.providers = [
         "place_id": "ChIJnZEvGADVUDkRb1NyAuC25nM"
       },
       {
+        "name": "Aryan Auto Consultant",
+        "phone": "98250 95190",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 1, Maruti Darshan Complex, near BOI ATM, Umiya Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJFfXzchPVUDkRGy2962cSuAo"
+      },
+      {
+        "name": "Rishabh Tyres (Mundra)",
+        "phone": "78746 36199",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Ground floor, Singapore city building, 6,7, Survey number 199/2, B/s The Fern Residency Hotel, Plot number 5, Zero point road, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKTegCw7VUDkRsHo0KMEUUWU"
+      },
+      {
+        "name": "Hem Enterprise EV Bike Showroom",
+        "phone": "98795 73177",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "VJGJ+WPW, Bhujpur Rd, Bhujpur, Moti Bhujpar, Gujarat 370405, India",
+        "place_id": "ChIJI6JlRQArUTkRZdFXvmRegdE"
+      },
+      {
+        "name": "Royal Enfield Showroom - Pm Autolink",
+        "phone": "96197 65688",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Plot No 5, Sonal Dham Revenue, Survey No 138, 3, Nana Kapaya Rd, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJKyS4ge3VUDkRkCwmcGYBdVA"
+      },
+      {
         "name": "Yuva Auto Tvs - Mahavir Nagar",
-        "phone": "08071 406 939",
+        "phone": "8071 406 939",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11805,7 +10602,7 @@ window.providers = [
       },
       {
         "name": "Maruti Suzuki Arena (Bm Autolink, Kutch, Nanakapaya)",
-        "phone": "080 3746 0340",
+        "phone": "80 3746 0340",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11821,11 +10618,11 @@ window.providers = [
     "id": "curtains",
     "name": "Curtains",
     "icon": "🪟",
-    "gu_name": "Curtains",
+    "gu_name": "પડદા",
     "providers": [
       {
         "name": "Shree Hari Furnishing",
-        "phone": "099094 98036",
+        "phone": "99094 98036",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11841,11 +10638,11 @@ window.providers = [
     "id": "electronic-parts",
     "name": "Electronic Parts",
     "icon": "🔌",
-    "gu_name": "Electronic Parts",
+    "gu_name": "ઇલેક્ટ્રોનિક પાર્ટ્સ",
     "providers": [
       {
         "name": "Afrin Radiators",
-        "phone": "090656 77786",
+        "phone": "90656 77786",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11857,7 +10654,7 @@ window.providers = [
       },
       {
         "name": "Classic Enterprise",
-        "phone": "097261 50722",
+        "phone": "97261 50722",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11868,32 +10665,8 @@ window.providers = [
         "place_id": "ChIJOf3sGT_VUDkRNum_LFYrHms"
       },
       {
-        "name": "Dhanlaxmi Auto Electric Parts",
-        "phone": "081416 40060",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No.08, Satar Complex, Adani Port Road, near Leland Showroom, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJdWvt3-7VUDkRdeXyGUFJrT4"
-      },
-      {
-        "name": "Janta Auto Center",
-        "phone": "097266 89689",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "beside Diamond Machinery, near Bus Stand, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJTVUJ-5zVUDkRnm3ODhYSHB4"
-      },
-      {
         "name": "Jay Mogal Enterprises",
-        "phone": "093169 53036",
+        "phone": "93169 53036",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -11904,152 +10677,8 @@ window.providers = [
         "place_id": "ChIJ31pxBUzVUDkR3kLH98pneCg"
       },
       {
-        "name": "Mundra Enterprise",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot no 1 Opp DAV Adani School Mundra Highway Nanakapaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJj9U1ByLVUDkRbcpb8KJs0r4"
-      },
-      {
-        "name": "New Safari Auto Parts",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ganghara, RPRF+4J2 Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJZ4sy6hTVUDkR8LAlT5Q1xBI"
-      },
-      {
-        "name": "Shree Ashapura Automobiles",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPW4+282, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJhdh5lxbVUDkRU8iWAyCQwjY"
-      },
-      {
-        "name": "Swastik Corporation",
-        "phone": "094097 47668",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sadguru Empire adani port road mundra, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJyVbccjbVUDkR3HaRyA6NpWg"
-      },
-      {
-        "name": "Diamond Auto Parts",
-        "phone": "094277 67237",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no-7, Mahavir Complex, wing-a, old port road, Vardhaman Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJXy4PwOTUUDkRwH3VMkoUdgI"
-      },
-      {
-        "name": "Diamond Machinery Auto Parts Store",
-        "phone": "094269 97783",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Station Road, opp. Marine House, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJjy0NJZ7VUDkRHuqwRo6d1MQ"
-      },
-      {
-        "name": "Gujarat Auto Parts Mundra",
-        "phone": "095589 90417",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Aayush hospital complex, Nana Kapaya Rd, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJNbKgr33VUDkR-pVZyU4JzC8"
-      },
-      {
-        "name": "Raj Auto Agency",
-        "phone": "096381 68240",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near Rajputsamajvadi Adarsh Tower, Bus Stand, Road, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJD1MYw0bVUDkRfX2seZK-6_k"
-      },
-      {
-        "name": "Shree Siddhi Vinyak Auto Electric",
-        "phone": "099791 06463",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQ3+64J, opp. Cera Centre, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ_xoJIPDVUDkRhOuGVUpyRio"
-      },
-      {
-        "name": "Shree Sonal Shakti Automobiles",
-        "phone": "099096 04227",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 17, Ashok Vatika Complex, Adani Port Road, near Rasapir Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJLfQcqq_VUDkRcEioauVJea0"
-      },
-      {
-        "name": "Shreeji Auto Parts",
-        "phone": "090812 62696",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shreeji Auto Zero Point, Beraja, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJweqcFDfVUDkREdv9T3uTaAM"
-      },
-      {
-        "name": "Electronics Point",
-        "phone": "087583 36493",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "shop N.6, Namenath complex, A wing, Mundra - Bhuj Rd, new, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJEYIKNgDVUDkR0uDLm0Y-ru0"
-      },
-      {
         "name": "Malan Mobile& Electronic",
-        "phone": "089802 44340",
+        "phone": "89802 44340",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12058,6 +10687,18 @@ window.providers = [
         "top_rated": "",
         "address": "Shop No 6, opp. Bansidhar Hotel, Shakti Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJU14RdgLVUDkR48wti88P_nc"
+      },
+      {
+        "name": "Swastik Corporation",
+        "phone": "94097 47668",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Sadguru Empire adani port road mundra, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJyVbccjbVUDkR3HaRyA6NpWg"
       }
     ]
   },
@@ -12065,11 +10706,11 @@ window.providers = [
     "id": "furniture",
     "name": "Furniture",
     "icon": "🛋️",
-    "gu_name": "Furniture",
+    "gu_name": "ફર્નિચર",
     "providers": [
       {
         "name": "A One Furnishing",
-        "phone": "087330 98118",
+        "phone": "87330 98118",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12080,8 +10721,20 @@ window.providers = [
         "place_id": "ChIJ8W2z9qXVUDkRKSe_byacueY"
       },
       {
+        "name": "Furniture Wala",
+        "phone": "91063 20723",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 2, Baroi Rd, opp. SBI Bank, near Swami Narayan Temple, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ_6x_ZH7VUDkRznx9FHuKhAQ"
+      },
+      {
         "name": "Furniture Zone Mundra || Best Furniture Shop , Office and Home Furniture Shop, Best Furniture Showroom",
-        "phone": "090670 73750",
+        "phone": "90670 73750",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12092,20 +10745,20 @@ window.providers = [
         "place_id": "ChIJ8SFEOfLUUDkR63jy3hDPflg"
       },
       {
-        "name": "Jalaram Furniture",
-        "phone": "090670 73750",
+        "name": "Harihar Hardware & Plywood",
+        "phone": "99254 27138",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Baroi Rd, near Axis Bank, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJRe_U9PHUUDkRcOw2Nr0k2vk"
+        "address": "Shuyans plaza, Baroi Rd, near Axis Bank Branch, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJY5L9DvDUUDkRYqHSUX0EuS4"
       },
       {
         "name": "Mundra Bedding Works",
-        "phone": "084011 63060",
+        "phone": "84011 63060",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12117,7 +10770,7 @@ window.providers = [
       },
       {
         "name": "Mundra Furniture",
-        "phone": "098981 57586",
+        "phone": "98981 57586",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12129,7 +10782,7 @@ window.providers = [
       },
       {
         "name": "Mundra Sofa Repair",
-        "phone": "097279 98599",
+        "phone": "97279 98599",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12141,7 +10794,7 @@ window.providers = [
       },
       {
         "name": "Parmar Seat Cover Mundra",
-        "phone": "098982 53494",
+        "phone": "98982 53494",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12152,8 +10805,20 @@ window.providers = [
         "place_id": "ChIJ4xFo1-nVUDkRHs9iKqxDKcs"
       },
       {
+        "name": "Pitroda Furniture - Best Furniture Showroom , Best Home Decor , Best Furniture Shop & Store Mundra",
+        "phone": "94271 33147",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Plot No. 18, Pitroda Arcade, Harsha Nagar, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJSR6L6_HUUDkRh_8DdgD-pGQ"
+      },
+      {
         "name": "Pramukh Furnishing",
-        "phone": "097371 86974",
+        "phone": "97371 86974",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12164,20 +10829,8 @@ window.providers = [
         "place_id": "ChIJHQx0j3TVUDkRcsTgqNgos04"
       },
       {
-        "name": "Sleepwell Shoppe - Ganghara, Mundra",
-        "phone": "080 4698 5647",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Star Furniture, ST Station Road, opposite Mundra Police Station, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJcU4Et2DVUDkRg6GegPb7ELk"
-      },
-      {
         "name": "Star Furniture - Modular Furniture, Furniture Shop, Furniture Manufacturer, Office and Home Furniture",
-        "phone": "099980 12860",
+        "phone": "99980 12860",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12189,7 +10842,7 @@ window.providers = [
       },
       {
         "name": "Zinat Enterprise",
-        "phone": "084605 68460",
+        "phone": "84605 68460",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12205,11 +10858,11 @@ window.providers = [
     "id": "game-zone",
     "name": "Game Zone",
     "icon": "🎮",
-    "gu_name": "Game Zone",
+    "gu_name": "ગેમ ઝોન",
     "providers": [
       {
         "name": "Connplex Cinemas - Mundra",
-        "phone": "092130 05203",
+        "phone": "92130 05203",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12220,32 +10873,8 @@ window.providers = [
         "place_id": "ChIJb5aLEQDVUDkRGi5dr2a_eCA"
       },
       {
-        "name": "Malik Da N Joy World",
-        "phone": "095589 27711",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ8RbXYBTVUDkRyRWTecVqEnA"
-      },
-      {
-        "name": "Om Orbit",
-        "phone": "02838 224 455",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Aradhya nova, Om Orbit, Adani Port Road, Shakti Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ4-bdfAXVUDkRgke8D5_oh_0"
-      },
-      {
         "name": "Play Port",
-        "phone": "070413 34830",
+        "phone": "70413 34830",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12261,7 +10890,7 @@ window.providers = [
     "id": "gas-distribution-services",
     "name": "Gas Distribution Services",
     "icon": "🛢️",
-    "gu_name": "Gas Distribution Services",
+    "gu_name": "ગેસ વિતરણ સેવા",
     "providers": [
       {
         "name": "Arun Gas Service (Hp Gas)",
@@ -12277,7 +10906,7 @@ window.providers = [
       },
       {
         "name": "Indane - Maheshwar",
-        "phone": "099138 89090",
+        "phone": "99138 89090",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12289,7 +10918,7 @@ window.providers = [
       },
       {
         "name": "J K Gas Repair",
-        "phone": "098254 45959",
+        "phone": "98254 45959",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12301,7 +10930,7 @@ window.providers = [
       },
       {
         "name": "J.d.gas Agency",
-        "phone": "089804 33533",
+        "phone": "89804 33533",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12313,7 +10942,7 @@ window.providers = [
       },
       {
         "name": "Jio-bp",
-        "phone": "099740 13879",
+        "phone": "99740 13879",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12324,20 +10953,8 @@ window.providers = [
         "place_id": "ChIJrWEfaADVUDkRJN6CtA278kk"
       },
       {
-        "name": "Lpg Godown Nirmal Gas Service",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No. 27,28,29 Gayatry Garden Vill, Nana Kapaya Rd, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJqbyzBNPVUDkR_IqJmbhlcCs"
-      },
-      {
         "name": "Nirmal Gas Service",
-        "phone": "099250 46215",
+        "phone": "99250 46215",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12349,7 +10966,7 @@ window.providers = [
       },
       {
         "name": "R a G Gas Service",
-        "phone": "099251 58904",
+        "phone": "99251 58904",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12358,18 +10975,6 @@ window.providers = [
         "top_rated": "",
         "address": "Momay park, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJcU7MrivVUDkRS9utYZlyE5o"
-      },
-      {
-        "name": "Rk Gas World",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mundra, Gujarat 370421, India",
-        "place_id": "ChIJP5YXOgDVUDkRVahn5TIbMaU"
       }
     ]
   },
@@ -12377,23 +10982,11 @@ window.providers = [
     "id": "plywood-sunmaica-store",
     "name": "Plywood & Sunmaica Store",
     "icon": "🪵",
-    "gu_name": "Plywood & Sunmaica Store",
+    "gu_name": "પ્લાયવુડ અને સનમાઇકા",
     "providers": [
       {
-        "name": "Kraft",
-        "phone": "081698 58569",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 9 A wing nemnath complex, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ4-6JJZDVUDkRHKH-3HdYP7s"
-      },
-      {
         "name": "Ply Shopee",
-        "phone": "098257 58189",
+        "phone": "98257 58189",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12402,6 +10995,18 @@ window.providers = [
         "top_rated": "",
         "address": "Work, Baroi Rd, Mahavir Nagar, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
         "place_id": "ChIJS70qa_DUUDkRY8BgGWRNTHs"
+      },
+      {
+        "name": "Kraft",
+        "phone": "81698 58569",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 9 A wing nemnath complex, Sukhpar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ4-6JJZDVUDkRHKH-3HdYP7s"
       }
     ]
   },
@@ -12409,11 +11014,23 @@ window.providers = [
     "id": "skin-specialist",
     "name": "Skin Specialist",
     "icon": "🧴",
-    "gu_name": "Skin Specialist",
+    "gu_name": "ચામડીના નિષ્ણાત",
     "providers": [
       {
+        "name": "Dr.seema Sharma Homeo Wellness & Cosmetology Clinic",
+        "phone": "63955 30719",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 20, shantivan complex, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJoWfjDdzVUDkRYLbDZdmhNYk"
+      },
+      {
         "name": "Shivansh Skin Clinic",
-        "phone": "081601 20621",
+        "phone": "81601 20621",
         "area": "Mundra",
         "tags": [
           "Dermatologist",
@@ -12430,20 +11047,8 @@ window.providers = [
         "place_id": "ChIJi_4p7tXVUDkRFTpSwHpGQfQ"
       },
       {
-        "name": "Dr.seema Sharma Homeo Wellness & Cosmetology Clinic",
-        "phone": "063955 30719",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 20, shantivan complex, Shantivan Colony, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJoWfjDdzVUDkRYLbDZdmhNYk"
-      },
-      {
         "name": "Shivay Clinic",
-        "phone": "093273 02702",
+        "phone": "93273 02702",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12456,14 +11061,34 @@ window.providers = [
     ]
   },
   {
+    "id": "spa",
+    "name": "Spa",
+    "icon": "💆",
+    "gu_name": "સ્પા",
+    "providers": [
+      {
+        "name": "Great Body Spa",
+        "phone": "84018 42137",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shakti Nagar road, near Bansidhar hotel, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJsX4xFJnVUDkRKDaIUaSepjA"
+      }
+    ]
+  },
+  {
     "id": "tractors",
     "name": "Tractors",
     "icon": "🚜",
-    "gu_name": "Tractors",
+    "gu_name": "ટ્રેક્ટર",
     "providers": [
       {
         "name": "Mahindra Tractors - Murlidhar Tractors",
-        "phone": "08071 639 267",
+        "phone": "8071 639 267",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12474,8 +11099,20 @@ window.providers = [
         "place_id": "ChIJ456marlqVzkRSZ-D-lqexfM"
       },
       {
+        "name": "Tata Motors Commercial Vehicle Dealer - Cargo Motors Pvt Ltd",
+        "phone": "63851 90745",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Plot No 74/75 & 76, GIDC Industrial Estate, Mundra, Dhrub, Gujarat 370421, India",
+        "place_id": "ChIJ8WSmfkzVUDkR2gS31dhSIDc"
+      },
+      {
         "name": "Mundra Tractors and Machinery",
-        "phone": "088713 45690",
+        "phone": "88713 45690",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12487,7 +11124,7 @@ window.providers = [
       },
       {
         "name": "Murlidhar Tractor Sonalika",
-        "phone": "098253 77730",
+        "phone": "98253 77730",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12496,18 +11133,6 @@ window.providers = [
         "top_rated": "",
         "address": "Gundala Rd, Baroi, Mundra, Gujarat 370421, India",
         "place_id": "ChIJo7o60krVUDkReBrLmbHS_HE"
-      },
-      {
-        "name": "Tata Motors Commercial Vehicle Dealer - Cargo Motors Pvt Ltd",
-        "phone": "063851 90745",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No 74/75 & 76, GIDC Industrial Estate, Mundra, Dhrub, Gujarat 370421, India",
-        "place_id": "ChIJ8WSmfkzVUDkR2gS31dhSIDc"
       }
     ]
   },
@@ -12515,59 +11140,11 @@ window.providers = [
     "id": "trailers",
     "name": "Trailers",
     "icon": "🚛",
-    "gu_name": "Trailers",
+    "gu_name": "ટ્રેલર",
     "providers": [
       {
-        "name": "Ajanta Transport Co",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQ4+P84, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJFxs4JP_VUDkRDK6V7jQ3Vfs"
-      },
-      {
-        "name": "Deepa Ledis Trailer",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPMG+XXJ, Vardhaman Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJy8baHgDVUDkRHy-4FIs4z-4"
-      },
-      {
-        "name": "Guru Kripa Trailer Services",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RMCR+45Q, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJA1BpaQDVUDkR1nXkBqZbQ14"
-      },
-      {
-        "name": "Jai Ambe Transmovers Pvt Ltd",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Nana Kapaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJ775iMnzVUDkRQvrNVe_7nlo"
-      },
-      {
         "name": "Khan Auto Head Service",
-        "phone": "070164 92654",
+        "phone": "70164 92654",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12578,32 +11155,8 @@ window.providers = [
         "place_id": "ChIJWdDkGH7VUDkRLj-Nj2KGRD8"
       },
       {
-        "name": "Mahadev Road Cariear",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "New Port Road, near, Shantivan Colony, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJ2d9G3JvVUDkR9WcNqq50Rgk"
-      },
-      {
-        "name": "Mundra Roadlines",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no10 star park, near mundra weigh bridge adani port new haighway rashapir circle, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJqVfnyKPVUDkRjrlA_t89muA"
-      },
-      {
         "name": "Rapid Crane Pvt Ltd.",
-        "phone": "096387 47854",
+        "phone": "96387 47854",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12615,7 +11168,7 @@ window.providers = [
       },
       {
         "name": "Saturn Global Terminal Pvt Ltd",
-        "phone": "095376 58149",
+        "phone": "95376 58149",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12626,20 +11179,8 @@ window.providers = [
         "place_id": "ChIJmaxzulLVVjkR9AX06SyI-H4"
       },
       {
-        "name": "Shyam Enterprise",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No. 10, Shahi Park, Rashapir Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJdYHxOzLVUDkRtILu0mMInDI"
-      },
-      {
         "name": "Sss Sai Logistics",
-        "phone": "090990 79444",
+        "phone": "90990 79444",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12655,11 +11196,11 @@ window.providers = [
     "id": "transport",
     "name": "Transport",
     "icon": "🚚",
-    "gu_name": "Transport",
+    "gu_name": "ટ્રાન્સપોર્ટ",
     "providers": [
       {
         "name": "All India Cargo Packers and Movers Mundra",
-        "phone": "084900 14101",
+        "phone": "84900 14101",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12671,7 +11212,7 @@ window.providers = [
       },
       {
         "name": "Bhavna Roadways",
-        "phone": "098985 00468",
+        "phone": "98985 00468",
         "area": "Mundra",
         "tags": [
           "Mundra to Mumbai",
@@ -12686,7 +11227,7 @@ window.providers = [
       },
       {
         "name": "Jay Bhawani Road Carriers",
-        "phone": "098242 88803",
+        "phone": "98242 88803",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12698,7 +11239,7 @@ window.providers = [
       },
       {
         "name": "Jay Shakti Roadlines",
-        "phone": "097264 09999",
+        "phone": "97264 09999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12710,7 +11251,7 @@ window.providers = [
       },
       {
         "name": "Kuber Packers and Movers",
-        "phone": "091577 85549",
+        "phone": "91577 85549",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12722,7 +11263,7 @@ window.providers = [
       },
       {
         "name": "Lalji Mulji Transport Co.",
-        "phone": "094272 67730",
+        "phone": "94272 67730",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12734,7 +11275,7 @@ window.providers = [
       },
       {
         "name": "Mundra Packers and Movers",
-        "phone": "081411 48770",
+        "phone": "81411 48770",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12746,7 +11287,7 @@ window.providers = [
       },
       {
         "name": "Mundra Transport",
-        "phone": "090233 42533",
+        "phone": "90233 42533",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12758,7 +11299,7 @@ window.providers = [
       },
       {
         "name": "Rhea Logistics",
-        "phone": "096877 77805",
+        "phone": "96877 77805",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12770,7 +11311,7 @@ window.providers = [
       },
       {
         "name": "Shree Sai Relocation Packers and Movers",
-        "phone": "092271 66601",
+        "phone": "92271 66601",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12801,11 +11342,11 @@ window.providers = [
     "id": "tyres",
     "name": "Tyres",
     "icon": "🛞",
-    "gu_name": "Tyres",
+    "gu_name": "ટાયર",
     "providers": [
       {
         "name": "Alam Bhai Tyre Puncture Service",
-        "phone": "084692 32362",
+        "phone": "84692 32362",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12816,44 +11357,8 @@ window.providers = [
         "place_id": "ChIJjY2vxl3VUDkR_kJlZpsoUbI"
       },
       {
-        "name": "Janta Tyre Puncture",
-        "phone": "099095 39613",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Bus Stand, Gandhidham - Mundra Hwy, near Baroi, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ_wtUlxzVUDkRkyZPAwJwsGo"
-      },
-      {
-        "name": "Kgn Tyre Puncture Service",
-        "phone": "079704 45700",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Rashapir Circle, near Ashok Leyland Showroom, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJX5jcpvrVUDkRLE7Fs7cmTyY"
-      },
-      {
-        "name": "Shree Momay Krupa Tyre Puncture Jm",
-        "phone": "099136 21047",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Road, near Bus Stand, Jarpara, Gujarat 370405, India",
-        "place_id": "ChIJfckp1sErUTkRHcSOknYf_XU"
-      },
-      {
         "name": "Apollo Tyres Cv Zone - Shree Ravechi Tyre",
-        "phone": "098795 21357",
+        "phone": "98795 21357",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12865,7 +11370,7 @@ window.providers = [
       },
       {
         "name": "Ashirwad Tyre - Jk Tyre Truck Wheel",
-        "phone": "099788 35636",
+        "phone": "99788 35636",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12877,7 +11382,7 @@ window.providers = [
       },
       {
         "name": "Bharat Tyre Puncture Works",
-        "phone": "098797 64092",
+        "phone": "98797 64092",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12888,8 +11393,20 @@ window.providers = [
         "place_id": "ChIJL0fvOgDVUDkRhgU2-Dbo4wE"
       },
       {
+        "name": "Janta Tyre Puncture",
+        "phone": "99095 39613",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bus Stand, Gandhidham - Mundra Hwy, near Baroi, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ_wtUlxzVUDkRkyZPAwJwsGo"
+      },
+      {
         "name": "Jk Tyre Xpress Wheels, Ashirwad Tyres",
-        "phone": "096196 54674",
+        "phone": "96196 54674",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12900,8 +11417,20 @@ window.providers = [
         "place_id": "ChIJQZpPy8XVUDkRgWmsSkfBxRU"
       },
       {
+        "name": "Kgn Tyre Puncture Service",
+        "phone": "79704 45700",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Rashapir Circle, near Ashok Leyland Showroom, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJX5jcpvrVUDkRLE7Fs7cmTyY"
+      },
+      {
         "name": "Rishabh Tyres (Mundra)",
-        "phone": "078746 36199",
+        "phone": "78746 36199",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12912,8 +11441,20 @@ window.providers = [
         "place_id": "ChIJKTegCw7VUDkRsHo0KMEUUWU"
       },
       {
+        "name": "Shree Momay Krupa Tyre Puncture Jm",
+        "phone": "99136 21047",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Road, near Bus Stand, Jarpara, Gujarat 370405, India",
+        "place_id": "ChIJfckp1sErUTkRHcSOknYf_XU"
+      },
+      {
         "name": "Shree Rangani Tyres & Auto Spa",
-        "phone": "087582 39437",
+        "phone": "87582 39437",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12932,8 +11473,32 @@ window.providers = [
     "gu_name": "મેરેજ હોલ",
     "providers": [
       {
+        "name": "Umiyaji Dining Hall Mundra",
+        "phone": "99575 55552",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Zero Point, Hotel Center Palace, Adani Port Road, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJwZCyZAXVUDkRtbuJt8KIr4w"
+      },
+      {
+        "name": "The Village Resort",
+        "phone": "73837 76520",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Om corner, behind alliance hospital, opp. to Hotel sapphire, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJ-98iWwfVUDkRO_LtsKMK3gk"
+      },
+      {
         "name": "Hazrat Shah Murad Bukhari Dargah R.a.",
-        "phone": "099784 78692",
+        "phone": "99784 78692",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12945,7 +11510,7 @@ window.providers = [
       },
       {
         "name": "Kb Banquet Hall",
-        "phone": "074339 42173",
+        "phone": "74339 42173",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -12954,30 +11519,6 @@ window.providers = [
         "top_rated": "",
         "address": "RPVP+4HR, Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
         "place_id": "ChIJPVvibQDVUDkRwmtTQ8KbJT8"
-      },
-      {
-        "name": "The Village Resort",
-        "phone": "073837 76520",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Om corner, behind alliance hospital, opp. to Hotel sapphire, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJ-98iWwfVUDkRO_LtsKMK3gk"
-      },
-      {
-        "name": "Umiyaji Dining Hall Mundra",
-        "phone": "099575 55552",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Zero Point, Hotel Center Palace, Adani Port Road, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJwZCyZAXVUDkRtbuJt8KIr4w"
       }
     ]
   },
@@ -12989,7 +11530,7 @@ window.providers = [
     "providers": [
       {
         "name": "Adeeti Fitness Zone",
-        "phone": "098790 20842",
+        "phone": "98790 20842",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13001,7 +11542,7 @@ window.providers = [
       },
       {
         "name": "Fame Fitness",
-        "phone": "084695 80028",
+        "phone": "84695 80028",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13012,20 +11553,8 @@ window.providers = [
         "place_id": "ChIJ8cshHQDVUDkRsz5YjEZeuV8"
       },
       {
-        "name": "Great Body Spa",
-        "phone": "084018 42137",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shakti Nagar road, near Bansidhar hotel, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJsX4xFJnVUDkRKDaIUaSepjA"
-      },
-      {
         "name": "Ira Fitness Studio",
-        "phone": "079906 74894",
+        "phone": "79906 74894",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13037,7 +11566,7 @@ window.providers = [
       },
       {
         "name": "Power Gym Fitness and Health",
-        "phone": "089806 86744",
+        "phone": "89806 86744",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13049,7 +11578,7 @@ window.providers = [
       },
       {
         "name": "S12 Fitness Gym",
-        "phone": "099986 15208",
+        "phone": "99986 15208",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13061,7 +11590,7 @@ window.providers = [
       },
       {
         "name": "Sadguru Greens",
-        "phone": "098253 04952",
+        "phone": "98253 04952",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13073,7 +11602,7 @@ window.providers = [
       },
       {
         "name": "Step in Family Saloon",
-        "phone": "099090 70900",
+        "phone": "99090 70900",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13085,7 +11614,7 @@ window.providers = [
       },
       {
         "name": "Ten 11 Fitness",
-        "phone": "099988 28236",
+        "phone": "99988 28236",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13105,7 +11634,7 @@ window.providers = [
     "providers": [
       {
         "name": "Meraki - the Unisex Salon",
-        "phone": "075730 78788",
+        "phone": "75730 78788",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13120,12 +11649,12 @@ window.providers = [
   {
     "id": "acupressure",
     "name": "Acupressure",
-    "icon": "📌",
-    "gu_name": "Acupressure",
+    "icon": "🖐️",
+    "gu_name": "એક્યુપ્રેશર",
     "providers": [
       {
         "name": "Shri Laxmichand Manekchand Charitable Trust",
-        "phone": "093286 60176",
+        "phone": "93286 60176",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13141,11 +11670,11 @@ window.providers = [
     "id": "acting-drama",
     "name": "Acting & Drama",
     "icon": "🎭",
-    "gu_name": "Acting & Drama",
+    "gu_name": "અભિનય અને નાટક",
     "providers": [
       {
         "name": "Akshat Drama Group",
-        "phone": "081281 06354",
+        "phone": "81281 06354",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13157,7 +11686,7 @@ window.providers = [
       },
       {
         "name": "Atman Theatre School",
-        "phone": "084908 62355",
+        "phone": "84908 62355",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13169,7 +11698,7 @@ window.providers = [
       },
       {
         "name": "Nem Arts & Acting Institute",
-        "phone": "099983 28280",
+        "phone": "99983 28280",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13193,7 +11722,7 @@ window.providers = [
       },
       {
         "name": "Rangayan Theatre & Acting Workshop",
-        "phone": "086488 88848",
+        "phone": "86488 88848",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13208,12 +11737,12 @@ window.providers = [
   {
     "id": "advertising-agency",
     "name": "Advertising Agency",
-    "icon": "📌",
-    "gu_name": "Advertising Agency",
+    "icon": "📢",
+    "gu_name": "એડવર્ટાઇઝિંગ એજન્સી",
     "providers": [
       {
         "name": "Plots Perfect",
-        "phone": "099256 18683",
+        "phone": "99256 18683",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13229,11 +11758,11 @@ window.providers = [
     "id": "borewell",
     "name": "Borewell",
     "icon": "⛏️",
-    "gu_name": "Borewell",
+    "gu_name": "બોરવેલ",
     "providers": [
       {
         "name": "Aashapura Plambing Mundra",
-        "phone": "081418 18341",
+        "phone": "81418 18341",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13249,11 +11778,11 @@ window.providers = [
     "id": "car-ac",
     "name": "Car AC",
     "icon": "❄️",
-    "gu_name": "Car AC",
+    "gu_name": "કાર એસી",
     "providers": [
       {
         "name": "Gulshan Auto Electric",
-        "phone": "074339 59612",
+        "phone": "74339 59612",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13265,7 +11794,7 @@ window.providers = [
       },
       {
         "name": "Maa Uma Car AC",
-        "phone": "084693 30064",
+        "phone": "84693 30064",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13277,7 +11806,7 @@ window.providers = [
       },
       {
         "name": "Umiya Car AC",
-        "phone": "095379 03034",
+        "phone": "95379 03034",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13293,23 +11822,23 @@ window.providers = [
     "id": "car-wash",
     "name": "Car Wash",
     "icon": "🚿",
-    "gu_name": "Car Wash",
+    "gu_name": "કાર વોશ",
     "providers": [
       {
-        "name": "Bharat Service Station",
-        "phone": "076238 35129",
+        "name": "Shree Rangani Tyres & Auto Spa",
+        "phone": "87582 39437",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Gundala Rd, near Bus Stand, Mundra, Sadau, Gujarat 370421, India",
-        "place_id": "ChIJwThHbLLVUDkRWUF11OwidVs"
+        "address": "Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJdYbdwiPVUDkRZtXTpDeUBNo"
       },
       {
         "name": "Castrol Auto Service - Shreenathji Motors",
-        "phone": "094267 89101",
+        "phone": "94267 89101",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13320,8 +11849,44 @@ window.providers = [
         "place_id": "ChIJW1s05X3VUDkRAQ06aSKFxZM"
       },
       {
+        "name": "Shreenathji Motors",
+        "phone": "91042 48048",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Plot No 9, Muskan City, Nanakpaya, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJB3rHSOfVUDkRzPWK38RPRaI"
+      },
+      {
+        "name": "Neha Auto Garage",
+        "phone": "99041 50697",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "New, Mundra Rd, near Shakti Nagar Circle, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJxVnm8dXVUDkR85-EtUof_M8"
+      },
+      {
+        "name": "Bharat Service Station",
+        "phone": "76238 35129",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Gundala Rd, near Bus Stand, Mundra, Sadau, Gujarat 370421, India",
+        "place_id": "ChIJwThHbLLVUDkRWUF11OwidVs"
+      },
+      {
         "name": "Chamunda Washing Centre",
-        "phone": "099091 70242",
+        "phone": "99091 70242",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13333,7 +11898,7 @@ window.providers = [
       },
       {
         "name": "Gloss Garage",
-        "phone": "095742 77610",
+        "phone": "95742 77610",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13345,7 +11910,7 @@ window.providers = [
       },
       {
         "name": "Momai Service Station",
-        "phone": "082385 37080",
+        "phone": "82385 37080",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13356,20 +11921,8 @@ window.providers = [
         "place_id": "ChIJnXJLPwDVUDkRGsuw4mjLsZE"
       },
       {
-        "name": "Neha Auto Garage",
-        "phone": "099041 50697",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "New, Mundra Rd, near Shakti Nagar Circle, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJxVnm8dXVUDkR85-EtUof_M8"
-      },
-      {
         "name": "New Bharat Service Station",
-        "phone": "081608 31787",
+        "phone": "81608 31787",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13378,54 +11931,30 @@ window.providers = [
         "top_rated": "",
         "address": "Bharat Service Station, New, Chokdi Port Road, Pragpar, Mundra, Gujarat 370415, India",
         "place_id": "ChIJKwDeCavXUDkR1sZwGvmbpvQ"
-      },
-      {
-        "name": "Shree Rangani Tyres & Auto Spa",
-        "phone": "087582 39437",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJdYbdwiPVUDkRZtXTpDeUBNo"
-      },
-      {
-        "name": "Shreenathji Motors",
-        "phone": "091042 48048",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No 9, Muskan City, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJB3rHSOfVUDkRzPWK38RPRaI"
       }
     ]
   },
   {
     "id": "coaching-classes-tuition",
     "name": "Coaching Classes & Tuition",
-    "icon": "📌",
-    "gu_name": "Coaching Classes & Tuition",
+    "icon": "🎓",
+    "gu_name": "કોચિંગ ક્લાસ અને ટ્યુશન",
     "providers": [
       {
-        "name": "Able Tuition Classes",
-        "phone": "",
+        "name": "Global Academy",
+        "phone": "9904733644",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "RPXF+6FM, Umiya Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJRSkBEADVUDkRjhQ4aropAgw"
+        "address": "101, 1st Floor, Center Point Complex, Behind Bus Station Mundra Kutch",
+        "place_id": ""
       },
       {
         "name": "Bright Future Academy",
-        "phone": "063590 50398",
+        "phone": "63590 50398",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13436,44 +11965,8 @@ window.providers = [
         "place_id": "ChIJE_9o4kjVUDkR_fcw6ph4cqA"
       },
       {
-        "name": "Bright Future Academy",
-        "phone": "063590 50398",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "VP2J+M8, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJMTwSS_pD1EsRtlvSFD6nnc4"
-      },
-      {
-        "name": "Bright Future Academy Branch 1",
-        "phone": "063590 50398",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPQJ+5XP, St Xavier School Rd, Hinglaj Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3SvMaQDVUDkR8HgCjU9tyW0"
-      },
-      {
-        "name": "Bright Future Academy Branch 2",
-        "phone": "063590 50398",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "opposite khetarpar mandir, Hinglaj Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJHYtjlYTVUDkR_ioAnYF3WHY"
-      },
-      {
         "name": "Career Coaching Classes, Mundra",
-        "phone": "082388 68889",
+        "phone": "82388 68889",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13484,32 +11977,8 @@ window.providers = [
         "place_id": "ChIJP1zL9VPVUDkRFlxn5kPtwlU"
       },
       {
-        "name": "Damani Enterprise",
-        "phone": "099796 71481",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "10, Starplus Complex, opp. Shubham Petrol Pump, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJXf81pezVUDkRegoj8x8puKM"
-      },
-      {
-        "name": "Eazy Way Spoken English Class",
-        "phone": "090999 32146",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Office no. 2 & 4, Jash Arcade, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBQ8Vpu_VUDkRwZxGOyq7HGw"
-      },
-      {
         "name": "Kalrav Tution Classes Mundra",
-        "phone": "082001 27468",
+        "phone": "82001 27468",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13521,7 +11990,7 @@ window.providers = [
       },
       {
         "name": "Master Minds Academy",
-        "phone": "084696 10818",
+        "phone": "84696 10818",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13544,30 +12013,6 @@ window.providers = [
         "top_rated": "",
         "address": "76/A, Shreeji Nagar, Near Betiya School, Gundala Road, Mundra",
         "place_id": ""
-      },
-      {
-        "name": "Sigma Classes",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mahesh Nagar Rd, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJo82_BJfVUDkRZKNZnWDlOb4"
-      },
-      {
-        "name": "Vector Academy",
-        "phone": "090239 80861",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Vector Academy, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJeRSbrFbVUDkRk207TFnz5Y4"
       }
     ]
   },
@@ -13575,11 +12020,11 @@ window.providers = [
     "id": "container-repairs",
     "name": "Container Repairs",
     "icon": "📦",
-    "gu_name": "Container Repairs",
+    "gu_name": "કન્ટેનર રિપેર",
     "providers": [
       {
         "name": "Shree Enterprises Reefer Container Repair",
-        "phone": "095377 71331",
+        "phone": "95377 71331",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13592,226 +12037,14 @@ window.providers = [
     ]
   },
   {
-    "id": "cooking-classes",
-    "name": "Cooking Classes",
-    "icon": "🍳",
-    "gu_name": "Cooking Classes",
-    "providers": [
-      {
-        "name": "Bhagwati Cooking Classes",
-        "phone": "081414 78991",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "No.122, Platinum Plaza, Judges Bunglow Rd, opposite IOC Petrol Pump, Bodakdev, Ahmedabad, Gujarat 380054, India",
-        "place_id": "ChIJq6qq6kybXjkRkgKktcBs_ww"
-      },
-      {
-        "name": "Chocolaty Cakes Cooking & Baking Classes",
-        "phone": "099740 65440",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Flat no 101, Shreenath Vertica, Plot no 97, Dhananjay Society, Sheetal Nagar, Akota, Vadodara, Gujarat 390007, India",
-        "place_id": "ChIJjZUQjD_HXzkRwQms0lgriu4"
-      },
-      {
-        "name": "Cooking Studio",
-        "phone": "076230 39865",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Meghna Bungalows, Shlok Exotica, B-501, Road, nr. Gala Gymkhana Road, opp. Upvan Villa Bungalows, South Bopal, Bopal, Ahmedabad, Gujarat 380058, India",
-        "place_id": "ChIJrR8hYZ-bXjkRuz3QQklKnwg"
-      },
-      {
-        "name": "Food Art Cooking Classes",
-        "phone": "092659 98096",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Mukt madhu society, Bhairavnath Rd, Basant Nagar, Maninagar, Ahmedabad, Gujarat 380008, India",
-        "place_id": "ChIJd3Nx08SFXjkRPS9vOsBJ5YY"
-      },
-      {
-        "name": "Kalapurna Villa",
-        "phone": "095585 27779",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Survey No. 217, St, St Xavier School Rd, near U.S. Villa, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ7d9D8DLVUDkR4XHClGJ0R9Q"
-      },
-      {
-        "name": "M T a C International Culinary School",
-        "phone": "096875 87879",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "G 31, Shree Krishna Centre, above Crossword Book Store, Mithakhali, Navrangpura, Ahmedabad, Gujarat 380009, India",
-        "place_id": "ChIJ__-v1fWEXjkRNoqhCNnh8oY"
-      },
-      {
-        "name": "Mahavir Super Market",
-        "phone": "098797 67622",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPRH+8J7, Baroi Rd, below Mahavir Supermarket, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ7fK2CfDUUDkRGSvDeK5x5m4"
-      },
-      {
-        "name": "Mamta Cooking Claas",
-        "phone": "080031 82320",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "9 outside chandpole jethiyo ka akhara 9 outside, outside of, 426, Chand Pole Puliya, Chand Pole, jethiyo ka akhara, Udaipur, Rajasthan 313004, India",
-        "place_id": "ChIJTyz6mmjlZzkR36uy6lhtgpg"
-      },
-      {
-        "name": "Reliance Smart Bazaar",
-        "phone": "1800 891 0001",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Ground & 1st Floor, Shivam Park, Om Orbit, Adani Port Road, near Shaktinagar Circle, Mundra, Gujarat 370405, India",
-        "place_id": "ChIJsU6zzdTVUDkRYWKsBKOiRsg"
-      },
-      {
-        "name": "Satkar Shopping",
-        "phone": "097124 37276",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "St Xavier School Rd Plot No.45 Vrusabh Nagar Baroai, RPQJ+WQX, St Xavier School Rd, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ0zJ1LO7UUDkRuQwECZDFkdQ"
-      },
-      {
-        "name": "Sunny General Store",
-        "phone": "084605 53554",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "St Xavier School Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJOadu5vHUUDkRMfjsymBJZUs"
-      },
-      {
-        "name": "Swad Cooking Institute - Cooking & Baking Classes",
-        "phone": "097123 07070",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "6th Floor, Kalp Business Center, City Light Rd, above iconic showroom, opp. pantaloons, City Light Town, Athwa, Surat, Gujarat 395007, India",
-        "place_id": "ChIJj37H_NRN4DsRz-Dz_-RQJ_A"
-      },
-      {
-        "name": "Sweetheart Cooking Institute",
-        "phone": "094281 50012",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "E2, Vijayraj Flats, Kailash Nagar Rd, near JP khamman House, Mahadev Nagar Society, Sagrampura, Surat, Gujarat 395002, India",
-        "place_id": "ChIJr0PXsSVP4DsR4NYsGk_CDh0"
-      },
-      {
-        "name": "The Fern Residency, Mundra",
-        "phone": "02838 675 000",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot No. 1, 2 & 10, RS No. 199/P Singapore City, Dhrub Road, Nana Kapaya, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ4fG4bQ7VUDkRqd3RcpZb9c0"
-      },
-      {
-        "name": "Urva Home Made",
-        "phone": "087583 07404",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Sadguru smart city, Nana Kapaya Rd, behind Adani public school, Shantivan Colony, Mundra, Nanakpaya, Gujarat 370415, India",
-        "place_id": "ChIJURvqcgDVUDkRk8glZs3z3Rc"
-      },
-      {
-        "name": "Variant Cooking & Baking Institute",
-        "phone": "096624 24140",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "B-318, 3rd floor, Neelkanth Palace, 100 Feet Anand Nagar Rd, opp. Seema Hall, Satellite, Ahmedabad, Gujarat 380015, India",
-        "place_id": "ChIJwW5fTtSEXjkRfUFxg3aeLT0"
-      },
-      {
-        "name": "Zaika Jigna's Kitchen",
-        "phone": "094296 06036",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "41-D, Sulay Deluxe Row Houses, Bakeri City, Aumshanti Nagar, Shrinand Nagar, Vejalpur, Ahmedabad, Gujarat 380051, India",
-        "place_id": "ChIJ95hkxmabXjkRAF-MmvWOOG8"
-      }
-    ]
-  },
-  {
     "id": "counseling",
     "name": "Counseling",
-    "icon": "📌",
-    "gu_name": "Counseling",
+    "icon": "💬",
+    "gu_name": "કાઉન્સેલિંગ",
     "providers": [
       {
         "name": "Dr.seema Sharma Homeo Wellness & Cosmetology Clinic",
-        "phone": "063955 30719",
+        "phone": "63955 30719",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13827,11 +12060,11 @@ window.providers = [
     "id": "crane-heavy-equipment",
     "name": "Crane & Heavy Equipment",
     "icon": "🏗️",
-    "gu_name": "Crane & Heavy Equipment",
+    "gu_name": "ક્રેન અને ભારે સાધનો",
     "providers": [
       {
         "name": "Meet Crane & Infra Logistic Co.",
-        "phone": "098250 84182",
+        "phone": "98250 84182",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13846,36 +12079,12 @@ window.providers = [
   {
     "id": "custom-clearing-agents",
     "name": "Custom Clearing Agents",
-    "icon": "📌",
-    "gu_name": "Custom Clearing Agents",
+    "icon": "🛃",
+    "gu_name": "કસ્ટમ ક્લિયરિંગ એજન્ટ",
     "providers": [
       {
-        "name": "Fabric Custom Clearing Agent Mundra",
-        "phone": "098712 38424",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "M-116, Kashish Arcade, Zero point port road, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ456Pk__VUDkRcaQyzWLKf1w"
-      },
-      {
-        "name": "Mundra Custom House Agents | Ocean Logistics",
-        "phone": "098712 38424",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Custom house agent, custom clearing agent, Nana Kapaya Rd, Mundra, Bhujpur, Gujarat 370405, India",
-        "place_id": "ChIJoxzy9HDVUDkRHSXRGEYdwA8"
-      },
-      {
         "name": "Mundra Shipping Services",
-        "phone": "094267 31786",
+        "phone": "94267 31786",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13887,7 +12096,7 @@ window.providers = [
       },
       {
         "name": "Rdas Logistics Pvt Ltd",
-        "phone": "095265 11113",
+        "phone": "95265 11113",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13899,7 +12108,7 @@ window.providers = [
       },
       {
         "name": "Shree Badrinath Enterprise",
-        "phone": "091515 30057",
+        "phone": "91515 30057",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13908,18 +12117,42 @@ window.providers = [
         "top_rated": "",
         "address": "PAPU ARCADE, 35-37/E, Suraj Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJYwcR7QfVUDkRXxMOw2opA-A"
+      },
+      {
+        "name": "Fabric Custom Clearing Agent Mundra",
+        "phone": "98712 38424",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "M-116, Kashish Arcade, Zero point port road, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ456Pk__VUDkRcaQyzWLKf1w"
+      },
+      {
+        "name": "Mundra Custom House Agents | Ocean Logistics",
+        "phone": "98712 38424",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Custom house agent, custom clearing agent, Nana Kapaya Rd, Mundra, Bhujpur, Gujarat 370405, India",
+        "place_id": "ChIJoxzy9HDVUDkRHSXRGEYdwA8"
       }
     ]
   },
   {
     "id": "day-care",
     "name": "Day Care",
-    "icon": "📌",
-    "gu_name": "Day Care",
+    "icon": "👶",
+    "gu_name": "ડે કેર",
     "providers": [
       {
         "name": "Baby World",
-        "phone": "097145 80178",
+        "phone": "97145 80178",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13931,7 +12164,7 @@ window.providers = [
       },
       {
         "name": "Bestokids School",
-        "phone": "095866 86034",
+        "phone": "95866 86034",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13943,7 +12176,7 @@ window.providers = [
       },
       {
         "name": "Bright Minds Pre-school,mundra",
-        "phone": "095493 31234",
+        "phone": "95493 31234",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13955,7 +12188,7 @@ window.providers = [
       },
       {
         "name": "Healthcare Laboratory",
-        "phone": "094847 76466",
+        "phone": "94847 76466",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13967,7 +12200,7 @@ window.providers = [
       },
       {
         "name": "Kudrati Upchar Kendra",
-        "phone": "094262 12219",
+        "phone": "94262 12219",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13979,7 +12212,7 @@ window.providers = [
       },
       {
         "name": "Lady Care Beauty Parlour",
-        "phone": "099249 90465",
+        "phone": "99249 90465",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -13991,7 +12224,7 @@ window.providers = [
       },
       {
         "name": "Nirmal Beauty Care",
-        "phone": "099243 12225",
+        "phone": "99243 12225",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14003,7 +12236,7 @@ window.providers = [
       },
       {
         "name": "Parshv Kids Wear",
-        "phone": "080878 65629",
+        "phone": "80878 65629",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14015,7 +12248,7 @@ window.providers = [
       },
       {
         "name": "Play Port",
-        "phone": "070413 34830",
+        "phone": "70413 34830",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14027,7 +12260,7 @@ window.providers = [
       },
       {
         "name": "Prahalad Sen",
-        "phone": "087359 89320",
+        "phone": "87359 89320",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14039,7 +12272,7 @@ window.providers = [
       },
       {
         "name": "Sanjivani Clinic & Day Care Center",
-        "phone": "099792 02414",
+        "phone": "99792 02414",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14051,7 +12284,7 @@ window.providers = [
       },
       {
         "name": "Vision Preschool",
-        "phone": "088988 23232",
+        "phone": "88988 23232",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14066,12 +12299,12 @@ window.providers = [
   {
     "id": "doctors-md",
     "name": "Doctors MD",
-    "icon": "📌",
-    "gu_name": "Doctors MD",
+    "icon": "🩺",
+    "gu_name": "ડૉક્ટર MD",
     "providers": [
       {
         "name": "Sahayog Diagnostics Center",
-        "phone": "074909 04108",
+        "phone": "74909 04108",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14086,12 +12319,12 @@ window.providers = [
   {
     "id": "drip-irrigation",
     "name": "Drip Irrigation",
-    "icon": "📌",
-    "gu_name": "Drip Irrigation",
+    "icon": "💧",
+    "gu_name": "ટપક સિંચાઈ",
     "providers": [
       {
         "name": "Shiv Irrigation",
-        "phone": "099794 16935",
+        "phone": "99794 16935",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14106,12 +12339,12 @@ window.providers = [
   {
     "id": "garden-services",
     "name": "Garden Services",
-    "icon": "📌",
-    "gu_name": "Garden Services",
+    "icon": "🌳",
+    "gu_name": "બાગકામ સેવા",
     "providers": [
       {
         "name": "Mundra Nursery",
-        "phone": "098251 43812",
+        "phone": "98251 43812",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14123,7 +12356,7 @@ window.providers = [
       },
       {
         "name": "Nature Care Nursery",
-        "phone": "089800 75999",
+        "phone": "89800 75999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14135,7 +12368,7 @@ window.providers = [
       },
       {
         "name": "Plant Lover Nursery",
-        "phone": "095379 28905",
+        "phone": "95379 28905",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14147,7 +12380,7 @@ window.providers = [
       },
       {
         "name": "Soni Nursery",
-        "phone": "078745 45018",
+        "phone": "78745 45018",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14159,7 +12392,7 @@ window.providers = [
       },
       {
         "name": "Yash Green",
-        "phone": "099130 99812",
+        "phone": "99130 99812",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14174,24 +12407,12 @@ window.providers = [
   {
     "id": "glass-mirror",
     "name": "Glass Mirror",
-    "icon": "📌",
-    "gu_name": "Glass Mirror",
+    "icon": "🪞",
+    "gu_name": "કાચ અને અરીસા",
     "providers": [
       {
-        "name": "Crystal Glass & Alluminium",
-        "phone": "084609 89753",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop No 4, Swapnaplaza, opp. 4 way hotel, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJjzHIui3VUDkR9PTV6bkVyXc"
-      },
-      {
         "name": "Sai Krupa Home Appliances",
-        "phone": "074057 30289",
+        "phone": "74057 30289",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14202,8 +12423,20 @@ window.providers = [
         "place_id": "ChIJFz7bIPLUUDkRVaUcLOsn3RM"
       },
       {
+        "name": "Crystal Glass & Alluminium",
+        "phone": "84609 89753",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 4, Swapnaplaza, opp. 4 way hotel, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJjzHIui3VUDkR9PTV6bkVyXc"
+      },
+      {
         "name": "Sunshine Glass House",
-        "phone": "098792 09642",
+        "phone": "98792 09642",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14218,12 +12451,12 @@ window.providers = [
   {
     "id": "granite-marble",
     "name": "Granite Marble",
-    "icon": "📌",
-    "gu_name": "Granite Marble",
+    "icon": "🪨",
+    "gu_name": "ગ્રેનાઇટ અને માર્બલ",
     "providers": [
       {
         "name": "Ashapura Marble",
-        "phone": "078746 23472",
+        "phone": "78746 23472",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14239,11 +12472,11 @@ window.providers = [
     "id": "icecream",
     "name": "Icecream",
     "icon": "🍦",
-    "gu_name": "Icecream",
+    "gu_name": "આઇસક્રીમ",
     "providers": [
       {
         "name": "Ashapura Kulfi Ice Cream",
-        "phone": "097279 21675",
+        "phone": "97279 21675",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14255,7 +12488,7 @@ window.providers = [
       },
       {
         "name": "Chirag Ice Cream Parlour",
-        "phone": "098792 14407",
+        "phone": "98792 14407",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14266,20 +12499,8 @@ window.providers = [
         "place_id": "ChIJHTLVD_DUUDkRfeFJ0In4OQ4"
       },
       {
-        "name": "Khushboo Ice Cream",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ-8_unXjVUDkRtaYAQxdcO3U"
-      },
-      {
         "name": "Laziza Ice Cream Corner",
-        "phone": "063549 65738",
+        "phone": "63549 65738",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14290,20 +12511,8 @@ window.providers = [
         "place_id": "ChIJjS_AWqzVUDkRWeSKGaPHrVg"
       },
       {
-        "name": "Mahavir Cafe",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "VP6W+WVP, Sadau, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJu0f4KQDVUDkR-FDMSM01X5s"
-      },
-      {
         "name": "Mahavir Ice Cream",
-        "phone": "074055 64626",
+        "phone": "74055 64626",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14314,32 +12523,8 @@ window.providers = [
         "place_id": "ChIJV-fPIPLUUDkR-aePHHA2tl8"
       },
       {
-        "name": "Rajasthan Ice-cream Wala",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Shop no 1, Krishna Place, Baroi Rd, opp. Juna Petrol Pump, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJp7zM6KjVUDkRYPg-ofCg5QU"
-      },
-      {
-        "name": "Somnath Icecream Parlour",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Panchayat, Airport Road, Mahesh Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJO4UEdgDVUDkRxpw23VGeLxc"
-      },
-      {
         "name": "The Cream & Soda Lounge",
-        "phone": "087800 03711",
+        "phone": "87800 03711",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14351,7 +12536,7 @@ window.providers = [
       },
       {
         "name": "Yash Colddrink",
-        "phone": "098799 34722",
+        "phone": "98799 34722",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14365,13 +12550,13 @@ window.providers = [
   },
   {
     "id": "ielts",
-    "name": "Ielts",
-    "icon": "📌",
-    "gu_name": "Ielts",
+    "name": "IELTS",
+    "icon": "📝",
+    "gu_name": "IELTS",
     "providers": [
       {
         "name": "Bright Future Academy",
-        "phone": "063590 50398",
+        "phone": "63590 50398",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14383,7 +12568,7 @@ window.providers = [
       },
       {
         "name": "Bright Future Academy Branch 1",
-        "phone": "063590 50398",
+        "phone": "63590 50398",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14395,7 +12580,7 @@ window.providers = [
       },
       {
         "name": "Eazy Way Spoken English Class",
-        "phone": "090999 32146",
+        "phone": "90999 32146",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14407,7 +12592,7 @@ window.providers = [
       },
       {
         "name": "Fame Institute",
-        "phone": "090670 61544",
+        "phone": "90670 61544",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14419,7 +12604,7 @@ window.providers = [
       },
       {
         "name": "Gict Institute",
-        "phone": "099047 33644",
+        "phone": "99047 33644",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14431,7 +12616,7 @@ window.providers = [
       },
       {
         "name": "Master Minds Academy",
-        "phone": "084696 10818",
+        "phone": "84696 10818",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14443,7 +12628,7 @@ window.providers = [
       },
       {
         "name": "Vector Academy",
-        "phone": "090239 80861",
+        "phone": "90239 80861",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14459,23 +12644,11 @@ window.providers = [
     "id": "internet",
     "name": "Internet",
     "icon": "🌐",
-    "gu_name": "Internet",
+    "gu_name": "ઇન્ટરનેટ",
     "providers": [
       {
-        "name": "Bharat Fiber Broadband Bsnl",
-        "phone": "1800 345 1500",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Telephone Exchange, near Nadiwala Naka, Sukhpar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ-bb6ITPVUDkR0Yd99Fxsohw"
-      },
-      {
         "name": "Gtpl Broadband Pvt. Ltd.",
-        "phone": "097276 33633",
+        "phone": "97276 33633",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14486,20 +12659,8 @@ window.providers = [
         "place_id": "ChIJjRhc_NzVUDkRYxJKhi-Lquw"
       },
       {
-        "name": "Ishan Netsol Pvt Ltd",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJBcJFjPHUUDkR9izjwM1gv2U"
-      },
-      {
         "name": "Javi Networks",
-        "phone": "063533 56695",
+        "phone": "63533 56695",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14511,7 +12672,7 @@ window.providers = [
       },
       {
         "name": "Jio Centre",
-        "phone": "060008 60008",
+        "phone": "60008 60008",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14523,7 +12684,7 @@ window.providers = [
       },
       {
         "name": "Kanaiya Broadband",
-        "phone": "078741 60633",
+        "phone": "78741 60633",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14535,7 +12696,7 @@ window.providers = [
       },
       {
         "name": "Shreyanshi Net",
-        "phone": "097123 13222",
+        "phone": "97123 13222",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14547,7 +12708,7 @@ window.providers = [
       },
       {
         "name": "Wingsnet Internet",
-        "phone": "099250 43754",
+        "phone": "99250 43754",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14563,11 +12724,11 @@ window.providers = [
     "id": "logistics",
     "name": "Logistics",
     "icon": "🚚",
-    "gu_name": "Logistics",
+    "gu_name": "લોજિસ્ટિક્સ",
     "providers": [
       {
         "name": "Contegrate Entrepot Private Limited - Mundra Bonded Warehouse",
-        "phone": "088288 38673",
+        "phone": "88288 38673",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14579,7 +12740,7 @@ window.providers = [
       },
       {
         "name": "Empezar Logistics Cfs",
-        "phone": "099133 88188",
+        "phone": "99133 88188",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14590,20 +12751,8 @@ window.providers = [
         "place_id": "ChIJ6xEadsYqVzkRtqYDBe3n36k"
       },
       {
-        "name": "Gac Shipping (India) Pvt Ltd",
-        "phone": "02836 231 427",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Golden Arcade” 2nd Floor, Room No. 215 & 217 Zero Point, Adani Port Road, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJR_1l1jbVUDkRN0wXLb-jDvc"
-      },
-      {
         "name": "H J Logistics",
-        "phone": "099786 44118",
+        "phone": "99786 44118",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14615,7 +12764,7 @@ window.providers = [
       },
       {
         "name": "Kunjan Warehouse & Logistics",
-        "phone": "076982 91862",
+        "phone": "76982 91862",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14627,7 +12776,7 @@ window.providers = [
       },
       {
         "name": "Mundra Custom House Agents | Ocean Logistics",
-        "phone": "098712 38424",
+        "phone": "98712 38424",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14639,7 +12788,7 @@ window.providers = [
       },
       {
         "name": "Ocean Meen Box Logistics",
-        "phone": "072754 26974",
+        "phone": "8140018880",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14650,20 +12799,8 @@ window.providers = [
         "place_id": "ChIJP7RxDcTVUDkR29k4pUAaKJk"
       },
       {
-        "name": "Shree Marutinandan Logistics Pvt Ltd",
-        "phone": "02838 296 299",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Adani Port, PMVV+8H3, Mundra, Gujarat, India",
-        "place_id": "ChIJ5-KvzEQqVzkRf1ueKsjYI2E"
-      },
-      {
         "name": "Tatvika Logistic",
-        "phone": "096242 45452",
+        "phone": "96242 45452",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14675,7 +12812,7 @@ window.providers = [
       },
       {
         "name": "Transvoy Logistics India Limited - Mundra",
-        "phone": "098252 30498",
+        "phone": "98252 30498",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14687,7 +12824,7 @@ window.providers = [
       },
       {
         "name": "Triplers Logistics and Consultancy",
-        "phone": "081419 91057",
+        "phone": "81419 91057",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14696,42 +12833,18 @@ window.providers = [
         "top_rated": "",
         "address": "Nanakpaya, Mundra, Gujarat 370405, India",
         "place_id": "ChIJq_IjppLVUDkRZl2KUS1BgsM"
-      },
-      {
-        "name": "Victoria Logistics",
-        "phone": "099137 78570",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPRC+3VW, Khatri St, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJI-uoo_zUUDkRi0JG6QC6X9U"
-      },
-      {
-        "name": "Vrl Logistics Ltd - Mundra",
-        "phone": "1800 599 7800",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "The Big Commercial, Plot No.7, Taluka, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJr4_LAszVUDkR3QZENQ4RwhE"
       }
     ]
   },
   {
     "id": "personality-development",
     "name": "Personality Development",
-    "icon": "📌",
-    "gu_name": "Personality Development",
+    "icon": "🌟",
+    "gu_name": "વ્યક્તિત્વ વિકાસ",
     "providers": [
       {
         "name": "Global Spoken English & Personality Development",
-        "phone": "096373 39536",
+        "phone": "96373 39536",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14747,11 +12860,11 @@ window.providers = [
     "id": "preschool",
     "name": "Preschool",
     "icon": "🧸",
-    "gu_name": "Preschool",
+    "gu_name": "પ્રી-સ્કૂલ",
     "providers": [
       {
         "name": "Kidzee Pre School",
-        "phone": "094530 39580",
+        "phone": "94530 39580",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14767,11 +12880,11 @@ window.providers = [
     "id": "radiologist",
     "name": "Radiologist",
     "icon": "🩻",
-    "gu_name": "Radiologist",
+    "gu_name": "રેડિયોલોજિસ્ટ",
     "providers": [
       {
         "name": "Indushealth",
-        "phone": "074909 61551",
+        "phone": "74909 61551",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14795,7 +12908,7 @@ window.providers = [
       },
       {
         "name": "Sambhav Diagnostic Center",
-        "phone": "097277 27787",
+        "phone": "97277 27787",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14811,8 +12924,44 @@ window.providers = [
     "id": "shipping",
     "name": "Shipping",
     "icon": "🚢",
-    "gu_name": "Shipping",
+    "gu_name": "શિપિંગ",
     "providers": [
+      {
+        "name": "Saarvin Custom Clearance",
+        "phone": "99208 43135",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "office no. 5, first floor, amrut krupa building jawahar chowk, opp old mamladar, above khavda sweets Mundra, Bramhapuri, munndra, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ0X4eL5TVUDkR4XIv2rJiATE"
+      },
+      {
+        "name": "Empezar Logistics Cfs",
+        "phone": "99133 88188",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bharat CFS Zone -1, AP and SEZ Limited, Sector No-11, Cfs Area Rd, Mundra, Gujarat, India",
+        "place_id": "ChIJ6xEadsYqVzkRtqYDBe3n36k"
+      },
+      {
+        "name": "Ocean Meen Box Logistics",
+        "phone": "72754 26974",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "AT & Post, opp. Refinery, Dhrab, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJP7RxDcTVUDkR29k4pUAaKJk"
+      },
       {
         "name": "Ashutosh Cfs",
         "phone": "02838 223 993",
@@ -14827,7 +12976,7 @@ window.providers = [
       },
       {
         "name": "J.n Shipping",
-        "phone": "094272 11409",
+        "phone": "94272 11409",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14863,7 +13012,7 @@ window.providers = [
       },
       {
         "name": "Mundra Shipping Services",
-        "phone": "094267 31786",
+        "phone": "94267 31786",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14875,7 +13024,7 @@ window.providers = [
       },
       {
         "name": "Navdeep Shipping Pvt Ltd",
-        "phone": "098252 53781",
+        "phone": "98252 53781",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14887,7 +13036,7 @@ window.providers = [
       },
       {
         "name": "Pristine Mega Logistics Park Pvt Ltd",
-        "phone": "096385 00980",
+        "phone": "96385 00980",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14911,7 +13060,7 @@ window.providers = [
       },
       {
         "name": "Star Marine Service Co.",
-        "phone": "090993 14786",
+        "phone": "90993 14786",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14923,7 +13072,7 @@ window.providers = [
       },
       {
         "name": "Transworld Terminals Private Limited",
-        "phone": "099798 99055",
+        "phone": "99798 99055",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -14932,54 +13081,6 @@ window.providers = [
         "top_rated": "",
         "address": "Bharat CFS Zone -1, AP and SEZ Limited, Sector-11, Mundra,, Mundra, Gujarat 370421, India",
         "place_id": "ChIJg12A8scqVzkRCEPklaqyGTI"
-      },
-      {
-        "name": "Empezar Logistics Cfs",
-        "phone": "099133 88188",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Bharat CFS Zone -1, AP and SEZ Limited, Sector No-11, Cfs Area Rd, Mundra, Gujarat, India",
-        "place_id": "ChIJ6xEadsYqVzkRtqYDBe3n36k"
-      },
-      {
-        "name": "Ocean Meen Box Logistics",
-        "phone": "072754 26974",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "AT & Post, opp. Refinery, Dhrab, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJP7RxDcTVUDkR29k4pUAaKJk"
-      },
-      {
-        "name": "Saarvin Custom Clearance",
-        "phone": "099208 43135",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "office no. 5, first floor, amrut krupa building jawahar chowk, opp old mamladar, above khavda sweets Mundra, Bramhapuri, munndra, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ0X4eL5TVUDkR4XIv2rJiATE"
-      },
-      {
-        "name": "Vrl Logistics Ltd - Mundra",
-        "phone": "1800 599 7800",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "The Big Commercial, Plot No.7, Taluka, Nanakpaya, Mundra, Gujarat 370415, India",
-        "place_id": "ChIJr4_LAszVUDkR3QZENQ4RwhE"
       }
     ]
   },
@@ -14987,11 +13088,11 @@ window.providers = [
     "id": "shoes-shop",
     "name": "Shoes Shop",
     "icon": "👟",
-    "gu_name": "Shoes Shop",
+    "gu_name": "જૂતાની દુકાન",
     "providers": [
       {
         "name": "Bata Shoe Store",
-        "phone": "095125 83111",
+        "phone": "95125 83111",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15003,7 +13104,7 @@ window.providers = [
       },
       {
         "name": "Comfort Zone",
-        "phone": "099093 45779",
+        "phone": "99093 45779",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15015,7 +13116,7 @@ window.providers = [
       },
       {
         "name": "Icon Shoes Kids and Ladies",
-        "phone": "094088 30992",
+        "phone": "94088 30992",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15027,7 +13128,7 @@ window.providers = [
       },
       {
         "name": "Imagine Footwear",
-        "phone": "096193 44753",
+        "phone": "96193 44753",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15039,7 +13140,7 @@ window.providers = [
       },
       {
         "name": "Khadims",
-        "phone": "099999 99999",
+        "phone": "99999 99999",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15051,7 +13152,7 @@ window.providers = [
       },
       {
         "name": "King Footwear",
-        "phone": "096386 98027",
+        "phone": "96386 98027",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15063,7 +13164,7 @@ window.providers = [
       },
       {
         "name": "Liberty Exclusive Showroom",
-        "phone": "098793 80038",
+        "phone": "98793 80038",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15075,7 +13176,7 @@ window.providers = [
       },
       {
         "name": "Moon Footwear",
-        "phone": "090163 84607",
+        "phone": "90163 84607",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15087,7 +13188,7 @@ window.providers = [
       },
       {
         "name": "Mr Footwear",
-        "phone": "072081 77507",
+        "phone": "72081 77507",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15099,7 +13200,7 @@ window.providers = [
       },
       {
         "name": "Mr Shoes",
-        "phone": "087581 75474",
+        "phone": "87581 75474",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15111,7 +13212,7 @@ window.providers = [
       },
       {
         "name": "The Richie Rich",
-        "phone": "078610 55765",
+        "phone": "78610 55765",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15123,7 +13224,7 @@ window.providers = [
       },
       {
         "name": "Uma Footwear and Uniform",
-        "phone": "098791 21425",
+        "phone": "98791 21425",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15135,7 +13236,7 @@ window.providers = [
       },
       {
         "name": "Wonder Shoes",
-        "phone": "090994 84381",
+        "phone": "90994 84381",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15150,12 +13251,12 @@ window.providers = [
   {
     "id": "shutter",
     "name": "Shutter",
-    "icon": "📌",
-    "gu_name": "Shutter",
+    "icon": "🚪",
+    "gu_name": "શટર",
     "providers": [
       {
         "name": "Shivalay Rolling Shutter",
-        "phone": "091066 31962",
+        "phone": "91066 31962",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15170,12 +13271,12 @@ window.providers = [
   {
     "id": "smart-home-automation",
     "name": "Smart Home Automation",
-    "icon": "📌",
-    "gu_name": "Smart Home Automation",
+    "icon": "🏠",
+    "gu_name": "સ્માર્ટ હોમ ઓટોમેશન",
     "providers": [
       {
         "name": "House of Sujata Authorised Dealer - Khodiyar Kitchen Appliances Store",
-        "phone": "087877 88388",
+        "phone": "87877 88388",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15191,11 +13292,35 @@ window.providers = [
     "id": "sports-shop",
     "name": "Sports Shop",
     "icon": "🏏",
-    "gu_name": "Sports Shop",
+    "gu_name": "સ્પોર્ટ્સ શોપ",
     "providers": [
       {
+        "name": "Star Sports",
+        "phone": "98796 79333",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Tecchi chowk, near navlakho banglow, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJlfYpQgPVUDkRMNeJ2om8cpk"
+      },
+      {
+        "name": "Mundra Rifle Academy",
+        "phone": "99041 12355",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Plot no. 3 , Rushab Nagar, Baroi Rd, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJuQHL8JHTUDkRUJw99o_xIvM"
+      },
+      {
         "name": "Chavda Sports",
-        "phone": "097376 83119",
+        "phone": "97376 83119",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15207,7 +13332,7 @@ window.providers = [
       },
       {
         "name": "Gajni Sports",
-        "phone": "084693 30963",
+        "phone": "84693 30963",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15216,42 +13341,6 @@ window.providers = [
         "top_rated": "",
         "address": "Shop No 2, King Empire, near Nayara Petrol Pump, Bhukhi Nadi, New, Sukhpar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ1WWT3cLVUDkRYMgdOD0G3gQ"
-      },
-      {
-        "name": "Mundra Rifle Academy",
-        "phone": "099041 12355",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Plot no. 3 , Rushab Nagar, Baroi Rd, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJuQHL8JHTUDkRUJw99o_xIvM"
-      },
-      {
-        "name": "Star Sports",
-        "phone": "098796 79333",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Tecchi chowk, near navlakho banglow, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJlfYpQgPVUDkRMNeJ2om8cpk"
-      },
-      {
-        "name": "Transworld Sports Centre",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Flemingo Guest House, Vallabh Krupa Society Rd, Vardhaman Nagar, Baroi, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ__oQZQDVUDkRoYrFIg3QSEc"
       }
     ]
   },
@@ -15259,23 +13348,11 @@ window.providers = [
     "id": "steel",
     "name": "Steel",
     "icon": "🔩",
-    "gu_name": "Steel",
+    "gu_name": "સ્ટીલ",
     "providers": [
       {
-        "name": "Darbar Steel Works",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "RPVJ+M4, Mahesh Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJQwSzYADVUDkRMW6yLNg12Ro"
-      },
-      {
         "name": "Ghanshyam Prakash Steel",
-        "phone": "098251 35832",
+        "phone": "98251 35832",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15287,7 +13364,7 @@ window.providers = [
       },
       {
         "name": "Ramdev Steel",
-        "phone": "096107 71524",
+        "phone": "96107 71524",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15299,7 +13376,7 @@ window.providers = [
       },
       {
         "name": "Shivam Steel Furniture",
-        "phone": "090994 72310",
+        "phone": "90994 72310",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15311,7 +13388,7 @@ window.providers = [
       },
       {
         "name": "Shree Umiya Steel",
-        "phone": "099747 65551",
+        "phone": "99747 65551",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15320,42 +13397,30 @@ window.providers = [
         "top_rated": "",
         "address": "Gundala Rd, Sadau, Gujarat 370421, India",
         "place_id": "ChIJ2XNGnw3VUDkREM95C6k23Cg"
-      },
-      {
-        "name": "Steel Yard Ap & Sez. Ltd",
-        "phone": "",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "PPQ5+3X2, Mundra, India",
-        "place_id": "ChIJDbSW6UcrVzkR3n4lI3KAP5w"
       }
     ]
   },
   {
     "id": "submersible-pump",
     "name": "Submersible Pump",
-    "icon": "📌",
-    "gu_name": "Submersible Pump",
+    "icon": "🚰",
+    "gu_name": "સબમર્સિબલ પંપ",
     "providers": [
       {
-        "name": "Arihant Trading Co",
-        "phone": "02838 223 711",
+        "name": "Vdm Enterprises",
+        "phone": "98250 15937",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "Main Bazar, Bunder, Road, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ64o2U-PUUDkRTWYeg-Q4Hlw"
+        "address": "SHOP NO-14, SHAKTI AVENUE, nr. UCO BANK, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJYaX4xXLVUDkRqTI6bI4fpvE"
       },
       {
         "name": "Badri Sales Corporation",
-        "phone": "082000 69701",
+        "phone": "82000 69701",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15367,7 +13432,7 @@ window.providers = [
       },
       {
         "name": "Hinglaj Sales Corporation Mundra",
-        "phone": "063779 87030",
+        "phone": "63779 87030",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15378,16 +13443,16 @@ window.providers = [
         "place_id": "ChIJoUKLGF_VUDkR6J-K-i26EAU"
       },
       {
-        "name": "Vdm Enterprises",
-        "phone": "098250 15937",
+        "name": "Arihant Trading Co",
+        "phone": "02838 223 711",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
         "badge": "",
         "verified": "",
         "top_rated": "",
-        "address": "SHOP NO-14, SHAKTI AVENUE, nr. UCO BANK, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJYaX4xXLVUDkRqTI6bI4fpvE"
+        "address": "Main Bazar, Bunder, Road, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ64o2U-PUUDkRTWYeg-Q4Hlw"
       }
     ]
   },
@@ -15395,59 +13460,11 @@ window.providers = [
     "id": "t-shirt-print",
     "name": "T-shirt Print",
     "icon": "👕",
-    "gu_name": "T-shirt Print",
+    "gu_name": "ટી-શર્ટ પ્રિન્ટ",
     "providers": [
       {
-        "name": "Khatri Hasanbhai Allarkhya",
-        "phone": "088660 70000",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Khatri St, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJjQ1Iz_zUUDkRp4Rcbay7AEE"
-      },
-      {
-        "name": "Print Hub Mundra",
-        "phone": "085115 59070",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "dhanlaxmi arcad, Baroi Rd, near hdfc bank, opp. mims hospital, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJR7jVxJLVUDkRSYd1R4ZigeM"
-      },
-      {
-        "name": "Rainbow Textiles",
-        "phone": "094288 96230",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Chhatta Chowk, Mutton Market Road, near Shah Bukhari Dargah, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ9xcg3vzUUDkRKCKZmpUwrFQ"
-      },
-      {
-        "name": "Royal Printing Solution",
-        "phone": "099985 63952",
-        "area": "Mundra",
-        "tags": [],
-        "webpage": "",
-        "badge": "",
-        "verified": "",
-        "top_rated": "",
-        "address": "Near Amul Parlor, Rushbha Nagar, Mundra, Gujarat 370421, India",
-        "place_id": "ChIJ3T2H0_HUUDkR7eKliUCiAXY"
-      },
-      {
         "name": "Spandan Paint with Light, & Spandan Pixel",
-        "phone": "098256 22456",
+        "phone": "98256 22456",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15458,8 +13475,20 @@ window.providers = [
         "place_id": "ChIJu6wYb_vUUDkRP0t4ZCsRsZU"
       },
       {
+        "name": "Khatri Hasanbhai Allarkhya",
+        "phone": "88660 70000",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Khatri St, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJjQ1Iz_zUUDkRp4Rcbay7AEE"
+      },
+      {
         "name": "Your Choice Men's Wear",
-        "phone": "096011 13017",
+        "phone": "96011 13017",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15468,18 +13497,54 @@ window.providers = [
         "top_rated": "",
         "address": "Shop no. 05, Murlidhar Complex, bus stand, police station, road, near mundra, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
         "place_id": "ChIJe7IFz47VUDkRrwhduKcj7Sc"
+      },
+      {
+        "name": "Print Hub Mundra",
+        "phone": "85115 59070",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "dhanlaxmi arcad, Baroi Rd, near hdfc bank, opp. mims hospital, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJR7jVxJLVUDkRSYd1R4ZigeM"
+      },
+      {
+        "name": "Royal Printing Solution",
+        "phone": "99985 63952",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near Amul Parlor, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ3T2H0_HUUDkR7eKliUCiAXY"
+      },
+      {
+        "name": "Rainbow Textiles",
+        "phone": "94288 96230",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Chhatta Chowk, Mutton Market Road, near Shah Bukhari Dargah, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ9xcg3vzUUDkRKCKZmpUwrFQ"
       }
     ]
   },
   {
     "id": "waterproofing-contractors",
     "name": "Waterproofing Contractors",
-    "icon": "📌",
-    "gu_name": "Waterproofing Contractors",
+    "icon": "☔",
+    "gu_name": "વોટરપ્રૂફિંગ કોન્ટ્રાક્ટર",
     "providers": [
       {
         "name": "Dr. Fixit Waterproofing Centre",
-        "phone": "082910 33037",
+        "phone": "82910 33037",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15495,11 +13560,11 @@ window.providers = [
     "id": "zumba",
     "name": "Zumba",
     "icon": "💃",
-    "gu_name": "Zumba",
+    "gu_name": "ઝુમ્બા",
     "providers": [
       {
         "name": "Ten 11 Fitness",
-        "phone": "099988 28236",
+        "phone": "99988 28236",
         "area": "Mundra",
         "tags": [],
         "webpage": "",
@@ -15508,6 +13573,576 @@ window.providers = [
         "top_rated": "",
         "address": "1st Floor Om Orbit Mall, Shakti Nagar, Mundra, Gujarat 370421, India",
         "place_id": "ChIJ09S6Yn7VUDkR-VrSOvE8g34"
+      }
+    ]
+  },
+  {
+    "id": "sweet-shop-farsan",
+    "name": "Sweet Shop & Farsan",
+    "icon": "🍬",
+    "gu_name": "મીઠાઈ અને ફરસાણ",
+    "providers": [
+      {
+        "name": "Dhruv Namkeen",
+        "phone": "78630 35765",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "RPQC+2X4, Bandar Rd, near Navlakho Banglow, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJHatiNADVUDkR50KhfGV6khg"
+      },
+      {
+        "name": "Bhavani Bikaner Sweet",
+        "phone": "93164 33745",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, opp. P Mart, near Mehsana Bank, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ87m7X1bVUDkRsWOz1pRIWXo"
+      },
+      {
+        "name": "Bhawani Bikaner Sweet House",
+        "phone": "99981 74894",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shakti Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJjdkgsfrUUDkRyTrC_ir7d54"
+      },
+      {
+        "name": "Dharshakti Sweets, Namkins and Bakery",
+        "phone": "76005 50280",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJR5NKQQrVUDkRUQvCzKL_8wc"
+      },
+      {
+        "name": "Mahavir Farsan Mart",
+        "phone": "99255 56407",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Baroi Rd, near Raymond Showroom Rushbnagar, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJoQha2r_VUDkRFBB0kWTTzFA"
+      },
+      {
+        "name": "Mundra Sweets & Bakery",
+        "phone": "97124 39888",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "RPRH+9M3, Baroi Rd, Mahavir Nagar, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJfUjqY3_VUDkRcGWdJFysNqg"
+      },
+      {
+        "name": "Shiv Krupa Sweet Mart",
+        "phone": "99249 67895",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 3, Maru Complex, near Nadi Vala Naka, Khajur Bazar, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJJwZUHanVUDkRqlA6mzxJzH0"
+      },
+      {
+        "name": "Shiv Shakti Sweets and Namkeen",
+        "phone": "98794 47707",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ41rpVfvUUDkRF4fEDLLx0II"
+      },
+      {
+        "name": "Shree Baroi Mahila Gruh Udyog",
+        "phone": "9022540225",
+        "area": "Baroi",
+        "tags": [
+          "Sweets",
+          "namkeen",
+          "farshan",
+          "khakhra",
+          "etc"
+        ],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Nandu Fariyo, near Ashapura Bakery",
+        "place_id": ""
+      },
+      {
+        "name": "Shree Bhairav Sweet and Farshan",
+        "phone": "99780 06651",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No.1, Main Road, Vadala, Mundra, Vadala, Gujarat 370410, India",
+        "place_id": "ChIJR0fy1jjRUDkRq12IIUS8gNs"
+      },
+      {
+        "name": "Shree Laxminarayan Cakes and Sweets",
+        "phone": "98988 12742",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop 2, Ravi Avenue, near Fourway Hotel, Shakti Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ258p9lfVUDkR1eW8me_G1TU"
+      },
+      {
+        "name": "Vishal Sweets",
+        "phone": "70436 10620",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near, Mandvi Chowk, Main, Kandoi Bazar St, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJP1B8LgDVUDkRm4B_EPtoKv0"
+      }
+    ]
+  },
+  {
+    "id": "auto-parts",
+    "name": "Auto Parts",
+    "icon": "⚙️",
+    "gu_name": "ઓટો પાર્ટ્સ",
+    "providers": [
+      {
+        "name": "Diamond Machinery Auto Parts Store",
+        "phone": "94269 97783",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Station Road, opp. Marine House, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJjy0NJZ7VUDkRHuqwRo6d1MQ"
+      },
+      {
+        "name": "Diamond Auto Parts",
+        "phone": "94277 67237",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no-7, Mahavir Complex, wing-a, old port road, Vardhaman Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJXy4PwOTUUDkRwH3VMkoUdgI"
+      },
+      {
+        "name": "Gujarat Auto Parts Mundra",
+        "phone": "95589 90417",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Aayush hospital complex, Nana Kapaya Rd, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJNbKgr33VUDkR-pVZyU4JzC8"
+      },
+      {
+        "name": "Raj Auto Agency",
+        "phone": "96381 68240",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Near Rajputsamajvadi Adarsh Tower, Bus Stand, Road, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJD1MYw0bVUDkRfX2seZK-6_k"
+      },
+      {
+        "name": "Shree Siddhi Vinyak Auto Electric",
+        "phone": "8141562892",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "RPQ3+64J, opp. Cera Centre, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ_xoJIPDVUDkRhOuGVUpyRio"
+      },
+      {
+        "name": "Shree Sonal Shakti Automobiles",
+        "phone": "99096 04227",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 17, Ashok Vatika Complex, Adani Port Road, near Rasapir Circle, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJLfQcqq_VUDkRcEioauVJea0"
+      },
+      {
+        "name": "Shreeji Auto Parts",
+        "phone": "90812 62696",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shreeji Auto Zero Point, Beraja, Mundra, Gujarat 370415, India",
+        "place_id": "ChIJweqcFDfVUDkREdv9T3uTaAM"
+      },
+      {
+        "name": "Dhanlaxmi Auto Electric Parts",
+        "phone": "81416 40060",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No.08, Satar Complex, Adani Port Road, near Leland Showroom, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJdWvt3-7VUDkRdeXyGUFJrT4"
+      },
+      {
+        "name": "Janta Auto Center",
+        "phone": "97266 89689",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "beside Diamond Machinery, near Bus Stand, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJTVUJ-5zVUDkRnm3ODhYSHB4"
+      }
+    ]
+  },
+  {
+    "id": "mobile-shop-repairs",
+    "name": "Mobile Shop & Repairs",
+    "icon": "📱",
+    "gu_name": "મોબાઇલ શોપ અને રિપેર",
+    "providers": [
+      {
+        "name": "Gadhavi Mobile",
+        "phone": "99042 98729",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no 2, Baroi Road, opp. Maitri complex, Vardhaman Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJlZm6o8rVUDkRGe4iDnYelqA"
+      },
+      {
+        "name": "Moon Mobile",
+        "phone": "97231 99482",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 1 Kotha Vadi, Oppo Rajput Samajvadi, Murlidhar Complex, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJxT1lnNPVUDkRu6AbxE_VHnc"
+      },
+      {
+        "name": "Shree Uma Mobile",
+        "phone": "97268 37066",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No.2 , Gorji Derasar Oop.City Mall, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJvUamKyfVUDkRb83creTpMYY"
+      },
+      {
+        "name": "Alfa Mobile",
+        "phone": "82006 33069",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No 8, Shakti Plaza, near Shakti Nagar Circle, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKRk5tV3VUDkR4kVLniXhIn8"
+      },
+      {
+        "name": "Dipti Mobile Shop",
+        "phone": "70164 84462",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no.6 Raj Plaza -2 Ground floor, Panchayat Road, Bapunagar, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJeyhV9aXVUDkRz1y02Ri2rbg"
+      },
+      {
+        "name": "Krishna Mobile Shop",
+        "phone": "81602 15921",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "opp rajvadi mall, SHOP NO 03, SUNDRAM JAIN NAGAR, Mahesh Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJR2HIAofVUDkR-m12DJNZ_zw"
+      },
+      {
+        "name": "3N Telecom",
+        "phone": "99790 21484",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO. 5 SAINATH APPARTMENT, Baroi Rd, opp. Mahavir Super Market, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJBQKzXQPVUDkRiG96Av64984"
+      },
+      {
+        "name": "Jaliyan Mobile,spareparts Wholsale",
+        "phone": "99254 21216",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ7yj6SdHVUDkRQKQ49AOyEWM"
+      },
+      {
+        "name": "Jumbo the Mobile Mall",
+        "phone": "91045 11234",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO-1, RPRH+6VQ LAXMI ARCADE, Baroi Rd, Suraj Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJw1PPqfbUUDkRPgxafytehQs"
+      },
+      {
+        "name": "N Joy World I Phone Repairing Lab",
+        "phone": "95589 27711",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "shop no. 12, panjrapole complex, opp. taxi stand, near bus stand, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ_3V6A_rVUDkR0fad0QMy5Lc"
+      },
+      {
+        "name": "Sanna Mobile Accessories",
+        "phone": "97279 97274",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shope no 7 upper ground floor, Marin house, Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJea6wao7VUDkRbGwveBpMfUo"
+      },
+      {
+        "name": "Shiv Mobile",
+        "phone": "97264 84417",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "SHOP NO 12, OM ORBIT MALL, SHAKTINAGAR, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ8Qgeyj_VUDkR_3_d5SVa3NU"
+      },
+      {
+        "name": "Smart Telecom",
+        "phone": "98982 52369",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No.4, Paras Arced, Baroi Rd, opp. SBI Bank, Rushbha Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJKYfBhjTVUDkRCiMbQjcS2XM"
+      },
+      {
+        "name": "Star Touch Mobile Point",
+        "phone": "98253 57407",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Ganghara, Bramhapuri, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJTf99FtzVUDkRNB84861ZmPw"
+      },
+      {
+        "name": "Tamanna Mobile Shop Mundra",
+        "phone": "95370 34946",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No. 1, Shakti Shopping Centre, Shakti Nagar, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJGVknEOfVUDkRQDYRsgmYRc4"
+      },
+      {
+        "name": "",
+        "phone": "",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "",
+        "place_id": ""
+      },
+      {
+        "name": "",
+        "phone": "",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "",
+        "place_id": ""
+      }
+    ]
+  },
+  {
+    "id": "home-appliances",
+    "name": "Home Appliances",
+    "icon": "🔌",
+    "gu_name": "ઘરવપરાશ ઉપકરણો",
+    "providers": [
+      {
+        "name": "Mangalam (Household, Gifts,toys) Mundra",
+        "phone": "95373 57919",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Mangalam building, jawahar chook, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJJ8nZ-VDVUDkRbLXXcjzFYjA"
+      },
+      {
+        "name": "Sai Krupa Home Appliances",
+        "phone": "74057 30289",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop no.4, kashish annexe, Baroi Rd, Shreeji Nagar 1, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJFz7bIPLUUDkRVaUcLOsn3RM"
+      }
+    ]
+  },
+  {
+    "id": "paints",
+    "name": "Paints",
+    "icon": "🎨",
+    "gu_name": "રંગ (પેઇન્ટ)",
+    "providers": [
+      {
+        "name": "Asian Paints Beautiful Homes Painting Service",
+        "phone": "8071 683 559",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Vihar Traders, Shop No 11, Maitri Complex, Baroi Rd, near Bus Stand, Ganghara, Bramhapuri, Baroi, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJmw0Wy9DVUDkRIGPu-_X8aJE"
+      },
+      {
+        "name": "Nerolac Dealer - Hutaib Traders",
+        "phone": "98799 29251",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "Shop No. 17, Om Orbit Shopping Mall, Adani Port Road, opp. Hotel 4 Way, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJsfl-sDXVUDkRMcLdjdmIq40"
+      }
+    ]
+  },
+  {
+    "id": "website-development",
+    "name": "Website Development",
+    "icon": "💻",
+    "gu_name": "વેબસાઇટ ડેવલપમેન્ટ",
+    "providers": [
+      {
+        "name": "Excellent Media Works",
+        "phone": "77381 94394",
+        "area": "Mundra",
+        "tags": [],
+        "webpage": "",
+        "badge": "",
+        "verified": "",
+        "top_rated": "",
+        "address": "1st Floor, Laxmi Arcade, Baroi Rd, above Jumbo Mobile, Mundra, Gujarat 370421, India",
+        "place_id": "ChIJ2Y2Dgw7VUDkRrrRUzX4ad1Q"
       }
     ]
   }
