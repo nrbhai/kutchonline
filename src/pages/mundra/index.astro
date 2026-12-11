@@ -7,7 +7,7 @@ const allProviders = [];
 data.forEach((category) => {
   const catName = category.name || "Local Business";
   const catId = category.id || "";
-  const catLink = catId ? `${catId}-in-mundra.html` : "#";
+  const catLink = catId ? `${catId}-in-mundra/` : "#";
 
   if (category.providers) {
     category.providers.forEach((p) => {
@@ -360,7 +360,7 @@ const structuredData = JSON.stringify({
       <ul id="category-list" class="hp-cat-grid">
         {sortedCategories.map((cat) => (
           <li class="hp-cat-item">
-            <a href={`/mundra/${cat.id}-in-mundra.html`} class="hp-cat-card">
+            <a href={`/mundra/${cat.id}-in-mundra/`} class="hp-cat-card">
               <span class="hp-cat-icon">
                 <img
                   src={icon3d(cat.icon)}
@@ -512,7 +512,7 @@ const structuredData = JSON.stringify({
     <h2 class="hp-seo-cloud-title">All Services in Mundra</h2>
     <div class="hp-seo-cloud-grid">
       {sortedCategories.map((cat) => (
-        <a href={`/mundra/${cat.id}-in-mundra.html`}>{cat.name} in Mundra</a>
+        <a href={`/mundra/${cat.id}-in-mundra/`}>{cat.name} in Mundra</a>
       ))}
     </div>
   </section>
@@ -702,7 +702,7 @@ const structuredData = JSON.stringify({
           return;
         }
         const href = li.querySelector("a")?.getAttribute("href") || "";
-        const id = href.split("/").pop().replace("-in-mundra.html", "");
+        const id = href.split("/").filter(Boolean).pop().replace("-in-mundra", "");
         li.style.display = (tabMap[key] || []).includes(id) ? "" : "none";
       });
     }

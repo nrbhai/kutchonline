@@ -36,7 +36,7 @@
 
   /* Typefaces come from /assets/css/fonts.css (--font-heading, --font-subheading, --font-text) */
   --gutter: clamp(1rem, 4vw, 3.5rem);
-  /* Height of the sticky header; measured and updated by SiteBar.astro */
+  /* Height of the sticky header; measured and updated by Header.astro */
   --bar-h: 66px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -115,64 +115,20 @@ html body {
   list-style: none;
 }
 
+/* The shared neumorphic header (neu-header.css) takes the atlas page's own
+   salt colour, so the raised bar blends into the page instead of sitting on a grey band */
+.atlas-page .nav-header {
+  --salt: #F2F3EF;
+  --lo: rgba(142, 150, 172, 0.5);
+}
+
+[data-theme="dark"] .atlas-page .nav-header {
+  --salt: #0E1230;
+}
+
 /* --------------------------------------------------------------------------
-   Header
+   Footer logo (the page header is the shared one from neu-header.css)
    -------------------------------------------------------------------------- */
-/* Frosted-glass header that stays at the top while you scroll */
-.sitebar {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  display: flex;
-  align-items: center;
-  gap: 1.5rem;
-  padding: 0.9rem var(--gutter);
-  background: rgba(242, 243, 239, 0.6);
-  -webkit-backdrop-filter: blur(18px) saturate(170%);
-  backdrop-filter: blur(18px) saturate(170%);
-  border-bottom: 1px solid rgba(26, 29, 43, 0.1);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
-}
-
-.sitebar.is-scrolled {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), 0 10px 30px -14px rgba(21, 26, 66, 0.35);
-}
-
-[data-theme="dark"] .sitebar {
-  background: rgba(14, 18, 48, 0.55);
-  border-bottom-color: rgba(236, 238, 245, 0.1);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-}
-
-[data-theme="dark"] .sitebar.is-scrolled {
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 30px -14px rgba(0, 0, 0, 0.7);
-}
-
-/* Without blur support, a see-through bar would hurt legibility */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .sitebar {
-    background: rgba(242, 243, 239, 0.95);
-  }
-
-  [data-theme="dark"] .sitebar {
-    background: rgba(14, 18, 48, 0.95);
-  }
-}
-
-@media (prefers-reduced-transparency: reduce) {
-  .sitebar {
-    background: var(--salt);
-  }
-}
-
-.theme-switch {
-  background: rgba(255, 255, 255, 0.35);
-}
-
-[data-theme="dark"] .theme-switch {
-  background: rgba(255, 255, 255, 0.06);
-}
-
 .sitebar-brand img {
   height: 32px;
   width: auto;
@@ -184,52 +140,6 @@ html body {
 }
 
 [data-theme="dark"] .atlas-page .logo-dark {
-  display: block;
-}
-
-.sitebar-nav {
-  margin-left: auto;
-}
-
-.sitebar-nav ul {
-  display: flex;
-  gap: 0.25rem 1.6rem;
-}
-
-.sitebar-nav a {
-  font-weight: 600;
-  font-size: 0.97rem;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.sitebar-nav a:hover {
-  color: var(--indigo);
-  text-decoration: underline;
-  text-underline-offset: 0.3em;
-}
-
-.theme-switch {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: 1px solid var(--rule);
-  color: var(--ink);
-  cursor: pointer;
-}
-
-.theme-switch:hover {
-  border-color: var(--indigo);
-}
-
-.icon-moon,
-[data-theme="dark"] .icon-sun {
-  display: none;
-}
-
-[data-theme="dark"] .icon-moon {
   display: block;
 }
 
@@ -344,6 +254,12 @@ html body {
   margin-top: clamp(4rem, 10vh, 6.5rem);
   padding-top: 1.25rem;
   border-top: 4px solid var(--accent);
+}
+
+/* Menu links land just under the sticky header */
+.atlas,
+.band {
+  scroll-margin-top: var(--bar-h);
 }
 
 .chapter,
@@ -1005,38 +921,8 @@ html body {
    Narrow screens: the map becomes a strip pinned to the top
    -------------------------------------------------------------------------- */
 @media (max-width: 900px) {
-  .sitebar {
-    flex-wrap: wrap;
-    row-gap: 0.4rem;
-    padding-top: 0.55rem;
-    padding-bottom: 0.45rem;
-  }
-
   .sitebar-brand img {
     height: 26px;
-  }
-
-  .theme-switch {
-    width: 34px;
-    height: 34px;
-  }
-
-  .sitebar-nav a {
-    font-size: 0.92rem;
-  }
-
-  .sitebar-nav {
-    order: 3;
-    width: 100%;
-    margin: 0 calc(var(--gutter) * -1);
-    padding: 0 var(--gutter);
-    overflow-x: auto;
-    scrollbar-width: none;
-    flex: 1 0 100%;
-  }
-
-  .theme-switch {
-    margin-left: auto;
   }
 
   .atlas {

@@ -3,13 +3,57 @@ interface Props {
   title: string;
   description?: string;
   theme?: 'kutch' | 'bhuj';
+  /** Share image: a path under the site or a full URL. Falls back to the Rann hero photo. */
+  image?: string;
+  imageAlt?: string;
+  ogType?: 'website' | 'article';
+  robots?: string;
+  /** JSON-LD for this page (one object or an array), added to the site-wide Organization/WebSite data. */
+  schema?: object | object[];
 }
 
-const { 
-  title, 
-  description = "A digital home under construction. Connecting the global Kutchi community.", 
-  theme = 'kutch' 
+const SITE = "https://kutchonline.com";
+const SITE_NAME = "KutchOnline";
+
+const {
+  title,
+  description = "A guide to Kutch, Gujarat: destinations, crafts, itineraries and verified local directories for Bhuj and Mundra.",
+  theme = 'kutch',
+  image = "/images/rann/rann-hero.webp",
+  imageAlt = "The White Rann of Kutch",
+  ogType = 'website',
+  robots = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  schema
 } = Astro.props;
+
+// Always the https, trailing-slash address on the primary domain, whatever URL the page was reached by
+const canonicalUrl = new URL(Astro.url.pathname, SITE).href;
+const imageUrl = new URL(image, SITE).href;
+
+const siteSchema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${SITE}/#organization`,
+    name: SITE_NAME,
+    url: `${SITE}/`,
+    logo: `${SITE}/images/KUTCHONLINE.png`,
+    description: "A guide to Kutch, Gujarat, written from within the region, with verified local business directories for Bhuj and Mundra.",
+    areaServed: { "@type": "AdministrativeArea", name: "Kutch, Gujarat, India" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${SITE}/#website`,
+    url: `${SITE}/`,
+    name: SITE_NAME,
+    inLanguage: "en-IN",
+    publisher: { "@id": `${SITE}/#organization` }
+  }
+];
+const pageSchema = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
+// "<" is written as a backslash escape so page text can never close the script tag early
+const jsonLd = JSON.stringify([...siteSchema, ...pageSchema]).replace(/</g, () => "\\" + "u003c");
 
 import FloatingBooking from "../components/common/FloatingBooking.astro";
 ---
@@ -20,12 +64,24 @@ import FloatingBooking from "../components/common/FloatingBooking.astro";
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="description" content={description} />
-    
-    <!-- SEO Meta Tags -->
+    <meta name="robots" content={robots} />
+    <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonicalUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:alt" content={imageAlt} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+
+    <script type="application/ld+json" set:html={jsonLd} />
     
     <!-- Google Fonts: Outfit and Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />

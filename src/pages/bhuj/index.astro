@@ -7,7 +7,7 @@ const allProviders = [];
 data.forEach(category => {
   const catName = category.name || "Local Business";
   const catId = category.id || "";
-  const catLink = catId ? `${catId}-in-bhuj.html` : "#";
+  const catLink = catId ? `${catId}-in-bhuj/` : "#";
   
   if (category.providers) {
     category.providers.forEach(p => {
@@ -279,7 +279,7 @@ const structuredData = JSON.stringify({
     <ul id="category-list" class="hp-cat-grid">
       {sortedCategories.map(cat => (
         <li class="hp-cat-item">
-          <a href={`/bhuj/${cat.id}-in-bhuj.html`} class="hp-cat-card">
+          <a href={`/bhuj/${cat.id}-in-bhuj/`} class="hp-cat-card">
             <span class="hp-cat-icon"><img src={icon3d(cat.icon)} alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.replaceWith(document.createTextNode(this.dataset.fb))" data-fb={cat.icon || '📌'} /></span>
             <span class="hp-cat-en">{cat.name}</span>
             <span class="hp-cat-gu">{cat.gu_name}</span>
@@ -376,7 +376,7 @@ const structuredData = JSON.stringify({
   <h2 class="hp-seo-cloud-title">All Services in Bhuj</h2>
   <div class="hp-seo-cloud-grid">
     {sortedCategories.map(cat => (
-      <a href={`/bhuj/${cat.id}-in-bhuj.html`}>{cat.name} in Bhuj</a>
+      <a href={`/bhuj/${cat.id}-in-bhuj/`}>{cat.name} in Bhuj</a>
     ))}
   </div>
 </section>
@@ -441,7 +441,7 @@ document.addEventListener('DOMContentLoaded', () => {
     catGrid.querySelectorAll('.hp-cat-item').forEach(li => {
       if (key === 'all') { li.style.display = ''; return; }
       const href = li.querySelector('a')?.getAttribute('href') || '';
-      const id   = href.split('/').pop().replace('-in-bhuj.html','');
+      const id   = href.split('/').filter(Boolean).pop().replace('-in-bhuj','');
       li.style.display = (tabMap[key] || []).includes(id) ? '' : 'none';
     });
   }

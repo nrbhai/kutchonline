@@ -1,44 +1,27 @@
 ---
-import BhujLayout from "../../layouts/BhujLayout.astro";
+import MundraLayout from "../../layouts/MundraLayout.astro";
 
 export async function getStaticPaths() {
-  const data = (await import("../../data/bhuj/data.json")).default;
+  // Only categories that have listings get a page (Mundra starts small)
+  const data = (await import("../../data/mundra/data.json")).default.filter((cat) => cat.providers && cat.providers.length);
   const standardPaths = data.map((cat) => {
     return {
-      params: { category: `${cat.id}-in-bhuj` },
+      params: { category: `${cat.id}-in-mundra` },
       props: {
         categoryData: cat,
         allCategories: data,
-        categorySlug: `${cat.id}-in-bhuj`
+        categorySlug: `${cat.id}-in-mundra`
       }
     };
   });
 
-  const LONG_TAIL_PAGES = [
-    {
-        name: 'Wedding Choreographer',
-        slug: 'wedding-choreographer',
-        primary_id: 'choreographers-dance',
-        hero_icon: 'celebration'
-    },
-    {
-        name: 'Sangeet Choreographer',
-        slug: 'sangeet-choreographer',
-        primary_id: 'choreographers-dance',
-        hero_icon: 'music_note'
-    },
-    {
-        name: 'Dance Classes',
-        slug: 'dance-classes',
-        primary_id: 'choreographers-dance',
-        hero_icon: 'self_improvement'
-    }
-  ];
+  // Bhuj-only SEO landing pages (wedding/sangeet choreographer, dance classes) are not carried over.
+  const LONG_TAIL_PAGES = [];
 
   const longTailPaths = LONG_TAIL_PAGES.map((page) => {
     const primaryCat = data.find(c => c.id === page.primary_id) || { providers: [], gu_name: '' };
     return {
-      params: { category: `${page.slug}-in-bhuj` },
+      params: { category: `${page.slug}-in-mundra` },
       props: {
         categoryData: {
           ...primaryCat,
@@ -48,7 +31,7 @@ export async function getStaticPaths() {
           gu_name: page.name
         },
         allCategories: data,
-        categorySlug: `${page.slug}-in-bhuj`
+        categorySlug: `${page.slug}-in-mundra`
       }
     };
   });
@@ -138,16 +121,16 @@ const getRelatedCategories = (categoryName: string, allCats: typeof allCategorie
 
 const relatedCats = getRelatedCategories(categoryData.name, allCategories);
 
-const title = `Best ${categoryData.name} in Bhuj (2026) – Contact Numbers, Verified Listings | bhuj.kutchonline.com`;
-const description = `Find verified ${categoryData.name} in Bhuj with contact numbers, ratings, and addresses. Search top-rated local ${categoryData.name.toLowerCase()} serving Madhapar, Sanskar Nagar, and surrounding areas.`;
+const title = `Best ${categoryData.name} in Mundra (2026) – Contact Numbers, Verified Listings | mundra.kutchonline.com`;
+const description = `Find verified ${categoryData.name} in Mundra with contact numbers, ratings, and addresses. Search top-rated local ${categoryData.name.toLowerCase()} serving Zarpara, Baroi, Navinal, and surrounding areas.`;
 
 const buildKeywords = (name: string) => {
   const base = name.toLowerCase().trim();
-  return [`${base} in bhuj`, `${base} near me`, `best ${base} near me`, `top ${base} near me`, `verified ${base} near me`, `${base} bhuj`, `best ${base} bhuj`, `${base} bhuj contact number`, `${base} in bhuj kutch`, `${base} bhuj gujarat`].join(', ');
+  return [`${base} in mundra`, `${base} near me`, `best ${base} near me`, `top ${base} near me`, `verified ${base} near me`, `${base} mundra`, `best ${base} mundra`, `${base} mundra contact number`, `${base} in mundra kutch`, `${base} mundra gujarat`].join(', ');
 };
 
 const keywords = buildKeywords(categoryData.name);
-const canonicalPath = `${category}.html`;
+const canonicalPath = `${category}/`;
 
 const structuredData = JSON.stringify({
   "@context": "https://schema.org",
@@ -155,25 +138,25 @@ const structuredData = JSON.stringify({
     {
       "@type": "Service",
       "serviceType": categoryData.name,
-      "provider": { "@type": "LocalBusiness", "name": "bhuj.kutchonline.com", "url": "https://bhuj.kutchonline.com" },
-      "areaServed": { "@type": "City", "name": "Bhuj" },
-      "hasOfferCatalog": { "@type": "OfferCatalog", "name": `${categoryData.name} in Bhuj`, "itemListElement": [{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": `Verified ${categoryData.name} Services` } }] }
+      "provider": { "@type": "LocalBusiness", "name": "mundra.kutchonline.com", "url": "https://mundra.kutchonline.com" },
+      "areaServed": { "@type": "City", "name": "Mundra" },
+      "hasOfferCatalog": { "@type": "OfferCatalog", "name": `${categoryData.name} in Mundra`, "itemListElement": [{ "@type": "Offer", "itemOffered": { "@type": "Service", "name": `Verified ${categoryData.name} Services` } }] }
     },
     {
       "@type": "LocalBusiness",
-      "name": `${categoryData.name} in Bhuj`,
-      "description": `Find verified ${categoryData.name.toLowerCase()} in Bhuj, Kutch, Gujarat.`,
-      "url": `https://bhuj.kutchonline.com/${canonicalPath}`,
+      "name": `${categoryData.name} in Mundra`,
+      "description": `Find verified ${categoryData.name.toLowerCase()} in Mundra, Kutch, Gujarat.`,
+      "url": `https://mundra.kutchonline.com/${canonicalPath}`,
       "telephone": "+91-9825034580",
       "email": "contact@kutchonline.com",
-      "address": { "@type": "PostalAddress", "addressLocality": "Bhuj", "addressRegion": "Gujarat", "addressCountry": "IN", "postalCode": "370001" },
-      "geo": { "@type": "GeoCoordinates", "latitude": "23.2420", "longitude": "69.6669" },
-      "areaServed": { "@type": "City", "name": "Bhuj" },
+      "address": { "@type": "PostalAddress", "addressLocality": "Mundra", "addressRegion": "Gujarat", "addressCountry": "IN", "postalCode": "370421" },
+      "geo": { "@type": "GeoCoordinates", "latitude": "22.8394", "longitude": "69.7219" },
+      "areaServed": { "@type": "City", "name": "Mundra" },
       "priceRange": "$$"
     },
     ...(providers.length ? [{
       "@type": "ItemList",
-      "name": `${categoryData.name} in Bhuj`,
+      "name": `${categoryData.name} in Mundra`,
       "numberOfItems": providers.length,
       "itemListElement": sortedProviders.slice(0, 20).map((p: any, i: number) => ({
         "@type": "ListItem",
@@ -182,7 +165,7 @@ const structuredData = JSON.stringify({
           "@type": "LocalBusiness",
           "name": p.name,
           ...(p.phone ? { "telephone": `+91${String(p.phone).replace(/\D/g, '').slice(-10)}` } : {}),
-          "address": { "@type": "PostalAddress", "streetAddress": p.address || undefined, "addressLocality": p.area || "Bhuj", "addressRegion": "Gujarat", "addressCountry": "IN" },
+          "address": { "@type": "PostalAddress", "streetAddress": p.address || undefined, "addressLocality": p.area || "Mundra", "addressRegion": "Gujarat", "addressCountry": "IN" },
           ...(p.webpage ? { "url": p.webpage } : {}),
         },
       })),
@@ -190,16 +173,16 @@ const structuredData = JSON.stringify({
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bhuj.kutchonline.com/" },
-        { "@type": "ListItem", "position": 2, "name": `${categoryData.name} in Bhuj`, "item": `https://bhuj.kutchonline.com/${canonicalPath}` }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mundra.kutchonline.com/" },
+        { "@type": "ListItem", "position": 2, "name": `${categoryData.name} in Mundra`, "item": `https://mundra.kutchonline.com/${canonicalPath}` }
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": `How to find the best ${categoryData.name} in Bhuj?`, "acceptedAnswer": { "@type": "Answer", "text": `bhuj.kutchonline.com provides a verified list of ${categoryData.name.toLowerCase()} in Bhuj with contact numbers and ratings. Look for providers with Verified and Top Rated badges.` } },
-        { "@type": "Question", "name": `Are these ${categoryData.name} verified?`, "acceptedAnswer": { "@type": "Answer", "text": `Yes, many ${categoryData.name.toLowerCase()} on bhuj.kutchonline.com are verified. We check contact details and business information.` } },
-        { "@type": "Question", "name": `What areas do these ${categoryData.name} serve?`, "acceptedAnswer": { "@type": "Answer", "text": `The ${categoryData.name.toLowerCase()} listed here primarily serve Bhuj city and surrounding areas in Kutch district, Gujarat.` } }
+        { "@type": "Question", "name": `How to find the best ${categoryData.name} in Mundra?`, "acceptedAnswer": { "@type": "Answer", "text": `mundra.kutchonline.com provides a verified list of ${categoryData.name.toLowerCase()} in Mundra with contact numbers and ratings. Look for providers with Verified and Top Rated badges.` } },
+        { "@type": "Question", "name": `Are these ${categoryData.name} verified?`, "acceptedAnswer": { "@type": "Answer", "text": `Yes, many ${categoryData.name.toLowerCase()} on mundra.kutchonline.com are verified. We check contact details and business information.` } },
+        { "@type": "Question", "name": `What areas do these ${categoryData.name} serve?`, "acceptedAnswer": { "@type": "Answer", "text": `The ${categoryData.name.toLowerCase()} listed here primarily serve Mundra city and surrounding areas in Kutch district, Gujarat.` } }
       ]
     }
   ]
@@ -220,7 +203,7 @@ const AVATAR_COLORS = [
 const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0) % AVATAR_COLORS.length];
 ---
 
-<BhujLayout
+<MundraLayout
   title={title}
   description={description}
   keywords={keywords}
@@ -238,7 +221,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
       <div class="cat-hero-inner">
         <div class="cat-hero-content">
           <nav class="cat-breadcrumb" aria-label="Breadcrumb">
-            <a href="/bhuj/" class="crumb-link">
+            <a href="/mundra/" class="crumb-link">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
               Home
             </a>
@@ -253,10 +236,10 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
             <div class="cat-hero-title-wrap">
               <h1 class="cat-hero-h1">
                 <span class="cat-hero-name">{categoryData.name}</span>
-                <span class="cat-hero-city-mark">in Bhuj</span>
+                <span class="cat-hero-city-mark">in Mundra</span>
               </h1>
               {categoryData.gu_name && categoryData.gu_name !== categoryData.name && (
-                <p class="cat-hero-gu">{categoryData.gu_name} · ભુજ</p>
+                <p class="cat-hero-gu">{categoryData.gu_name} · મુન્દ્રા</p>
               )}
             </div>
           </div>
@@ -281,7 +264,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
                 role="combobox"
                 aria-expanded="false"
                 aria-controls="site-search-results"
-                aria-label="Search all services in Bhuj"
+                aria-label="Search all services in Mundra"
               />
               <button class="cat-search-clear" id="site-search-clear" type="button" aria-label="Clear search" hidden>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
@@ -291,8 +274,8 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
           </div>
         </div>
       <aside class="hero-offers" aria-label="Offers for businesses">
-        <a href="/bhuj/offers" class="offer-row"><span class="offer-name">Get Verified</span><span class="offer-sep">:</span><span class="offer-price">899</span></a>
-        <a href="/bhuj/offers" class="offer-row"><span class="offer-name">Top Rated + Webpage</span><span class="offer-sep">:</span><span class="offer-price">1999</span></a>
+        <a href="/mundra/offers/" class="offer-row"><span class="offer-name">Get Verified</span><span class="offer-sep">:</span><span class="offer-price">899</span></a>
+        <a href="/mundra/offers/" class="offer-row"><span class="offer-name">Top Rated + Webpage</span><span class="offer-sep">:</span><span class="offer-price">1999</span></a>
       </aside>
       </div>
     </section>
@@ -305,8 +288,8 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
           <span class="cat-empty-stamp" aria-hidden="true">Coming Soon</span>
           <div class="cat-empty-icon">🔍</div>
           <h2 class="cat-empty-h">Coming Soon</h2>
-          <p class="cat-empty-p">We're collecting verified {categoryData.name.toLowerCase()} in Bhuj. Check back soon!</p>
-          <a href="/bhuj/" class="cat-empty-back">← Back to all categories</a>
+          <p class="cat-empty-p">We're collecting verified {categoryData.name.toLowerCase()} in Mundra. Check back soon!</p>
+          <a href="/mundra/" class="cat-empty-back">← Back to all categories</a>
         </div>
       ) : (
         <ul class="provider-list" id="provider-list" role="list">
@@ -316,8 +299,8 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
             const isTR = isTruthy(p.top_rated);
             const cleanPhone = formatPhoneForWA(p.phone || '');
             const mapsUrl = p.place_id
-              ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' ' + (p.area || 'Bhuj') + ' Bhuj')}&query_place_id=${p.place_id}`
-              : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' ' + (p.area || 'Bhuj') + ' Bhuj Kutch Gujarat India')}`;
+              ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' ' + (p.area || 'Mundra') + ' Mundra')}&query_place_id=${p.place_id}`
+              : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.name + ' ' + (p.area || 'Mundra') + ' Mundra Kutch Gujarat India')}`;
             const [avatarBg, avatarColor] = getAvatarColor(p.name || '');
 
             let tier = '';
@@ -369,7 +352,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
                       <div class="pcard-meta-row">
                         <span class="pcard-area">
                           <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                          {p.area || 'Bhuj'}
+                          {p.area || 'Mundra'}
                         </span>
                         {p.tags && p.tags.length > 0 && p.tags.slice(0, 2).map(t => (
                           <span class="pcard-tag">{t}</span>
@@ -438,10 +421,10 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
       <div class="info-grid">
 
         <section class="info-card" aria-labelledby="about-heading">
-          <h2 id="about-heading" class="info-h">About {categoryData.name} in Bhuj</h2>
+          <h2 id="about-heading" class="info-h">About {categoryData.name} in Mundra</h2>
           <span class="info-h-bar" aria-hidden="true"></span>
-          <p class="info-p">bhuj.kutchonline.com is Bhuj's trusted local directory for verified {categoryData.name.toLowerCase()}. All providers serve Bhuj, Madhapar, Bhujodi, Vijay Nagar and surrounding Kutch areas. Verified contacts · real listings · free to browse.</p>
-          <p class="info-p info-gu">bhuj.kutchonline.com એ ભુજ, કચ્છ માટેની Trusted Local Directory છે. Verified {categoryData.name} શોધો, Contact Details ચેક કરો અને સીધો Call કરો.</p>
+          <p class="info-p">mundra.kutchonline.com is Mundra's trusted local directory for verified {categoryData.name.toLowerCase()}. All providers serve Mundra, Zarpara, Baroi, Navinal and surrounding Kutch areas. Verified contacts · real listings · free to browse.</p>
+          <p class="info-p info-gu">mundra.kutchonline.com એ મુન્દ્રા, કચ્છ માટેની Trusted Local Directory છે. Verified {categoryData.name} શોધો, Contact Details ચેક કરો અને સીધો Call કરો.</p>
         </section>
 
         <section class="info-card" aria-labelledby="faq-heading">
@@ -449,26 +432,26 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
           <span class="info-h-bar" aria-hidden="true"></span>
           <div class="faq-list">
             <details class="faq-item">
-              <summary class="faq-q">How to find the best {categoryData.name} in Bhuj?</summary>
+              <summary class="faq-q">How to find the best {categoryData.name} in Mundra?</summary>
               <p class="faq-a">Check for Verified and Top Rated badges. Verified providers have confirmed contact details and appear at the top of the list.</p>
             </details>
             <details class="faq-item">
               <summary class="faq-q">Are these listings verified?</summary>
-              <p class="faq-a">Many {categoryData.name.toLowerCase()} on bhuj.kutchonline.com are verified. Look for the ✔ Verified badge for confirmed contact details.</p>
+              <p class="faq-a">Many {categoryData.name.toLowerCase()} on mundra.kutchonline.com are verified. Look for the ✔ Verified badge for confirmed contact details.</p>
             </details>
             <details class="faq-item">
               <summary class="faq-q">What areas are covered?</summary>
-              <p class="faq-a">Bhuj city, Madhapar, Bhujodi, Vijay Nagar, Sanskar Nagar, Mirzapar and all of Kutch district, Gujarat.</p>
+              <p class="faq-a">Mundra city, Zarpara, Baroi, Navinal and all of Kutch district, Gujarat.</p>
             </details>
           </div>
         </section>
 
         <section class="info-card related-card" aria-labelledby="related-heading">
-          <h2 id="related-heading" class="info-h">Related Services in Bhuj</h2>
+          <h2 id="related-heading" class="info-h">Related Services in Mundra</h2>
           <span class="info-h-bar" aria-hidden="true"></span>
           <div class="related-chips">
             {relatedCats.filter(cat => cat != null).map(cat => (
-              <a href={`/bhuj/${cat!.id}-in-bhuj.html`} class="related-chip">
+              <a href={`/mundra/${cat!.id}-in-mundra/`} class="related-chip">
                 <span class="chip-icon" set:html={iconImg(cat!.icon && cat!.icon !== "❓" ? cat!.icon : "📌", 22)}></span>
                 {cat!.name}
               </a>
@@ -479,7 +462,7 @@ const getAvatarColor = (name: string) => AVATAR_COLORS[(name?.charCodeAt(0) || 0
       </div>
     </div>
   </main>
-</BhujLayout>
+</MundraLayout>
 
 <style is:global>
 /* ── KUTCH BAZAAR BRUTALISM — DESIGN TOKENS ────── */
@@ -1867,6 +1850,8 @@ body.page-category .offer-tile .offer-price { font-size: 1.9rem; }
 <script type="application/json" id="cat-index" set:html={JSON.stringify(searchIndex)}></script>
 <script is:inline>
 (function () {
+  // Live URLs have no city folder; local dev still serves /mundra/
+  const cityBase = location.pathname.indexOf('/mundra/') === 0 ? '/mundra/' : '/';
   const input = document.getElementById('site-search-input');
   const list = document.getElementById('site-search-results');
   const clearBtn = document.getElementById('site-search-clear');
@@ -1903,7 +1888,7 @@ body.page-category .offer-tile .offer-price { font-size: 1.9rem; }
     if (!q.trim()) { close(); return; }
     list.innerHTML = shown.length
       ? shown.map((c, i) => '<li role="option" id="cs-opt-' + i + '"' + (i === active ? ' class="on" aria-selected="true"' : '') + '>' +
-          '<a href="/bhuj/' + c.id + '-in-bhuj.html"><img src="' + img(c.icon) + '" alt="" width="28" height="28" loading="lazy">' +
+          '<a href="' + cityBase + c.id + '-in-mundra/"><img src="' + img(c.icon) + '" alt="" width="28" height="28" loading="lazy">' +
           '<span class="cs-name">' + esc(c.name) + '</span>' + (c.gu ? '<span class="cs-gu">' + esc(c.gu) + '</span>' : '') + '</a></li>').join('')
       : '<li class="cs-none">No service found for “' + esc(q.trim()) + '”</li>';
     list.hidden = false;
@@ -1924,7 +1909,7 @@ body.page-category .offer-tile .offer-price { font-size: 1.9rem; }
     if (e.key === 'ArrowDown') { e.preventDefault(); mark(active + 1); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); mark(active - 1); }
     else if (e.key === 'Escape') { close(); }
-    else if (e.key === 'Enter' && shown[active]) { window.location.href = '/bhuj/' + shown[active].id + '-in-bhuj.html'; }
+    else if (e.key === 'Enter' && shown[active]) { window.location.href = cityBase + shown[active].id + '-in-mundra/'; }
   });
   if (clearBtn) clearBtn.addEventListener('click', () => { input.value = ''; render(); input.focus(); });
   document.addEventListener('click', e => { if (!e.target.closest('#site-search')) close(); });

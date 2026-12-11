@@ -48,13 +48,13 @@ const sections = [
 const description = craft.story.split(/(?<=\.)\s/)[0];
 ---
 
-<Layout title={`${craft.name} — ${craft.tagline} | Kutch Crafts — Kutch Explorer`} theme="kutch" description={description}>
+<Layout title={`${craft.name} — ${craft.tagline} | Kutch Crafts | KutchOnline`} theme="kutch" description={description} image={heroImg || undefined} imageAlt={craft.heroAlt}>
   <Fragment slot="head">
     {heroImg && <link rel="preload" as="image" href={heroImg} fetchpriority="high" />}
   </Fragment>
 
   <div class="home-page neu-page neu-explore">
-    <Header base="/" />
+    <Header base="/" current="crafts" />
 
     <section class="hero-sec">
       <div class="home-container hero-grid">

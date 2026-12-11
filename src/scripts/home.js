@@ -3,45 +3,9 @@
    ========================================================================== */
 
 document.addEventListener('DOMContentLoaded', () => {
-  initScrollProgress();
-  initHeaderScroll();
   initRegionFilters();
   initScrollReveals();
-  initActiveNavHighlighting();
-  initMobileMenu();
 });
-
-/**
- * 1. Scroll Progress Bar indicator
- */
-function initScrollProgress() {
-  const scrollBar = document.getElementById('scrollBar');
-  if (!scrollBar) return;
-  
-  window.addEventListener('scroll', () => {
-    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-    if (docHeight > 0) {
-      const scrollPercent = (window.scrollY / docHeight) * 100;
-      scrollBar.style.width = `${scrollPercent}%`;
-    }
-  });
-}
-
-/**
- * 2. Sticky header state changes
- */
-function initHeaderScroll() {
-  const header = document.getElementById('navHeader');
-  if (!header) return;
-  
-  window.addEventListener('scroll', () => {
-    if (window.scrollY > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
-  });
-}
 
 /**
  * 3. Filter tabs for Hidden Gems
@@ -103,70 +67,3 @@ function initScrollReveals() {
   revealElements.forEach(el => revealObserver.observe(el));
 }
 
-/**
- * 5. Active Nav Highlighting on Scroll
- */
-function initActiveNavHighlighting() {
-  const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-menu a:not(.nav-cta-btn)');
-  if (sections.length === 0 || navLinks.length === 0) return;
-  
-  const activeObserverOptions = {
-    root: null,
-    threshold: 0.35,
-    rootMargin: '-80px 0px 0px 0px'
-  };
-  
-  const activeObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        const id = entry.target.getAttribute('id');
-        navLinks.forEach(link => {
-          const href = link.getAttribute('href');
-          if (href === `#${id}`) {
-            link.classList.add('active');
-          } else {
-            link.classList.remove('active');
-          }
-        });
-      }
-    });
-  }, activeObserverOptions);
-  
-  sections.forEach(sec => activeObserver.observe(sec));
-}
-
-/**
- * 7. Mobile Navigation Toggle Menu
- */
-function initMobileMenu() {
-  const toggleBtn = document.getElementById('mobileToggle');
-  const menuList = document.getElementById('navMenu');
-  
-  if (!toggleBtn || !menuList) return;
-  
-  const setOpen = (open) => {
-    menuList.classList.toggle('is-open', open);
-    toggleBtn.setAttribute('aria-expanded', String(open));
-    toggleBtn.innerHTML = open ? '✕' : '☰';
-  };
-
-  toggleBtn.addEventListener('click', () => {
-    setOpen(!menuList.classList.contains('is-open'));
-  });
-
-  // Collapse menu on clicking link
-  const links = menuList.querySelectorAll('a');
-  links.forEach(l => {
-    l.addEventListener('click', () => {
-      if (window.innerWidth <= 1160) setOpen(false);
-    });
-  });
-
-  // Collapse menu when clicking outside
-  document.addEventListener('click', (e) => {
-    if (!menuList.contains(e.target) && !toggleBtn.contains(e.target)) {
-      if (menuList.classList.contains('is-open')) setOpen(false);
-    }
-  });
-}
