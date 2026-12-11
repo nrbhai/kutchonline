@@ -1,7 +1,7 @@
 ---
 // Header.astro
 // `base` prefixes the in-page section links, e.g. "/" on pages other than the homepage.
-// `current` marks the page the visitor is on, e.g. "about".
+// `current` marks the page the visitor is on: "places", "crafts", "booking", "about" or "home".
 const { base = "", current = "" } = Astro.props;
 ---
 
@@ -32,10 +32,22 @@ const { base = "", current = "" } = Astro.props;
 
     <ul class="nav-menu" id="navMenu">
       <li>
-        <a href={`${base}#atlas`}>All places</a>
+        <a
+          href={`${base}#atlas`}
+          class:list={[{ active: current === "places" }]}
+          aria-current={current === "places" ? "page" : undefined}
+        >
+          All places
+        </a>
       </li>
       <li>
-        <a href={`${base}#crafts`}>Crafts</a>
+        <a
+          href={`${base}#crafts`}
+          class:list={[{ active: current === "crafts" }]}
+          aria-current={current === "crafts" ? "page" : undefined}
+        >
+          Crafts
+        </a>
       </li>
       <li>
         <a href={`${base}#tips`}>Before you go</a>
@@ -182,14 +194,85 @@ const { base = "", current = "" } = Astro.props;
       });
     }
 
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", function () {
-        setupThemeToggle();
-        setupNav();
+    // Reading-progress bar along the top edge
+    function setupScrollProgress() {
+      var bar = document.getElementById("scrollBar");
+      if (!bar) return;
+      function update() {
+        var max = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = max > 0 ? (window.scrollY / max) * 100 + "%" : "0";
+      }
+      window.addEventListener("scroll", update, { passive: true });
+      update();
+    }
+
+    // Share the header's height so sticky panels and anchor jumps sit below it
+    function setupHeaderHeight() {
+      var header = document.getElementById("navHeader");
+      if (!header) return;
+      function measure() {
+        document.documentElement.style.setProperty("--bar-h", header.offsetHeight + "px");
+      }
+      measure();
+      if ("ResizeObserver" in window) new ResizeObserver(measure).observe(header);
+    }
+
+    // On a page with sections the menu links to (the homepage), mark the link for the
+    // section being read, and mark it straight away when its link is clicked
+    function setupSectionHighlight() {
+      var links = Array.prototype.slice.call(document.querySelectorAll("#navMenu a")).filter(function (a) {
+        var url = new URL(a.getAttribute("href"), location.href);
+        return url.hash && url.pathname === location.pathname;
       });
-    } else {
+      if (!links.length) return;
+      var items = links
+        .map(function (a) { return { link: a, section: document.getElementById(new URL(a.href).hash.slice(1)) }; })
+        .filter(function (i) { return i.section; });
+      if (!items.length) return;
+
+      function mark(active) {
+        items.forEach(function (i) {
+          var on = i === active;
+          i.link.classList.toggle("active", on);
+          if (on) i.link.setAttribute("aria-current", "location");
+          else i.link.removeAttribute("aria-current");
+        });
+      }
+
+      var ticking = false;
+      function update() {
+        ticking = false;
+        var line = (document.getElementById("navHeader").offsetHeight || 0) + window.innerHeight * 0.2;
+        // The section nearest the top of the screen wins, whatever order the menu lists them in
+        var current = null;
+        var best = -Infinity;
+        items.forEach(function (i) {
+          var rect = i.section.getBoundingClientRect();
+          if (rect.top <= line && rect.top > best && rect.bottom > 0) { best = rect.top; current = i; }
+        });
+        mark(current);
+      }
+      window.addEventListener("scroll", function () {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+      }, { passive: true });
+      items.forEach(function (i) {
+        i.link.addEventListener("click", function () { mark(i); });
+      });
+      update();
+    }
+
+    function init() {
       setupThemeToggle();
       setupNav();
+      setupScrollProgress();
+      setupHeaderHeight();
+      setupSectionHighlight();
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", init);
+    } else {
+      init();
     }
   })();
 </script>

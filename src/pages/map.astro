@@ -1,5 +1,7 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Header from "../components/home/Header.astro";
+import "../styles/neu-header.css";
 
 const destinations = [
   {
@@ -162,6 +164,8 @@ const destinations = [
 ---
 
 <Layout title="Interactive Map of Kutch – Explore KutchOnline" theme="kutch" description="Explore the beautiful Kutch district interactively. Click on iconic locations like Bhuj, Mandvi, Dholavira, Dhordo, Lakhpat, and Narayan Sarovar to learn more.">
+  <div class="map-page">
+  <Header base="/" />
   <div class="map-explorer-container">
     
     <!-- Sidebar Control Panel -->
@@ -344,12 +348,25 @@ const destinations = [
 
     </main>
   </div>
+  </div>
 </Layout>
 
 <style>
+  /* The map fills whatever is left under the shared header */
+  .map-page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #050811;
+  }
+
+  .map-page :global(.nav-header) {
+    background: #050811;
+  }
+
   .map-explorer-container {
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    height: calc(100vh - var(--bar-h, 99px));
     display: grid;
     grid-template-columns: 420px 1fr;
     background-color: #050811;
@@ -1015,7 +1032,7 @@ const destinations = [
   @media (max-width: 968px) {
     .map-explorer-container {
       grid-template-columns: 1fr;
-      grid-template-rows: 50vh 50vh;
+      grid-template-rows: 1fr 1fr;
     }
 
     .explorer-sidebar {

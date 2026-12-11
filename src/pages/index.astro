@@ -1,12 +1,13 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import SiteBar from "../components/atlas/SiteBar.astro";
+import Header from "../components/home/Header.astro";
 import Atlas from "../components/atlas/Atlas.astro";
 import Crafts from "../components/atlas/Crafts.astro";
 import Routes from "../components/atlas/Routes.astro";
 import Tips from "../components/atlas/Tips.astro";
 import SiteFooter from "../components/atlas/SiteFooter.astro";
 
+import "../styles/neu-header.css";
 import "../styles/atlas.css";
 ---
 
@@ -16,7 +17,7 @@ import "../styles/atlas.css";
   description="Every place in Kutch on one page, from the White Rann and Dholavira to Lakhpat, Mandvi and the craft villages around Bhuj, with a map that follows you as you scroll."
 >
   <div class="atlas-page">
-    <SiteBar />
+    <Header base="" current="home" />
     <main>
       <Atlas />
       <Crafts />
