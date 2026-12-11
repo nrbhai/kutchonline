@@ -79,7 +79,7 @@ const textLength = (html = "") => html.replace(/<!--[\s\S]*?-->/g, "").replace(/
 const [rawName, ...taglineParts] = decodeEntities(dest.heroTitle).split(/\s+[—-]\s+/);
 const name = rawName.replace(/\s+/g, " ").trim();
 const taglineRaw = taglineParts.join(" — ").trim();
-const tagline = /Tourist Attraction|MyKutch/i.test(taglineRaw) ? "" : taglineRaw;
+const tagline = /Tourist Attraction/i.test(taglineRaw) ? "" : taglineRaw;
 
 const landmarks = (dest.landmarks || [])
   .filter(l => real(l.desc))
@@ -141,16 +141,18 @@ const sections = [
 ---
 
 <Layout
-  title={`${tagline ? `${name} — ${tagline}` : name} Travel Guide — Kutch Explorer`}
+  title={`${tagline ? `${name} — ${tagline}` : name} Travel Guide | KutchOnline`}
   theme="kutch"
   description={dest.metaDesc}
+  image={heroImg || undefined}
+  imageAlt={heroAlt}
 >
   <Fragment slot="head">
     {heroImg && <link rel="preload" as="image" href={heroImg} fetchpriority="high" />}
   </Fragment>
 
   <div class="home-page neu-page neu-explore">
-    <Header base="/" />
+    <Header base="/" current="places" />
 
     <section class="hero-sec">
       <div class="home-container hero-grid">
