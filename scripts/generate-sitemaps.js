@@ -65,21 +65,21 @@ const CITIES = {
   bhuj: {
     // Long-tail pages (from [category].html.astro)
     longTail: [
-      'wedding-choreographer-in-bhuj.html',
-      'sangeet-choreographer-in-bhuj.html',
-      'dance-classes-in-bhuj.html'
+      'wedding-choreographer-in-bhuj/',
+      'sangeet-choreographer-in-bhuj/',
+      'dance-classes-in-bhuj/'
     ],
     staticPages: [
-      '', 'about', 'about-bhuj', 'create-digital-card', 'create-webpage',
-      'form', 'jobs', 'offers', 'haritech.html', 'pioneer.html',
+      '', 'about/', 'about-bhuj/', 'create-digital-card/', 'create-webpage/',
+      'form/', 'jobs/', 'offers/', 'haritech.html', 'pioneer.html',
       'ca-ritu-thacker.html', 'dwarka.html', 'jdconsultant.html', 'liberty-computers.html'
     ]
   },
   mundra: {
     longTail: [],
     staticPages: [
-      '', 'about', 'about-mundra', 'create-digital-card', 'create-webpage',
-      'form', 'jobs', 'offers'
+      '', 'about/', 'about-mundra/', 'create-digital-card/', 'create-webpage/',
+      'form/', 'jobs/', 'offers/'
     ]
   }
 };
@@ -94,7 +94,7 @@ for (const [city, cfg] of Object.entries(CITIES)) {
   try {
     const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
     if (Array.isArray(data)) {
-      categories = data.filter(cat => cat.providers && cat.providers.length).map(cat => `${cat.id}-in-${city}.html`);
+      categories = data.filter(cat => cat.providers && cat.providers.length).map(cat => `${cat.id}-in-${city}/`);
     } else {
       console.error(`Error: ${dataPath} is not an array.`);
     }

@@ -1,3 +1,5 @@
+// Live URLs have no city folder; local dev still serves /mundra/
+const CITY_BASE = location.pathname.indexOf("/mundra/") === 0 ? "/mundra/" : "/";
 // script.js
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -217,7 +219,7 @@ function initHomePage() {
                 const { icon: faIcon, color: faColor } = window.getCategoryIcon ? window.getCategoryIcon(nameEn) : { icon: 'fa-store', color: '#6b7280' };
                 const delay = `${Math.min(i, 14) * 55}ms`;
                 const count = typeof cat.count === 'number' ? `<span class="nb-hit-count">${cat.count} listings</span>` : '';
-                return `<li class="hp-cat-item nb-hit-item"><a href="/mundra/${cat.id}-in-mundra.html" class="nb-hit" style="--i:${i % 4};animation-delay:${delay}">
+                return `<li class="hp-cat-item nb-hit-item"><a href="${CITY_BASE}${cat.id}-in-mundra/" class="nb-hit" style="--i:${i % 4};animation-delay:${delay}">
                     <span class="nb-hit-n">${String(i + 1).padStart(2, '0')}</span>
                     <span class="nb-hit-icon">${cat.icon
                         ? `<img src="${icon3d(cat.icon)}" alt="" width="40" height="40" loading="lazy" decoding="async" onerror="this.outerHTML='<i class=\'fa-solid ${faIcon}\' style=\'color:${faColor}\'></i>'">`
@@ -239,7 +241,7 @@ function initHomePage() {
             const { icon: faIcon, color: faColor } = window.getCategoryIcon ? window.getCategoryIcon(nameEn) : { icon: 'fa-store', color: '#6b7280' };
             const delay = i < maxStagger ? `${i * 28}ms` : '0ms';
 
-            return `<li class="hp-cat-item"><a href="/mundra/${cat.id}-in-mundra.html" class="hp-cat-card${isSearch ? ' search-result' : ''}" style="animation-delay:${delay}">
+            return `<li class="hp-cat-item"><a href="${CITY_BASE}${cat.id}-in-mundra/" class="hp-cat-card${isSearch ? ' search-result' : ''}" style="animation-delay:${delay}">
                 <span class="hp-cat-icon">${cat.icon
                     ? `<img src="${icon3d(cat.icon)}" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.outerHTML='<i class=\'fa-solid ${faIcon}\' style=\'color:${faColor}\'></i>'">`
                     : `<i class="fa-solid ${faIcon}" style="color:${faColor}"></i>`}</span>
@@ -515,7 +517,7 @@ function initHomeHeroSideTickers() {
         const categoryName = String((category && category.name) || 'Local Business').trim();
         const categoryId = String((category && category.id) || '').trim();
         const derivedId = categoryId || toSlug(categoryName);
-        const categoryLink = derivedId ? `${derivedId}-in-mundra.html` : '#';
+        const categoryLink = derivedId ? `${derivedId}-in-mundra/` : '#';
         const providers = (category && Array.isArray(category.providers)) ? category.providers : [];
         providers.forEach((p) => {
             const name = String((p && p.name) || '').trim();
@@ -634,7 +636,7 @@ function initCategoryPage() {
     const iconEl = document.getElementById('category-icon');
 
     if (!catId) {
-        // In Astro, we are using pretty URLs like /mundra/electrician-in-mundra.html
+        // In Astro, we are using pretty URLs like /mundra/electrician-in-mundra/
         // We set up a DOM-based search input listener that filters the rendered markup in place.
         if (searchInput && container) {
             searchInput.oninput = (e) => {

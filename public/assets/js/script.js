@@ -1,3 +1,5 @@
+// Live URLs have no city folder; local dev still serves /bhuj/
+const CITY_BASE = location.pathname.indexOf("/bhuj/") === 0 ? "/bhuj/" : "/";
 // script.js
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -208,7 +210,7 @@ function initHomePage() {
             const { icon: faIcon, color: faColor } = window.getCategoryIcon ? window.getCategoryIcon(nameEn) : { icon: 'fa-store', color: '#6b7280' };
             const delay = i < maxStagger ? `${i * 28}ms` : '0ms';
 
-            return `<li class="hp-cat-item"><a href="/bhuj/${cat.id}-in-bhuj.html" class="hp-cat-card${isSearch ? ' search-result' : ''}" style="animation-delay:${delay}">
+            return `<li class="hp-cat-item"><a href="${CITY_BASE}${cat.id}-in-bhuj/" class="hp-cat-card${isSearch ? ' search-result' : ''}" style="animation-delay:${delay}">
                 <span class="hp-cat-icon">${cat.icon
                     ? `<img src="${icon3d(cat.icon)}" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="this.outerHTML='<i class=\'fa-solid ${faIcon}\' style=\'color:${faColor}\'></i>'">`
                     : `<i class="fa-solid ${faIcon}" style="color:${faColor}"></i>`}</span>
@@ -484,7 +486,7 @@ function initHomeHeroSideTickers() {
         const categoryName = String((category && category.name) || 'Local Business').trim();
         const categoryId = String((category && category.id) || '').trim();
         const derivedId = categoryId || toSlug(categoryName);
-        const categoryLink = derivedId ? `${derivedId}-in-bhuj.html` : '#';
+        const categoryLink = derivedId ? `${derivedId}-in-bhuj/` : '#';
         const providers = (category && Array.isArray(category.providers)) ? category.providers : [];
         providers.forEach((p) => {
             const name = String((p && p.name) || '').trim();
@@ -603,7 +605,7 @@ function initCategoryPage() {
     const iconEl = document.getElementById('category-icon');
 
     if (!catId) {
-        // In Astro, we are using pretty URLs like /bhuj/electrician-in-bhuj.html
+        // In Astro, we are using pretty URLs like /bhuj/electrician-in-bhuj/
         // We set up a DOM-based search input listener that filters the rendered markup in place.
         if (searchInput && container) {
             searchInput.oninput = (e) => {
