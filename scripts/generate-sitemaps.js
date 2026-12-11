@@ -12,6 +12,7 @@ const today = new Date().toISOString().split('T')[0];
 // 1. Generate Sitemap for kutchonline.com
 // Built from the same data the pages are built from, so it can't drift.
 const { allPlaces } = await import('../src/lib/places.js');
+const { isIndexable } = await import('../src/lib/category-seo.js');
 const crafts = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/crafts.json'), 'utf8'));
 const SITE = 'https://kutchonline.com';
 
@@ -89,12 +90,12 @@ for (const [city, cfg] of Object.entries(CITIES)) {
   const cityPublicDir = path.join(PUBLIC_DIR, city);
   fs.mkdirSync(cityPublicDir, { recursive: true });
 
-  // Only categories that have providers get a page
+  // Only categories that are indexable (have listings) get a sitemap entry
   let categories = [];
   try {
     const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
     if (Array.isArray(data)) {
-      categories = data.filter(cat => cat.providers && cat.providers.length).map(cat => `${cat.id}-in-${city}/`);
+      categories = data.filter(cat => isIndexable(cat.providers || [])).map(cat => `${cat.id}-in-${city}/`);
     } else {
       console.error(`Error: ${dataPath} is not an array.`);
     }

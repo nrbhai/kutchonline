@@ -8,7 +8,9 @@
 	"scripts": {
 		"dev": "astro dev",
 		"build": "node scripts/generate-sitemaps.js && astro build",
-		"deploy": "node scripts/generate-sitemaps.js && astro build && wrangler deploy"
+		"deploy": "node scripts/generate-sitemaps.js && astro build && wrangler deploy",
+		"test": "node --test",
+		"check:seo": "node scripts/check-category-seo.mjs"
 	},
 	"dependencies": {
 		"@fontsource-variable/montserrat": "^5.3.1",
