@@ -111,7 +111,8 @@ test("About text states real counts and makes no verified claim when there are n
 test("FAQ has four questions and is honest when nothing is verified", () => {
   const faq = categoryFaq("Bakery", "bhuj", stats({ verified: 0 }));
   assert.equal(faq.length, 4);
-  assert.equal(faq[0].q, "How many Bakery are listed in Bhuj?");
+  assert.equal(faq[0].q, "How many Bakery listings are there in Bhuj?");
+  assert.equal(faq[1].q, "How do I contact Bakery listings in Bhuj?");
   assert.ok(faq.some((f) => /none of these listings/i.test(f.a)));
   assert.ok(faq.every((f) => !/Madhapar|Sanskar Nagar/.test(f.a)));
 });
@@ -125,6 +126,27 @@ test("FAQ uses the singular for a single listing", () => {
   const faq = categoryFaq("Tattoo Shop", "bhuj", stats({ total: 1, verified: 0, withAddress: 1 }));
   assert.match(faq[0].a, /1 listing\b/);
   assert.doesNotMatch(faq[0].a, /1 listings/);
+});
+
+test("FAQ says carries for exactly one verified listing and carry for several", () => {
+  const one = categoryFaq("Lawyer", "bhuj", stats({ verified: 1 })).map((f) => f.a).join(" ");
+  assert.match(one, /1 of these listings carries the Verified badge/);
+  const many = categoryFaq("Lawyer", "bhuj", stats({ verified: 3 })).map((f) => f.a).join(" ");
+  assert.match(many, /3 of these listings carry the Verified badge/);
+});
+
+test("an empty category never mentions verified and says nothing is listed yet", () => {
+  const empty = { total: 0, verified: 0, withAddress: 0, withPhone: 0 };
+  const title = categoryTitle("Babysitter", "bhuj", empty);
+  const description = categoryDescription("Babysitter", "bhuj", empty);
+  const [about] = categoryAbout("Babysitter", "bhuj", empty);
+  const faq = categoryFaq("Babysitter", "bhuj", empty);
+  assert.equal(title, "Babysitter in Bhuj: Listings Coming Soon");
+  assert.doesNotMatch(title, /0/);
+  assert.doesNotMatch(description, /0|Browse/);
+  assert.doesNotMatch(about, /0/);
+  assert.match(faq[0].a, /No listings/);
+  for (const text of [title, description, about, ...faq.map((f) => f.a)]) assert.doesNotMatch(text, /verified listing|are verified|marked verified/i);
 });
 
 const faqFor = (name) => categoryFaq(name, "bhuj", stats());

@@ -53,6 +53,7 @@ export function categoryTitle(name, cityKey, stats) {
       ? stats.total === 1 ? "Phone Number" : "Phone Numbers"
       : "Contact Details";
   const head = `${n} in ${city.name}`;
+  if (stats.total === 0) return `${head}: Listings Coming Soon`;
   const full = `${head}: ${stats.total} ${label} with ${contact}`;
   const candidates = [
     `${full} | ${city.brand}`,
@@ -66,6 +67,7 @@ export function categoryTitle(name, cityKey, stats) {
 export function categoryDescription(name, cityKey, stats) {
   const city = CITIES[cityKey];
   const n = cleanName(name);
+  if (stats.total === 0) return `${n} listings for ${city.name}, Kutch are being collected and none are published yet. Check back soon.`;
   const intro = `Browse ${stats.total} ${n} ${noun(stats.total)} in ${city.name}, Kutch with phone numbers and addresses`;
   const verified =
     stats.verified > 0 ? ` ${stats.verified} ${stats.verified === 1 ? "listing is" : "listings are"} verified.` : "";
@@ -82,6 +84,12 @@ export function categoryDescription(name, cityKey, stats) {
 export function categoryAbout(name, cityKey, stats) {
   const city = CITIES[cityKey];
   const n = cleanName(name);
+  if (stats.total === 0) {
+    return [
+      `${city.host} has no ${n} listings for ${city.name} yet.`,
+      `${city.host} એ ${city.gu}, કચ્છ માટેની Local Directory છે. ${n} ની યાદી હજી ઉમેરાઈ રહી છે.`
+    ];
+  }
   const address =
     stats.withAddress === 0
       ? "None shows a street address."
@@ -106,18 +114,21 @@ export function categoryFaq(name, cityKey, stats) {
   const phoneNote = stats.withPhone < stats.total ? " that shows a phone number" : "";
   return [
     {
-      q: `How many ${n} are listed in ${city.name}?`,
-      a: `The directory lists ${stats.total} ${noun(stats.total)} under ${n} for ${city.name}. ${addressSentence}`
+      q: `How many ${n} listings are there in ${city.name}?`,
+      a:
+        stats.total === 0
+          ? `No listings are published under ${n} for ${city.name} yet.`
+          : `The directory lists ${stats.total} ${noun(stats.total)} under ${n} for ${city.name}. ${addressSentence}`
     },
     {
-      q: `How do I contact ${n} in ${city.name}?`,
+      q: `How do I contact ${n} listings in ${city.name}?`,
       a: `Use the Call or WhatsApp button on a listing${phoneNote}, or open its map link to see where it is.`
     },
     {
       q: "What does the Verified badge mean?",
       a:
         stats.verified > 0
-          ? `${stats.verified} of these listings carry the Verified badge, which the directory gives to businesses whose contact details it has confirmed. The rest are shown as submitted, so confirm details by phone before you visit.`
+          ? `${stats.verified} of these listings ${stats.verified === 1 ? "carries" : "carry"} the Verified badge, which the directory gives to businesses whose contact details it has confirmed. The rest are shown as submitted, so confirm details by phone before you visit.`
           : "None of these listings carry the Verified badge yet. Details are shown as submitted, so confirm by phone before you visit."
     },
     {
