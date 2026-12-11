@@ -1,4 +1,71 @@
+# robots.txt for kutchonline.com, bhuj.kutchonline.com and mundra.kutchonline.com
+# (the three hosts are served from this one file)
+
+# Everyone: normal search engines (Googlebot, Bingbot and the rest) may crawl everything.
+# The Content-Signal line below states how AI systems may use the content.
+# The content signals are an express reservation of rights under Article 4 of
+# EU Directive 2019/790 (copyright in the Digital Single Market).
 User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+
+# AI training crawlers: not allowed
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: GoogleOther
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+# AI search and assistant fetchers: allowed, so answers can find and cite this site
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 Sitemap: https://kutchonline.com/sitemap.xml
